@@ -1,0 +1,105 @@
+{
+  "slug": "answer-engine-optimization",
+  "number": "06",
+  "title": "Answer Engine Optimization",
+  "status": "completed",
+  "when": "Completed December 2026",
+  "cardSummary": "A five-step AEO playbook for Mercury CRM, with 15 buyer prompts, a citation audit workbook and a repeatable agency offer.",
+  "assetBase": "https://ai-lab-aeo-graphite.vercel.app",
+  "repo": {
+    "name": "hpintojr/ai-lab-aeo-graphite",
+    "private": false
+  },
+  "officialUrl": "https://www.masterclass.com/executive/ai-labs",
+  "hero": {
+    "a": "When a buyer asks AI,",
+    "b": "does Mercury CRM show up?"
+  },
+  "lede": "I applied Ethan Smith’s Graphite playbook to the questions agency owners, lending teams and home-service operators ask before choosing a CRM. The dashboard links buyer intent to a citation audit, content decisions and a post-signup survey.",
+  "facts": [
+    [
+      "Case",
+      "Mercury CRM · AI voice, SMS and CRM"
+    ],
+    [
+      "Research",
+      "15 buyer questions across three funnel stages"
+    ],
+    [
+      "Protocol",
+      "10+ fresh chats per prompt and engine"
+    ]
+  ],
+  "cta": [
+    {
+      "label": "Explore the AEO dashboard",
+      "href": "https://ai-lab-aeo-graphite.vercel.app",
+      "primary": true
+    },
+    {
+      "label": "Open the walkthrough",
+      "href": "https://ai-lab-aeo-graphite.vercel.app/#recording"
+    }
+  ],
+  "video": null,
+  "approach": [
+    "Build a panel of buyer questions from product context and buyer research.",
+    "Capture repeated answers and classify the sources that support each recommendation.",
+    "Turn gaps into capability pages, help guides, candid community replies and demos.",
+    "Pair weekly visibility with self-reported discovery and GA4 referral data."
+  ],
+  "showcase": {
+    "title": "The Mercury CRM playbook",
+    "cards": [
+      {
+        "tag": "Dashboard",
+        "title": "Five-step AEO playbook",
+        "body": "Follow the work from buyer research to measurement and the monthly client offer.",
+        "href": "https://ai-lab-aeo-graphite.vercel.app",
+        "link": "Explore the dashboard"
+      },
+      {
+        "tag": "Workbook",
+        "title": "Prompt and citation tracker",
+        "body": "Log evidence from 150 baseline runs and calculate prompt visibility.",
+        "href": "/files/aeo-tracker.xlsx",
+        "link": "Download the tracker"
+      },
+      {
+        "tag": "Recording",
+        "title": "Easy-read script",
+        "body": "Follow the walkthrough with screen cues, adjustable type and reading themes.",
+        "href": "/script/",
+        "link": "Read the script"
+      }
+    ]
+  },
+  "proof": [
+    {
+      "group": "Research and working files",
+      "items": [
+        {
+          "label": "Playbook tracker",
+          "href": "/files/aeo-tracker.xlsx",
+          "meta": "Excel workbook with the prompt set, 150 run slots, citation audit, content actions and weekly measurement."
+        },
+        {
+          "label": "Prompt run log",
+          "href": "/files/aeo-tracker.csv",
+          "meta": "CSV · one row per planned run, ready for a fresh-chat baseline."
+        },
+        {
+          "label": "Strategy brief",
+          "href": "/files/strategy-brief.md",
+          "meta": "Markdown · owned and earned actions, measurement definitions and the agency offer."
+        },
+        {
+          "label": "Prompt pack",
+          "href": "/files/prompt-pack.md",
+          "meta": "Markdown · all 15 buyer questions, evidence sources and the reusable research prompt."
+        }
+      ]
+    }
+  ],
+  "related": []
+}
