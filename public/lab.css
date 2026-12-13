@@ -16,3 +16,4 @@ footer{margin-top:2rem;padding:1.6rem 0;border-top:1px solid #b7c6d1;color:#4961
 @media(max-width:560px){.bb-page{padding:16px 14px 40px}.bb-cohort-hero{padding:24px 18px 60px}.bb-hero-blocks{height:42px}.bb-kpis{grid-template-columns:1fr 1fr}.bb-kpi,.bb-card{padding:16px}.bb-value{font-size:24px}.bb-tab-btn{padding:8px}.brandline{margin-bottom:1.3rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .brandline .mercury-logo{width:106px;height:auto}
+.instructor{position:relative;z-index:1;min-width:0}.instructor .screen strong{margin-bottom:.35rem}#recording{color:inherit}

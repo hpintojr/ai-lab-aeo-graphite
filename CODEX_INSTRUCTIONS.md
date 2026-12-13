@@ -12,7 +12,7 @@ Use one workbook copy for each engine and week. Keep prompt text fixed; use a fr
 
 ## Activate recording
 
-Add presentation.mp4 and presentation-poster.jpg to public/media/ and deploy. The dashboard detects a successful video response and replaces the placeholder with a native player. Both files must use the exact names. Until a signed artifact exists, submission and signature remain separate from the website.
+Add presentation.mp4 and presentation-poster.jpg to public/media/ and deploy. The recording script page detects a successful video response and replaces the placeholder with a native player. Both files must use the exact names. Until a signed artifact exists, submission and signature remain separate from the website.
 
 ## Portfolio
 
