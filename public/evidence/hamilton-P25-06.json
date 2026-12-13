@@ -1,0 +1,13 @@
+{
+  "prompt_id": "P25",
+  "run": 6,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:25+00:00",
+  "answer": "For a local business that wants to **test one workflow first before a full rollout**, the best fit is usually an **AI implementation consultant or partner that offers a pilot-to-production engagement**. Those providers typically do a scoped pilot on one workflow, define success metrics up front, and only expand after the pilot proves value. Examples include **Applied Ops AI** (one workflow in about 10 business days with a pilot group) and **Kiberry** (a 2–3 week pilot for one process) as well as **Manysphere** and **SMSLocal** for pilot-to-production implementation. ([appliedopsai.com](https://appliedopsai.com/?utm_source=openai))\n\nIf you want, I can narrow this down to:\n- **your city/region**\n- **your industry** (medical, legal, retail, home services, etc.)\n- **your budget**\n- or **whether you want strategy-only vs. hands-on build**.",
+  "citations": [
+    "https://appliedopsai.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

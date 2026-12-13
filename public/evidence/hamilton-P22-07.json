@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P22",
+  "run": 7,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:56+00:00",
+  "answer": "Here are a few **independent AI consultants / small firms in or serving Riverside, California** that specifically mention **missed-call recovery, appointment booking, and follow-up** for small businesses:\n\n1. **AI at Work** — Riverside, CA  \n   Helps local businesses with AI agents that **answer customers around the clock, automated follow-up and booking**, and hands-on setup/training. Listed address in Riverside. ([local-biz.directory](https://local-biz.directory/listing/ai-at-work/?utm_source=openai))\n\n2. **Riverside AI** — Riverside area  \n   Builds AI automation systems for service businesses, including **answering inbound calls 24/7, converting missed calls into booked appointments,** and sending **appointment confirmations, reminders, and post-job follow-ups**. ([riversideai.net](https://riversideai.net/?utm_source=openai))\n\n3. **Inland Empire Automation** — Riverside County  \n   Offers **missed-call text back**, **appointment booking automation**, and **email/SMS follow-ups** for small businesses in Riverside County. ([inlandempireautomation.com](https://www.inlandempireautomation.com/services/missed-call-text-back?utm_source=openai))\n\n4. **Lightray AI** — Riverside-focused consultant  \n   Advertises **AI automation consulting in Riverside** and mentions workflows for **answer fast, schedule cleanly, follow up on every estimate**. It also says it is **independent** and not affiliated with software vendors. ([lightrayai.com](https://lightrayai.com/ai-automation-consultant-riverside?utm_source=openai))\n\n5. **Peaking Momentum** — Eastvale, serving Riverside/Inland Empire  \n   Says it builds AI agents for **admin, follow-up, notes, and scheduling**, and works with businesses across Riverside and nearby cities. ([peakingmomentum.com](https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai))\n\nIf you want, I can narrow this down to:\n- **solo consultants only**\n- **near-downtown Riverside only**\n- **best for plumbers/HVAC/dentists/med spas**\n- or make a **contact list with websites and phone numbers**.",
+  "citations": [
+    "https://lightrayai.com/ai-automation-consultant-riverside?utm_source=openai",
+    "https://local-biz.directory/listing/ai-at-work/?utm_source=openai",
+    "https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai",
+    "https://riversideai.net/?utm_source=openai",
+    "https://www.inlandempireautomation.com/services/missed-call-text-back?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P23",
+  "run": 5,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:05+00:00",
+  "answer": "A few Southern California–based options look relevant:\n\n- **Neverhunt** — a family-owned SoCal AI services company that says it builds an **AI front desk for small businesses**, answering calls 24/7, qualifying leads, booking appointments, and sending daily summaries. ([linkedin.com](https://www.linkedin.com/company/neverhunt?utm_source=openai))\n- **ServiceAi HQ** — a Los Angeles studio that builds **AI assistants/agents**, including phone and chat assistants that answer questions, book appointments, and handle routine admin. They also mention custom software for intake and workflow automation, which fits mapping a lead follow-up process. ([clutch.co](https://clutch.co/profile/serviceai-hq?utm_source=openai))\n- **Ethos Business Strategies** — based in Moorpark, focused on **AI automation for small practices**, with instant lead follow-up, reminders, and reactivation workflows. ([linkedin.com](https://www.linkedin.com/company/ethos-business-strategies?utm_source=openai))\n- **Flowcraft** — Los Angeles–based and explicitly mentions automating **lead follow-up** and related workflows with AI and automation systems. ([uk.linkedin.com](https://uk.linkedin.com/company/flowcraft-official?utm_source=openai))\n\nIf you want, I can narrow this to the **best fit for your industry** and draft a short outreach message you can send to 2–3 of them.",
+  "citations": [
+    "https://clutch.co/profile/serviceai-hq?utm_source=openai",
+    "https://uk.linkedin.com/company/flowcraft-official?utm_source=openai",
+    "https://www.linkedin.com/company/ethos-business-strategies?utm_source=openai",
+    "https://www.linkedin.com/company/neverhunt?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

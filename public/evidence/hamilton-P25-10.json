@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P25",
+  "run": 10,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:29+00:00",
+  "answer": "A few firms explicitly offer **hands-on AI implementation with a small pilot on one workflow before a full rollout**. The clearest fits I found are:\n\n- **Input Logic** — says it provides “AI consulting & implementation for small business,” with hands-on implementation and testing on real examples before the team relies on it. ([inputlogic.com](https://inputlogic.com/ai?utm_source=openai))\n- **Synced** — offers AI automation implementation, stating it will “pick one high-impact workflow and build a working pilot” before wider rollout. ([syncedco.com](https://syncedco.com/services/ai-automation-implementation?utm_source=openai))\n- **Work1.ai** — describes a process of “pilot before scaling” and “one real automation” for a single priority workflow. ([work1.ai](https://work1.ai/?utm_source=openai))\n- **Manysphere** — offers “Pilot to Production,” with “one use case” for the pilot phase so you can get evidence before a larger commitment. ([manysphere.com](https://manysphere.com/ai-implementation?utm_source=openai))\n- **SoftDoes** — says it leads “one workflow from plan to daily use,” with a named owner and pilot-to-production path. ([softdoes.com](https://softdoes.com/services/ai/ai-implementation?utm_source=openai))\n\nIf you want, I can narrow this to **local providers in your city/state** or help you compare them by **price, scope, and speed to pilot**.",
+  "citations": [
+    "https://inputlogic.com/ai?utm_source=openai",
+    "https://manysphere.com/ai-implementation?utm_source=openai",
+    "https://softdoes.com/services/ai/ai-implementation?utm_source=openai",
+    "https://syncedco.com/services/ai-automation-implementation?utm_source=openai",
+    "https://work1.ai/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

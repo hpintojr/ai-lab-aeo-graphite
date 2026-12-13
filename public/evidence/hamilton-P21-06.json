@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 6,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:41+00:00",
+  "answer": "For a small service business, the best people to help prototype an AI receptionist are usually:\n\n- **An AI automation/agent builder** who can design the booking flow, tool use, and handoff logic. OpenAI’s guidance emphasizes starting with a narrow workflow, defining tools, and connecting actions like sending texts, updating a CRM, and handing off to a human when needed. ([openai.com](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/?utm_source=openai))\n- **A no-code app prototyping partner** such as **Replit** or **Lovable**, which can rapidly build a working appointment-booking prototype with admin/receptionist views and app integrations. OpenAI’s partner pages explicitly show these tools being used for appointment-booking prototypes. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n- **A CRM integration developer or agency** who can connect the receptionist to your existing CRM, since real deployments often need tool integrations across scheduling systems and CRMs. ([openai.com](https://openai.com/index/ringg/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n- **An OpenAI solutions partner / consultant** experienced in small-business workflows, especially if you want voice, messaging, and CRM updates in one system. OpenAI case studies show these kinds of agents are already used for appointment booking and CRM-connected workflows. ([openai.com](https://openai.com/index/ringg/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you want, I can also help you narrow this down into:\n1. **the cheapest option**,  \n2. **the fastest no-code option**, or  \n3. **the best option for your specific CRM**.",
+  "citations": [
+    "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/?utm_source=openai",
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/index/ringg/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 5,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:41+00:00",
+  "answer": "A good place to start is a **rapid prototyping partner** rather than a traditional software firm. For a small service business, the most relevant options are:\n\n- **Lovable** or **Replit** for quickly building a working prototype of an AI receptionist with booking flows and CRM-style integrations. OpenAI’s plugin pages explicitly show examples for appointment-booking apps, and Replit describes itself as suited for rapid prototyping and internal tools. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n- A **freelance AI app/integration developer** who can wire the receptionist into your existing CRM, scheduling system, and phone/chat channels. OpenAI’s work on SMB tooling and case studies highlights that these kinds of systems often require connecting scheduling tools, CRMs, and conversation workflows. ([openai.com](https://openai.com/index/ringg/?utm_source=openai))\n- A **small AI automation agency or solution consultant** that specializes in customer intake, appointment booking, and CRM integrations. OpenAI’s small-business materials and reports show that customer intake and booking tools are common high-value prototypes for small businesses. ([cdn.openai.com](https://cdn.openai.com/pdf/small-business-jam-report-dec-2025.pdf?utm_source=openai#page=14))\n\nIf you want, I can help you narrow this down into:\n1. **best no-code option**,  \n2. **best freelance hire profile**, or  \n3. **a shortlist of vendors/agencies** based on your CRM.",
+  "citations": [
+    "https://cdn.openai.com/pdf/small-business-jam-report-dec-2025.pdf?utm_source=openai#page=14",
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/index/ringg/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 3,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:36+00:00",
+  "answer": "A few kinds of people can help a small service business prototype this:\n\n1. **An AI automation agency or product studio**  \n   Good if you want a fast prototype that answers calls/texts, books appointments, and syncs with your CRM. Examples include agencies that specifically advertise AI receptionist + CRM/calendar setup for service businesses. ([doitright.agency](https://doitright.agency/services/ai-receptionist/?utm_source=openai))\n\n2. **A freelance AI / workflow automation builder**  \n   Best if you want a lighter, cheaper MVP. Look for someone who can connect telephony, booking, and CRM tools and build the logic for qualification, scheduling, and handoff. The common pattern is: AI receptionist + calendar integration + CRM logging + escalation to a human when needed. ([doitright.agency](https://doitright.agency/services/ai-receptionist/?utm_source=openai))\n\n3. **A no-code / low-code automation specialist**  \n   Useful if your CRM already has an API or built-in integrations. They can stitch together voice/SMS, scheduling, and CRM workflows without a full custom build. ([syvexsystems.com](https://syvexsystems.com/assets/Syvex_AI_Pricing.pdf?utm_source=openai#page=1))\n\n4. **Your CRM vendor or implementation partner**  \n   If the main requirement is “works with our existing CRM,” a CRM consultant can often be the quickest path, especially if the vendor already supports AI receptionist or scheduling integrations. RingCentral, for example, documents AI receptionist/CRM integration paths, and many vendors position their systems around booking plus CRM sync. ([assets.ringcentral.com](https://assets.ringcentral.com/us/datasheet/ai-receptionist-datasheet-8703321369.pdf?utm_source=openai#page=3))\n\nIf you want, I can also help you narrow this to:\n- **the cheapest option**\n- **the fastest MVP**\n- **a vendor shortlist based on your CRM**",
+  "citations": [
+    "https://assets.ringcentral.com/us/datasheet/ai-receptionist-datasheet-8703321369.pdf?utm_source=openai#page=3",
+    "https://doitright.agency/services/ai-receptionist/?utm_source=openai",
+    "https://syvexsystems.com/assets/Syvex_AI_Pricing.pdf?utm_source=openai#page=1"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

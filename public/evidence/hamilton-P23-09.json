@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P23",
+  "run": 9,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:09+00:00",
+  "answer": "A good fit would be an **OpenWorks partner** from OpenAI’s small-business pilot. OpenAI says these partners work directly with local businesses to identify a task or opportunity, explore how AI can help, and build practical skills with the business owner and team. The program is open to independently owned U.S. small businesses, including service firms, and Los Angeles is one of the listed communities. ([openai.com](https://openai.com/openworks/?utm_source=openai))\n\nFor your specific need—**mapping lead follow-up and building an AI front desk pilot**—OpenAI also describes its small-business efforts as supporting process redesign, workflow design, and hands-on AI adoption, which matches that kind of project well. ([openai.com](https://openai.com/index/helping-small-businesses-put-ai-to-work/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you want, I can help you turn this into a short outreach message or a one-page project brief for a local consultant or OpenWorks partner.",
+  "citations": [
+    "https://openai.com/index/helping-small-businesses-put-ai-to-work/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+    "https://openai.com/openworks/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

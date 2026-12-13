@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 9,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:46+00:00",
+  "answer": "A few good options can help a small service business prototype an AI receptionist that books appointments and connects to an existing CRM:\n\n- **Replit** — good for quickly building a working prototype with frontend, backend, database, and auth, and then hosting it so you can test it right away. OpenAI’s example use case explicitly mentions building an appointment scheduler prototype. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n- **Lovable** — good if you want to describe the workflow in plain language and generate a functional app/website, then iterate on it without much coding. OpenAI’s example shows an appointment-booking web app with availability and confirmations. ([openai.com](https://openai.com/ca-ES/business/plugins/lovable/?utm_source=openai))\n- **An OpenAI partner or implementation team** — if you need the receptionist to integrate with a real CRM, handle voice or chat, and reliably complete business actions like scheduling and record updates, OpenAI’s own customer examples show this kind of workflow is usually built with orchestration around tools/data, not just a plain chatbot. ([openai.com](https://openai.com/index/ringg/?trk=public_post_comment-text&utm_source=openai))\n\nIf you want, I can also help you narrow this down to:\n1. **no-code prototype**,  \n2. **custom MVP with CRM integration**, or  \n3. **production-ready voice receptionist**.",
+  "citations": [
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/ca-ES/business/plugins/lovable/?utm_source=openai",
+    "https://openai.com/index/ringg/?trk=public_post_comment-text&utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

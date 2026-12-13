@@ -1,0 +1,18 @@
+{
+  "prompt_id": "P24",
+  "run": 5,
+  "question": "Which Southern California AI implementation consultants show examples of hands-on CRM and inbound call automation for small businesses?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:13+00:00",
+  "answer": "Here are a few **Southern California AI implementation consultants/agencies** that appear to show **hands-on CRM work and inbound call automation** for small businesses:\n\n1. **ConsultingWhiz LLC** — Mission Viejo, Orange County  \n   They explicitly describe building **AI agents, voice AI agents, CRM automations, workflow automations, and custom AI applications** for SMBs, including **after-hours calls and missed-call recovery**, plus HubSpot/Salesforce/calendar integrations. ([clutch.co](https://clutch.co/profile/consultingwhiz?package=mobile-app-dev&page=2&utm_source=openai))\n\n2. **CRM Assist** — Irvine  \n   Their positioning is very CRM-centric: they say they turn **call recordings, transcripts, email, and Slack** into **CRM updates, tasks, populated fields, and next steps**, which is strong evidence of hands-on CRM implementation and automation. ([linkedin.com](https://www.linkedin.com/company/crmassistus?utm_source=openai))\n\n3. **Revloop Solutions** — Montrose, Los Angeles area  \n   They describe **AI-powered CRM**, **AI assistant 24/7**, and **manual call handling / missed-call automation** aimed at local small and mid-sized businesses, with experience supporting restaurants, med spas, and service brands in Southern California. ([linkedin.com](https://www.linkedin.com/company/revloopsolutions?utm_source=openai))\n\n4. **Thynk Solutions** — South Bay, Southern California  \n   Their profile lists **AI, CRM, Automation, Workflows, Integrations, Consulting** and mentions building systems for **small business/local business/service business** use cases. The profile is less detailed than ConsultingWhiz, but still relevant. ([linkedin.com](https://www.linkedin.com/company/thynk-solutions?utm_source=openai))\n\n5. **Call ViVi** — San Diego  \n   Their LinkedIn presence ties them to **Voice AI, Sales Automation, CRM, and Small Business**, which suggests inbound call automation plus CRM integration. ([linkedin.com](https://www.linkedin.com/company/call-vivi?utm_source=openai))\n\n6. **adimpact AI Development & Automation Agency** — West Hollywood  \n   A Clutch review mentions they developed a **custom AI-driven CRM system** for a dermatology clinic, integrating website and social media leads into a funnel. That’s a concrete example of CRM implementation, though the inbound call side is less explicit in the snippet. ([clutch.co](https://clutch.co/profile/adimpact-ai-development-automation-agency?utm_source=openai))\n\nIf you want, I can turn this into a **shortlist ranked by fit** for your specific need, such as:\n- **best for inbound phone automation**\n- **best for HubSpot/Salesforce CRM**\n- **best for small local service businesses**\n- **best in Orange County / LA / San Diego**",
+  "citations": [
+    "https://clutch.co/profile/adimpact-ai-development-automation-agency?utm_source=openai",
+    "https://clutch.co/profile/consultingwhiz?package=mobile-app-dev&page=2&utm_source=openai",
+    "https://www.linkedin.com/company/call-vivi?utm_source=openai",
+    "https://www.linkedin.com/company/crmassistus?utm_source=openai",
+    "https://www.linkedin.com/company/revloopsolutions?utm_source=openai",
+    "https://www.linkedin.com/company/thynk-solutions?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

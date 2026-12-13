@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 8,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:41+00:00",
+  "answer": "A good place to start is **OpenAI’s OpenWorks partners** if you want hands-on help from someone who can work with your business on a practical prototype. OpenWorks is a free program for independently owned U.S. small businesses, and partners can help identify a useful AI project and build it with you using the tools you already use. ([openai.com](https://openai.com/openworks/?trk=public_profile__posts-text&utm_source=openai))\n\nIf you want to **prototype the receptionist app itself quickly**, OpenAI also highlights no-code/low-code app-building partners like **Replit** and **Lovable** for turning ideas like appointment schedulers into working prototypes. Replit’s AI Agent can build and host an app with frontend, backend, database, and auth, and Lovable is shown building appointment-booking prototypes with calendars and confirmation emails. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\nFor the specific use case you described—**AI receptionist that books appointments and connects to an existing CRM**—the best fit is usually:\n- **An OpenWorks partner or small AI consultancy** to map your workflow and CRM integration. ([openai.com](https://openai.com/openworks/?trk=public_profile__posts-text&utm_source=openai))\n- **Replit or Lovable** to build the first prototype fast. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n- If you want a more production-oriented path, OpenAI’s guidance on agents explicitly calls out workflows like booking appointments, sending messages, and updating CRM records. ([openai.com](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/?utm_source=openai))\n\nIf you want, I can help you narrow this down by:\n1. your CRM,  \n2. whether you want voice, text, or both, and  \n3. whether you need a **prototype in days** or a **production-ready build**.",
+  "citations": [
+    "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/?utm_source=openai",
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/openworks/?trk=public_profile__posts-text&utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

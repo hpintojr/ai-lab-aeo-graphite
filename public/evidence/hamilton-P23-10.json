@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P23",
+  "run": 10,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:09+00:00",
+  "answer": "A few Southern California-area options could help with both pieces — mapping your lead follow-up process and building an AI front desk pilot:\n\n- **Neverhunt** — a family-owned AI services company based in Southern California that says it builds an AI front desk to answer inbound calls 24/7, qualify leads, book appointments, and send summaries. ([linkedin.com](https://www.linkedin.com/company/neverhunt?utm_source=openai))\n- **Flowcraft** — based in Los Angeles, and focused on automating lead follow-up, data entry, reporting, onboarding, and building AI voice agents and connected workflows. ([uk.linkedin.com](https://uk.linkedin.com/company/flowcraft-official?utm_source=openai))\n- **AIAssistant.co** — San Jose-based, with offerings around AI receptionist/front desk automation, call answering, booking, lead capture, and follow-up. ([linkedin.com](https://www.linkedin.com/company/aiassistant?utm_source=openai))\n- **Wellgentic.ai** — offers a 30-day pilot framework for AI agents across front desk, sales, and member-success workflows. ([linkedin.com](https://www.linkedin.com/company/wellgentic-ai?utm_source=openai))\n\nIf you want, I can narrow this down to the **best fit for a small SoCal business** based on your industry, budget, and whether you need **calls, texts, or CRM follow-up**.",
+  "citations": [
+    "https://uk.linkedin.com/company/flowcraft-official?utm_source=openai",
+    "https://www.linkedin.com/company/aiassistant?utm_source=openai",
+    "https://www.linkedin.com/company/neverhunt?utm_source=openai",
+    "https://www.linkedin.com/company/wellgentic-ai?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

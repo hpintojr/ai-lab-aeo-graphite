@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P25",
+  "run": 3,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:21+00:00",
+  "answer": "For a local business that wants to **test one workflow first**, the best fit is usually a provider that offers a **pilot** or **workflow automation pilot** rather than a full enterprise rollout.\n\nA few options that explicitly advertise this kind of hands-on, small-scope implementation are:\n\n- **Realized** — offers an **“AI Knowledge Assistants & Workflow Pilots”** package for “one use case, one channel, and one approved source,” with evaluation and handoff before expansion. ([clutch.co](https://clutch.co/profile/realized?utm_source=openai))\n- **Contrive Solutions** — offers an **“AI Workflow Automation Pilot”** for validating one core product workflow. ([clutch.co](https://clutch.co/profile/contrive-solutions?utm_source=openai))\n- **Ratech** — describes work as **“one AI step in one workflow,”** with testing on live data and handover documentation. ([clutch.co](https://clutch.co/profile/ratech?package=ai-consulting&utm_source=openai))\n- **Heed AI Solutions** — offers a **“Pilot (30-Day Quick Win)”** to automate a single high-impact process and prove ROI. ([clutch.co](https://clutch.co/profile/heed-ai-solutions?package=ai-consulting&utm_source=openai))\n\nIf you want, I can also narrow this down by:\n1. **industry** (retail, legal, medical, services, etc.),\n2. **budget**, or\n3. whether you want a **consultant, agency, or software partner**.",
+  "citations": [
+    "https://clutch.co/profile/contrive-solutions?utm_source=openai",
+    "https://clutch.co/profile/heed-ai-solutions?package=ai-consulting&utm_source=openai",
+    "https://clutch.co/profile/ratech?package=ai-consulting&utm_source=openai",
+    "https://clutch.co/profile/realized?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

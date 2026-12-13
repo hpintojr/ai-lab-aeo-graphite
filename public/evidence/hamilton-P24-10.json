@@ -1,0 +1,11 @@
+{
+  "prompt_id": "P24",
+  "run": 10,
+  "question": "Which Southern California AI implementation consultants show examples of hands-on CRM and inbound call automation for small businesses?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:18+00:00",
+  "answer": "I couldn’t verify specific Southern California consultants from live web results because the search returned no usable matches before hitting the tool limit.\n\nIf you want, I can still help in one of two ways:\n1. **Draft a vetted shortlist criteria** you can use to screen local consultants for hands-on CRM + inbound call automation.\n2. **Suggest likely types of firms to look for** in Southern California, such as:\n   - CRM implementation agencies\n   - AI workflow automation consultants\n   - contact-center automation specialists\n   - RevOps / sales ops consultancies serving SMBs\n\nIf you’d like, I can also give you a **ready-to-use shortlist template** with fields like:\n- CRM platforms supported\n- inbound call routing / IVR / voice AI experience\n- SMB case studies\n- integrations with HubSpot, Salesforce, Zoho, or GoHighLevel\n- local presence in Los Angeles, Orange County, San Diego, or Inland Empire",
+  "citations": [],
+  "named_in_answer": false,
+  "site_cited": false
+}

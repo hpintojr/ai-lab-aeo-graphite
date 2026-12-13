@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P25",
+  "run": 1,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:21+00:00",
+  "answer": "For a local business that wants to **test one workflow first** before a full rollout, the best fit is usually a provider that offers **AI consulting and implementation with pilots/proof-of-concept**, not a big-bang deployment. Gartner describes these services as including **strategy, pilot use cases, and deployment planning**, which matches a “start small, then scale” approach. ([gartner.com](https://www.gartner.com/reviews/market/generative-ai-consulting-and-implementation-services?utm_source=openai))\n\nPractical options include:\n\n- **AI implementation consultants / agencies** that explicitly offer a **pilot or proof-of-concept** for one workflow before scaling. ([gartner.com](https://www.gartner.com/reviews/market/generative-ai-consulting-and-implementation-services?utm_source=openai))\n- **System integrators** like **NTT DATA**, which advertises development of **pilot use cases**, customization, and deployment strategies. ([gartner.com](https://www.gartner.com/reviews/market/generative-ai-consulting-and-implementation-services?utm_source=openai))\n- Larger enterprise providers such as **Accenture**-style implementation teams, which focus on hands-on deployment support and real business workflows. ([forbes.com](https://www.forbes.com/sites/rachelwells/2025/12/03/openai-certifications-roll-out-to-10000-employees-openai-confirms/?utm_source=openai))\n\nIf you want, I can also help you narrow this down to:\n1. **a local consultant**,  \n2. **a small agency**, or  \n3. **a budget-friendly pilot package** for a specific workflow like customer support, scheduling, invoicing, or lead follow-up.",
+  "citations": [
+    "https://www.forbes.com/sites/rachelwells/2025/12/03/openai-certifications-roll-out-to-10000-employees-openai-confirms/?utm_source=openai",
+    "https://www.gartner.com/reviews/market/generative-ai-consulting-and-implementation-services?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

@@ -1,0 +1,20 @@
+{
+  "prompt_id": "P22",
+  "run": 5,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:51+00:00",
+  "answer": "Here are a few **independent AI consultants / small-firm automators in the Riverside, California area** that appear to help small businesses with **missed-call text-back, appointment booking, reminders, and follow-up automation**:\n\n1. **Riverside AI** — Riverside-based and explicitly offers AI phone answering, missed-call conversion, appointment booking, reminders, and post-job follow-up. ([riversideai.net](https://riversideai.net/?utm_source=openai))  \n2. **AI at Work** — Listed as an AI consultant in Riverside with an “AI Opportunity Assessment,” automated follow-up, booking, and AI agents for business. ([local-biz.directory](https://local-biz.directory/listing/ai-at-work/?utm_source=openai))  \n3. **Peaking Momentum** — Based in Eastvale and serving Riverside/Inland Empire; mentions building AI appointment-setter systems for local businesses. ([peakingmomentum.com](https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai))  \n4. **TACTICDEV** — Serves Riverside/Inland Empire and offers appointment reminders plus follow-up systems for small businesses. ([tacticdev.com](https://tacticdev.com/inland-empire?utm_source=openai))  \n5. **Willix AI** — Riverside/Inland Empire location page specifically mentions “Missed Call Text Back” and business automation. ([willixai.com](https://willixai.com/locations/inland-empire/riverside?utm_source=openai))  \n6. **Inland Empire Automation** — Riverside County-focused and says it helps small businesses with automated lead capture, follow-ups, and appointment booking. ([inlandempireautomation.com](https://www.inlandempireautomation.com/?utm_source=openai))  \n7. **AutomateNexus** — Riverside location page highlights missed-call text-back and appointment reminders. ([automatenexus.com](https://automatenexus.com/locations/california/riverside?utm_source=openai))  \n8. **AutomaWorks** — Serves Riverside and nearby SoCal markets; offers AI appointment booking/rescheduling and instant text-back after missed calls. ([automaworks.ai](https://automaworks.ai/?utm_source=openai))  \n\nIf you want, I can narrow this to:\n- **truly one-person independent consultants only**\n- **local Riverside city limits only**\n- **best options for HVAC, dental, medical, or home services**",
+  "citations": [
+    "https://automatenexus.com/locations/california/riverside?utm_source=openai",
+    "https://automaworks.ai/?utm_source=openai",
+    "https://local-biz.directory/listing/ai-at-work/?utm_source=openai",
+    "https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai",
+    "https://riversideai.net/?utm_source=openai",
+    "https://tacticdev.com/inland-empire?utm_source=openai",
+    "https://willixai.com/locations/inland-empire/riverside?utm_source=openai",
+    "https://www.inlandempireautomation.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

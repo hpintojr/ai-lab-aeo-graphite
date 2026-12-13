@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P23",
+  "run": 8,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:05+00:00",
+  "answer": "A few Southern California consultants and agencies appear to fit that need, depending on whether you want process mapping, AI front desk setup, or both:\n\n- **Gian McCoy / Hanshiro Inc.** — focuses on Southern California medical, dental, and specialty practices, with services that include **marketing automation audits**, **lead follow-up workflow review**, and **AI receptionist consulting**. He positions himself as the single point of contact for configuring and reviewing an AI front desk/vendor setup. ([gianmccoy.com](https://gianmccoy.com/faq?utm_source=openai))\n- **Piedmont Avenue Consulting** — offers **AI phone answering, appointment setting, email management, and follow-up**, and explicitly says it helps businesses map the sales process and customer journey before implementing systems. ([piedmontave.com](https://piedmontave.com/ai/ai-consulting-los-angeles-orange-county/?utm_source=openai))\n- **Offstage** — builds AI agents for LA businesses, including **lead follow-up for real estate teams** and **front-desk admin for clinics**. ([offstagelabs.com](https://offstagelabs.com/locations/los-angeles/?utm_source=openai))\n- **ConsultingWhiz** — specializes in **AI lead follow-up automation**, including fast responses to new leads and multi-step follow-up sequences for Southern California businesses. ([consultingwhiz.com](https://www.consultingwhiz.com/solutions/ai-lead-proposal-follow-up-automation/?utm_source=openai))\n- **SoCal AI Works** — does **AI consulting for small businesses**, including custom AI tools and automation pipelines, with a focus on finding where AI is worth using and helping teams adopt it. ([socalaiworks.com](https://socalaiworks.com/?utm_source=openai))\n\nIf you want, I can narrow this to:\n1. **general small business consultants**,  \n2. **clinic/dental/front-desk specialists**, or  \n3. **Orange County / LA / Inland Empire specifically**.",
+  "citations": [
+    "https://gianmccoy.com/faq?utm_source=openai",
+    "https://offstagelabs.com/locations/los-angeles/?utm_source=openai",
+    "https://piedmontave.com/ai/ai-consulting-los-angeles-orange-county/?utm_source=openai",
+    "https://socalaiworks.com/?utm_source=openai",
+    "https://www.consultingwhiz.com/solutions/ai-lead-proposal-follow-up-automation/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

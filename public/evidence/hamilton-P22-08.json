@@ -1,0 +1,20 @@
+{
+  "prompt_id": "P22",
+  "run": 8,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:56+00:00",
+  "answer": "Here are some **independent AI consultants / small agencies in or serving Riverside, California** that appear to help small businesses with **missed-call recovery, appointment follow-up, scheduling, and lead automation**:\n\n1. **AI at Work** — Riverside-focused AI consultant directory listing. They say they help businesses with AI agents that **answer customers around the clock**, **automated follow-up**, and **booking**. ([local-biz.directory](https://local-biz.directory/listing/ai-at-work/?utm_source=openai))\n\n2. **Riverside AI** — Builds and manages AI automation systems for service businesses, including **lead response, calls, scheduling, and follow-up**; they specifically mention **missed-call text follow-ups** and appointment reminders. ([riversideai.net](https://riversideai.net/?utm_source=openai))\n\n3. **Obsidian AI Technologies** — Based on service business support in the Inland Empire, including **missed-call recovery**, **AI receptionist setup**, **new-lead follow-up**, and **estimate follow-up**. ([obsidianaitechnologies.com](https://obsidianaitechnologies.com/about?utm_source=openai))\n\n4. **Ultimate AI Office Master** — A one-person business in Riverside County offering **AI phone answering**, **24/7 call and text answering**, and **appointment booking**. ([ultimateaiofficemaster.com](https://ultimateaiofficemaster.com/?utm_source=openai))\n\n5. **Peaking Momentum** — An AI consultant serving Inland Empire businesses from Eastvale, building AI agents for **admin, follow-up, notes, and scheduling**. ([peakingmomentum.com](https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai))\n\n6. **Inland Empire Automation** — Serves Riverside County and focuses on **lead response, follow-up, appointment booking, and customer communication**; they explicitly mention help with **missed calls**. ([inlandempireautomation.com](https://www.inlandempireautomation.com/?utm_source=openai))\n\n7. **AutomaWorks** — Not Riverside-only, but serves Southern California including Riverside; offers **AI appointment booking/rescheduling**, **follow-up**, and instant text-back after missed calls. ([automaworks.ai](https://automaworks.ai/?utm_source=openai))\n\n8. **Voksha** — Riverside AI receptionist service with **appointment booking** and AI answering for local businesses. ([voksha.com](https://voksha.com/ai-receptionist/riverside-ca/?utm_source=openai))\n\nIf you want, I can narrow this to:\n- **true solo consultants only**\n- **Riverside city only** vs. **Riverside County / Inland Empire**\n- **phone-answering / missed-call recovery specialists**\n- or give you a **shortlist with websites, pricing clues, and contact info**.",
+  "citations": [
+    "https://automaworks.ai/?utm_source=openai",
+    "https://local-biz.directory/listing/ai-at-work/?utm_source=openai",
+    "https://obsidianaitechnologies.com/about?utm_source=openai",
+    "https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai",
+    "https://riversideai.net/?utm_source=openai",
+    "https://ultimateaiofficemaster.com/?utm_source=openai",
+    "https://voksha.com/ai-receptionist/riverside-ca/?utm_source=openai",
+    "https://www.inlandempireautomation.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

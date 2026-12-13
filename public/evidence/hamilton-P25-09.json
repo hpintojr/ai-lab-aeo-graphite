@@ -1,0 +1,11 @@
+{
+  "prompt_id": "P25",
+  "run": 9,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:29+00:00",
+  "answer": "If you want someone to **do the implementation with you, start with one workflow, and prove it works before a broader rollout**, look for an **AI implementation consultant, AI automation agency, or fractional AI operations partner**.\n\nThey typically offer:\n- **Workflow discovery** to pick one high-value process\n- **Pilot implementation** on a single use case\n- **Hands-on setup and integration** with your existing tools\n- **Measurement and iteration** before scaling\n\nFor a local business, the best fit is usually a provider that advertises:\n- **“pilot,” “proof of concept,” or “MVP”**\n- **“done-for-you” implementation**\n- **small-business AI automation**\n- **workflow automation with AI**\n\nIf you want, I can help you find:\n1. a **local provider near you**,  \n2. a **freelance consultant**, or  \n3. a **small agency** that specializes in a one-workflow pilot.",
+  "citations": [],
+  "named_in_answer": false,
+  "site_cited": false
+}

@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P25",
+  "run": 2,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:21+00:00",
+  "answer": "A few providers explicitly offer **hands-on, one-workflow AI pilots** for small/local businesses before a broader rollout. The clearest matches I found are:\n\n- **Friday** — advertises “one workflow for one process” with a pilot before it runs alone, aimed at U.S. small businesses. ([doitwithfriday.com](https://www.doitwithfriday.com/?utm_source=openai))\n- **ForthClover** — offers an “AI Agent Pilot” for **one workflow live in 14 days**, designed to prove ROI before scaling. ([forthclover.tech](https://www.forthclover.tech/agent-pilot?utm_source=openai))\n- **Waymaker Agency** — has a **“one-workflow pilot”** as part of its AI adoption/implementation services. ([agency.waymaker.cx](https://agency.waymaker.cx/ai-workflow-implementation?utm_source=openai))\n- **Manysphere** — frames its service as **pilot to production**, starting with one use case and expanding after evidence. ([manysphere.com](https://manysphere.com/ai-implementation?utm_source=openai))\n- **Local Forge Systems** — says to **start with one useful workflow, then expand when it earns its place**. ([localforgesystems.com](https://www.localforgesystems.com/services/ai-implementation?utm_source=openai))\n\nIf you want, I can narrow this down to:\n1. **the best fit for a local service business** (like law, home services, medical, or retail), or  \n2. **the cheapest/fastest pilot option**.",
+  "citations": [
+    "https://agency.waymaker.cx/ai-workflow-implementation?utm_source=openai",
+    "https://manysphere.com/ai-implementation?utm_source=openai",
+    "https://www.doitwithfriday.com/?utm_source=openai",
+    "https://www.forthclover.tech/agent-pilot?utm_source=openai",
+    "https://www.localforgesystems.com/services/ai-implementation?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

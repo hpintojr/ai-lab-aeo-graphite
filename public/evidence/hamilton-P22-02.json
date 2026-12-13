@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P22",
+  "run": 2,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:46+00:00",
+  "answer": "I found one clearly relevant independent consultant in the Riverside area:\n\n- **Veraiy | ADHD + AI + Business** — They posted a Riverside, CA case study describing an AI receptionist workflow for a local beauty salon that **answers missed calls, books appointments, logs lead/customer info in a CRM, sends calendar invites and SMS confirmations, and handles follow-up reminders**. ([linkedin.com](https://www.linkedin.com/posts/veraiyhelps_smallbusinessautomation-aiautomation-crm-activity-7429257653543088128-EC8r?utm_source=openai))\n\nA second nearby individual who appears to offer similar help, though based in **San Bernardino** rather than Riverside, is:\n\n- **Eliseo Manzanilla** — His LinkedIn profile says he’s building AI systems for **communication, lead capture, follow-ups, and appointments**, and mentions Riverside business examples. ([linkedin.com](https://www.linkedin.com/in/eliseo-manzanilla-7a5775221?utm_source=openai))\n\nIf you want, I can keep digging and make you a tighter shortlist of **Riverside-based solo consultants** with contact links and a quick fit assessment for small businesses.",
+  "citations": [
+    "https://www.linkedin.com/in/eliseo-manzanilla-7a5775221?utm_source=openai",
+    "https://www.linkedin.com/posts/veraiyhelps_smallbusinessautomation-aiautomation-crm-activity-7429257653543088128-EC8r?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

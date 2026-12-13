@@ -1,0 +1,21 @@
+{
+  "prompt_id": "P24",
+  "run": 6,
+  "question": "Which Southern California AI implementation consultants show examples of hands-on CRM and inbound call automation for small businesses?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:13+00:00",
+  "answer": "Here are several Southern California AI implementation consultants/agencies that show **hands-on CRM + inbound call automation** examples for small businesses:\n\n- **Friction Fix (Los Angeles / Southern California)** — shows examples like **call booking** and **a phone that answers for an electrical and plumbing company**, plus custom CRM workflow automation. ([frictionfix.io](https://frictionfix.io/?utm_source=openai))\n- **Gian McCoy (Los Angeles-based)** — describes implementing **CRM, email, and workflow automation** for small and mid-sized businesses, including **lead capture, routing, follow-up sequences, and call handling**. ([gianmccoy.com](https://gianmccoy.com/faq?utm_source=openai))\n- **SoCal AI Works** — emphasizes **hands-on training on your team’s actual work** and references automations that send new leads to a CRM, suggesting practical implementation support rather than just strategy. ([socalaiworks.com](https://socalaiworks.com/?utm_source=openai))\n- **ConsultingWhiz (Orange County / SoCal)** — explicitly offers **AI phone answering, AI receptionists, missed-call recovery, workflow automation, and integrations** for service businesses. ([consultingwhiz.com](https://www.consultingwhiz.com/?utm_source=openai))\n- **Bushe AI Consulting (Los Angeles / Orange County / Inland Empire / San Diego)** — positions itself as **hands-on implementation** for small businesses across Southern California. ([bushe.co](https://bushe.co/ai-consulting/?utm_source=openai))\n- **WOM.AI (San Diego)** — focuses on small-business workflow automation where **calls, texts, leads, and bookings feed one CRM**. ([womai.org](https://womai.org/?utm_source=openai))\n- **SersweAI (San Diego)** — says it designs and operates **lead response, follow-up, and back-office automation systems** and includes a case example of **replacing HubSpot with a custom CRM and auto-responder**. ([sersweai.com](https://sersweai.com/?utm_source=openai))\n- **Stack Consulting AI (Orange County / SoCal)** — provides examples of **CRM connections, inbound IVR, and inbound forms triggering an AI follow-up call within 5 minutes**. ([stackconsultingai.com](https://stackconsultingai.com/services/ai-consulting-orange-county?utm_source=openai))\n- **Think Tank** — serves Los Angeles-area local businesses with examples of **AI agents answering leads, booking appointments, updating CRM, and missed-call text-back**. ([thinktankadagency.com](https://thinktankadagency.com/ai-solutions-local-business?utm_source=openai))\n\nIf you want, I can also turn this into a **shortlist of the best 3 for a small service business** based on your CRM (HubSpot, GoHighLevel, Zoho, etc.) and whether you need **phone answering, missed-call text-back, or appointment booking**.",
+  "citations": [
+    "https://bushe.co/ai-consulting/?utm_source=openai",
+    "https://frictionfix.io/?utm_source=openai",
+    "https://gianmccoy.com/faq?utm_source=openai",
+    "https://sersweai.com/?utm_source=openai",
+    "https://socalaiworks.com/?utm_source=openai",
+    "https://stackconsultingai.com/services/ai-consulting-orange-county?utm_source=openai",
+    "https://thinktankadagency.com/ai-solutions-local-business?utm_source=openai",
+    "https://womai.org/?utm_source=openai",
+    "https://www.consultingwhiz.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

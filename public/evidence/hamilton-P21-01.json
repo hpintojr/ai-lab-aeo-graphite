@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P21",
+  "run": 1,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:36+00:00",
+  "answer": "A few kinds of help can prototype this well:\n\n- **An AI/product studio or software + AI consultancy** that can wire up the receptionist workflow, booking logic, and CRM integration.\n- **A no-code/rapid app builder** if you want a fast proof of concept before custom development.\n- **A local OpenWorks partner** if you’re a U.S. small business and want hands-on help using the tools you already have. OpenWorks is specifically set up to help small businesses build practical AI projects with support from a partner. ([openai.com](https://openai.com/openworks/?_bhlid=95dad77d51bc7a8a3c114b477e8524bcc05e9403&utm_source=openai))\n- **Replit or Lovable** if you want to quickly prototype a working booking app or internal tool from a prompt; OpenAI’s pages describe them as useful for building app prototypes, including appointment booking flows. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\nIf you want, I can also help you narrow this down to:\n1. **lowest cost**,  \n2. **fastest to prototype**, or  \n3. **best for CRM integration**.",
+  "citations": [
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/openworks/?_bhlid=95dad77d51bc7a8a3c114b477e8524bcc05e9403&utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

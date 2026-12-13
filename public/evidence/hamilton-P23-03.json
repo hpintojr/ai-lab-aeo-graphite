@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P23",
+  "run": 3,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:01+00:00",
+  "answer": "A few Southern California–based options that appear relevant are:\n\n- **Neverhunt** — a family-owned Southern California AI services company that says it builds an **AI front desk** for small businesses, including call answering, lead qualification, appointment booking, and daily summaries. ([linkedin.com](https://www.linkedin.com/company/neverhunt?utm_source=openai))\n- **Flowcraft** — Los Angeles–based, and explicitly says it automates **lead follow-up** and other repetitive workflows with AI/automation systems. ([uk.linkedin.com](https://uk.linkedin.com/company/flowcraft-official?utm_source=openai))\n- **AIAssistant.co** — San Jose–based, but focused on **front desk automation**, lead capture, appointment booking, and follow-up. ([linkedin.com](https://www.linkedin.com/company/aiassistant?utm_source=openai))\n\nIf you want, I can narrow this to:\n1. **Southern California only**,  \n2. **the best fit for a small business pilot**, or  \n3. **someone who can map the process first and then build the AI front desk**.",
+  "citations": [
+    "https://uk.linkedin.com/company/flowcraft-official?utm_source=openai",
+    "https://www.linkedin.com/company/aiassistant?utm_source=openai",
+    "https://www.linkedin.com/company/neverhunt?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

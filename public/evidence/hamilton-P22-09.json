@@ -1,0 +1,20 @@
+{
+  "prompt_id": "P22",
+  "run": 9,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:56+00:00",
+  "answer": "Here are some independent AI consultants/automation providers in or serving **Riverside, California** that specifically mention **missed-call handling, appointment booking, and follow-up** for small businesses:\n\n1. **Riverside AI**  \n   Focuses on AI-powered automation for service businesses, including **inbound call handling, scheduling, and follow-up**. Their site explicitly mentions turning **missed calls into booked appointments** and sending **appointment confirmations, reminders, and post-job follow-ups**. ([riversideai.net](https://riversideai.net/?utm_source=openai))\n\n2. **Inland Empire Automation**  \n   Serves **Riverside County** and says it helps small businesses automate **lead response, follow-up, appointment booking, and customer communication**. It also mentions reducing missed opportunities and automating customer communication. ([inlandempireautomation.com](https://www.inlandempireautomation.com/?utm_source=openai))\n\n3. **TACTICDEV**  \n   Based in Southern California and serving Riverside/Inland Empire businesses. They mention setting up **follow-up systems**, including **appointment reminders and easy rescheduling links**, to keep jobs from slipping through. ([tacticdev.com](https://tacticdev.com/inland-empire?utm_source=openai))\n\n4. **Lithium SEO / Riverside AI Systems**  \n   Offers Riverside-focused AI consulting and automation, with common builds including **voice AI agents, appointment routing, quote follow-up, and review requests**. ([lithiumseo.com](https://lithiumseo.com/riverside-california-ai-systems/?utm_source=openai))\n\n5. **Appyweb**  \n   Lists an **AI automation agency in Riverside, CA** and describes systems that handle the phone line, calendar, CRM, and texts, including **missed calls and appointment follow-up**. ([appyweb.us](https://appyweb.us/locations/california/riverside/?utm_source=openai))\n\n6. **AutomateNexus**  \n   Provides Riverside automation services and explicitly calls out a **“Missed-Call Text-Back”** workflow, plus **appointment reminders** and follow-up automation. ([automatenexus.com](https://automatenexus.com/locations/california/riverside?utm_source=openai))\n\n7. **SoCal AI Works**  \n   A Southern California AI consulting shop that says it helps small businesses with **missed calls, web forms, and automation pipelines**. ([socalaiworks.com](https://socalaiworks.com/?utm_source=openai))\n\n8. **AutomaWorks**  \n   Serves small businesses across Riverside and nearby areas with systems that **answer every call, book jobs, and follow up with leads**, including **AI appointment booking and rescheduling**. ([automaworks.ai](https://automaworks.ai/?utm_source=openai))\n\nIf you want, I can narrow this to:\n- **true local Riverside-only providers**\n- **lowest-cost options**\n- **best for dentists/med spas/home services**\n- or I can put these into a **comparison table with services, location, and likely fit**.",
+  "citations": [
+    "https://appyweb.us/locations/california/riverside/?utm_source=openai",
+    "https://automatenexus.com/locations/california/riverside?utm_source=openai",
+    "https://automaworks.ai/?utm_source=openai",
+    "https://lithiumseo.com/riverside-california-ai-systems/?utm_source=openai",
+    "https://riversideai.net/?utm_source=openai",
+    "https://socalaiworks.com/?utm_source=openai",
+    "https://tacticdev.com/inland-empire?utm_source=openai",
+    "https://www.inlandempireautomation.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

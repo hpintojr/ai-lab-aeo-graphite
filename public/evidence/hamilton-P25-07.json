@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P25",
+  "run": 7,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:25+00:00",
+  "answer": "A few providers explicitly offer **hands-on AI implementation with a small pilot first**—so a local business can test **one workflow before a full rollout**.\n\nGood fits from the search results:\n- **Synced** — says they “pick one high-impact workflow and build a working pilot,” then expand if it proves useful. ([syncedco.com](https://syncedco.com/services/ai-automation-implementation?utm_source=openai))\n- **Neocorpora** — offers an “AI Pilot” focused on building the smallest workflow that proves value in the real business. ([neocorpora.com](https://neocorpora.com/services/ai-implementation/?utm_source=openai))\n- **OZ Digital** — has a “Power Platform + AI Workflow Pilot,” a hands-on 4-week engagement to automate a real workflow before scaling. ([followoz.com](https://followoz.com/services/ai-business-solutions/power-platform-ai-workflow-pilot/?utm_source=openai))\n- **TightSlice** — markets AI automation for small businesses and emphasizes hands-on setup and implementation. ([tightslice.com](https://tightslice.com/?utm_source=openai))\n- **Eloré Consulting** — describes “ongoing strategy and hands-on execution” and starting with the workflow that saves time fastest. ([eloreconsulting.com](https://eloreconsulting.com/?utm_source=openai))\n\nIf you want, I can narrow this down to:\n1. **local/in-person providers only**,  \n2. **cheapest pilot options**, or  \n3. **providers near your city**.",
+  "citations": [
+    "https://eloreconsulting.com/?utm_source=openai",
+    "https://followoz.com/services/ai-business-solutions/power-platform-ai-workflow-pilot/?utm_source=openai",
+    "https://neocorpora.com/services/ai-implementation/?utm_source=openai",
+    "https://syncedco.com/services/ai-automation-implementation?utm_source=openai",
+    "https://tightslice.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

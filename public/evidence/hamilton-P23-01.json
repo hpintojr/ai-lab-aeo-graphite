@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P23",
+  "run": 1,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:01+00:00",
+  "answer": "A few Southern California firms look like strong fits for that kind of project:\n\n- **ConsultingWhiz** in Mission Viejo: they specifically do **AI agents, voice AI, workflow automations, CRM automations, and lead capture/booking** for SMBs across Southern California. They also talk about measurable outcomes like faster lead response and more booked appointments. ([clutch.co](https://clutch.co/profile/consultingwhiz?package=mobile-app-dev&page=2&utm_source=openai))\n- **Frenchy Digital** in Los Angeles: they build **AI receptionists/front-desk agents** that answer phones, qualify leads, book appointments, and connect into business systems, which is very close to an AI front desk pilot. ([clutch.co](https://clutch.co/profile/frenchy-digital?utm_source=openai))\n- **TaskSpace AI** in Redlands: they focus on **revenue recovery**, including missed calls, cold estimates, dead leads, and follow-up workflows for small businesses, especially home services. ([clutch.co](https://clutch.co/profile/taskspace-ai?utm_source=openai))\n- **ServiceAi HQ** in California: they build AI agents and custom software for small businesses, with an emphasis on learning how the operation really runs before shipping something practical. ([clutch.co](https://clutch.co/profile/serviceai-hq?utm_source=openai))\n- **Ratech**: they explicitly mention **process mapping** and AI agents that answer and qualify inbound leads, plus pilot planning. ([clutch.co](https://clutch.co/profile/ratech?package=artificial-intellige&utm_source=openai))\n\nIf you want, I can narrow this to:\n1. **best for a local in-person Southern California engagement**,  \n2. **best budget option**, or  \n3. **best for home services / law / medical / retail**.",
+  "citations": [
+    "https://clutch.co/profile/consultingwhiz?package=mobile-app-dev&page=2&utm_source=openai",
+    "https://clutch.co/profile/frenchy-digital?utm_source=openai",
+    "https://clutch.co/profile/ratech?package=artificial-intellige&utm_source=openai",
+    "https://clutch.co/profile/serviceai-hq?utm_source=openai",
+    "https://clutch.co/profile/taskspace-ai?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

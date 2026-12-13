@@ -1,0 +1,19 @@
+{
+  "prompt_id": "P22",
+  "run": 10,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:56+00:00",
+  "answer": "Here are a few **independent AI consultants / automation firms serving Riverside, California** that specifically mention **missed-call recovery, appointment booking, and follow-up for small businesses**:\n\n1. **AI at Work**  \n   Offers AI agents that answer customers 24/7, with automated follow-up and booking. It’s listed as an AI consultant for Riverside / Inland Empire businesses. ([local-biz.directory](https://local-biz.directory/listing/ai-at-work/?utm_source=openai))\n\n2. **Obsidian AI Technologies**  \n   Says it serves small service businesses in Riverside County and offers **missed-call recovery, AI receptionist setup, new-lead follow-up, estimate follow-up, and customer reactivation**. ([obsidianaitechnologies.com](https://obsidianaitechnologies.com/about?utm_source=openai))\n\n3. **Riverside AI**  \n   A Riverside-focused automation provider that says it handles **lead response, calls, scheduling, and follow-up**, including turning missed calls into booked appointments and sending reminders / post-job follow-ups. ([riversideai.net](https://riversideai.net/?utm_source=openai))\n\n4. **Peaking Momentum**  \n   An AI consultant for Inland Empire businesses, based in Eastvale, that says it builds AI agents for **follow-up and scheduling**. ([peakingmomentum.com](https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai))\n\n5. **Inland Empire Automation**  \n   Serves Riverside County and says it helps small businesses automate **lead response, follow-up, appointment booking, and customer communication**. ([inlandempireautomation.com](https://www.inlandempireautomation.com/?utm_source=openai))\n\n6. **Lightray AI**  \n   Lists itself as an AI automation consultant in Riverside and mentions helping with **answering fast, scheduling cleanly, and following up on every estimate**. ([lightrayai.com](https://lightrayai.com/ai-automation-consultant-riverside?utm_source=openai))\n\n7. **AutomaWorks**  \n   Covers Riverside among other Southern California markets and offers systems that **answer every call, book jobs, and follow up with leads**, including **AI appointment booking and rescheduling via voice or text**. ([automaworks.ai](https://automaworks.ai/?utm_source=openai))\n\nIf you want, I can next narrow this down to:\n- **the most local / Riverside-based**\n- **the cheapest**\n- **the best for dentists, med spas, contractors, or salons**\n- or make a **comparison table with services, contact style, and likely fit**.",
+  "citations": [
+    "https://automaworks.ai/?utm_source=openai",
+    "https://lightrayai.com/ai-automation-consultant-riverside?utm_source=openai",
+    "https://local-biz.directory/listing/ai-at-work/?utm_source=openai",
+    "https://obsidianaitechnologies.com/about?utm_source=openai",
+    "https://peakingmomentum.com/ai-consultant-inland-empire?utm_source=openai",
+    "https://riversideai.net/?utm_source=openai",
+    "https://www.inlandempireautomation.com/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

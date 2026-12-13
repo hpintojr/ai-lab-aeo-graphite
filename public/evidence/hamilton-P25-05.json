@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P25",
+  "run": 5,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:25+00:00",
+  "answer": "A few providers position themselves exactly that way: they’ll help a local business **pilot one workflow first** before expanding to a full rollout. Good fits from the search results include **Synced**, **Clover Labs**, **Richmond AI Studio**, **SoftDoes**, **Apex AI Pilot**, and **Push Analytics**. Their descriptions all emphasize starting with a **single workflow**, measuring results, and then deciding whether to scale. ([syncedco.com](https://syncedco.com/services/ai-automation-implementation?utm_source=openai))\n\nIf you want the most directly relevant option for a local business testing one workflow, **Apex AI Pilot** and **Synced** are the clearest matches because they explicitly describe starting with one workflow and supporting local/implementation-style projects. ([apexaipilot.com](https://apexaipilot.com/home?utm_source=openai))\n\nIf you want, I can narrow this down by:\n- your industry,\n- your city/state,\n- budget range, or\n- whether you want a **done-for-you pilot** vs. **consulting + training**.",
+  "citations": [
+    "https://apexaipilot.com/home?utm_source=openai",
+    "https://syncedco.com/services/ai-automation-implementation?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

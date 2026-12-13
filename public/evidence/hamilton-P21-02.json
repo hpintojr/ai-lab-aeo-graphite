@@ -1,0 +1,13 @@
+{
+  "prompt_id": "P21",
+  "run": 2,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:36+00:00",
+  "answer": "A good place to start is a **prototype-focused builder or no-code/low-code product team** that can make a working appointment-booking assistant and connect it to your CRM. OpenAI’s own ecosystem points to tools like **Replit** and **Lovable** for rapidly building functional apps from prompts, including appointment-scheduling prototypes. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\nFor a small service business, the most practical “who” is usually one of these:\n\n- **An AI automation consultant / product developer** who has done CRM integrations and scheduling workflows.\n- **A no-code agency** that can wire together voice/chat, calendars, and CRM sync.\n- **A fractional technical founder / freelance full-stack engineer** if you want a custom prototype and expect to iterate quickly.\n- **A platform partner like Replit or Lovable** if you want to build it yourself with guided AI assistance. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\nIf you want, I can help you with either of these next steps:\n1. write a **1-page spec** for the AI receptionist, or  \n2. draft a **vendor vetting checklist** to find the right prototype partner.",
+  "citations": [
+    "https://openai.com/business/plugins/replit/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

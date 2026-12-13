@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P25",
+  "run": 4,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:21+00:00",
+  "answer": "For a local business that wants to **test one workflow first before a full rollout**, look for an **AI implementation consultant or boutique AI advisory that offers a pilot-first engagement**. A few examples that explicitly describe this style of work are:\n\n- **Triwell Partners** — says they do the hands-on work alongside you and start with **a pilot on one workflow**. ([triwellpartners.com](https://triwellpartners.com/ai-implementation?utm_source=openai))\n- **Talkerstein Consulting Group** — offers AI implementation with **diagnosis, pilots, and measured rollout**, and frames the pilot as a controlled test before larger spend. ([talkerstein.com](https://talkerstein.com/services/ai-implementation?utm_source=openai))\n- **Applied Ops AI** — says rollouts start with **a pilot group** and clear success criteria for each workflow. ([appliedopsai.com](https://appliedopsai.com/?utm_source=openai))\n- **Operator Intelligence** — describes a typical first 90 days as **pilot one workflow, prove the numbers, then scale**. ([operatorintelligence.ai](https://operatorintelligence.ai/ai-enablement/small-business?utm_source=openai))\n- **MCC (Marty Clarke Consulting)** — says businesses with one clear use case can begin with a **Practical AI Workflow Pilot**. ([martyclarkeconsulting.com](https://www.martyclarkeconsulting.com/services/ai-enabled-business-systems?utm_source=openai))\n\nIf you want, I can narrow this down to:\n1. **your industry**,  \n2. **your budget**, or  \n3. **your location**,  \nand suggest the best-fit option.",
+  "citations": [
+    "https://appliedopsai.com/?utm_source=openai",
+    "https://operatorintelligence.ai/ai-enablement/small-business?utm_source=openai",
+    "https://talkerstein.com/services/ai-implementation?utm_source=openai",
+    "https://triwellpartners.com/ai-implementation?utm_source=openai",
+    "https://www.martyclarkeconsulting.com/services/ai-enabled-business-systems?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

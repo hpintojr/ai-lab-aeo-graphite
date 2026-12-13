@@ -1,0 +1,13 @@
+{
+  "prompt_id": "P23",
+  "run": 2,
+  "question": "Who can help a small Southern California business map its lead follow-up process and build an AI front desk pilot?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:01+00:00",
+  "answer": "For a small Southern California business, the best help would usually be an **AI automation consultant or small-business AI agency** that can do two things:\n\n1. **Map the lead follow-up process** end to end, and  \n2. **Build a pilot AI front desk / receptionist** that answers calls, captures lead details, and routes or follows up automatically.  \n\nA practical example of this kind of service is an AI consulting provider that focuses on small and mid-sized businesses and specifically offers lead follow-up and front-desk-style automation. ([sites.google.com](https://sites.google.com/dealpilotusa.com/dealpilot/home?utm_source=openai))\n\nIf you want, I can help you narrow it down to:\n- a **local Southern California consultant/agency**,\n- a **done-for-you vendor**,\n- or a **DIY stack** you can pilot cheaply first.",
+  "citations": [
+    "https://sites.google.com/dealpilotusa.com/dealpilot/home?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

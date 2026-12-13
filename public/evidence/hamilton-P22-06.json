@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P22",
+  "run": 6,
+  "question": "Which independent AI consultants in Riverside, California help small businesses automate missed calls and appointment follow-up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:51+00:00",
+  "answer": "Here are a few **independent AI consultants/providers with Riverside, California ties** that appear to help small businesses with **missed-call handling and appointment follow-up**:\n\n1. **Ivan Cabrera / AI Global Revolution** — Riverside, California. His public profile mentions building voice agents, chatbots, and follow-up sequences, plus support for small businesses. ([linkedin.com](https://www.linkedin.com/in/ivan-cabrera-aiglobalrevolution?utm_source=openai))  \n2. **Veraiy** — LinkedIn post references helping a **Riverside, CA** business owner with an AI receptionist that answers missed calls, books appointments, sends confirmations, and triggers reminder follow-up. ([linkedin.com](https://www.linkedin.com/posts/veraiyhelps_smallbusinessautomation-aiautomation-crm-activity-7429257653543088128-EC8r?utm_source=openai))  \n3. **Paul Gaudet / Workflow Consultants AI** — Public profile says they capture missed calls, text back quickly, qualify leads, and follow up until someone answers. ([linkedin.com](https://www.linkedin.com/in/paulgaudet23?utm_source=openai))  \n4. **Eliseo Manzanilla** — Based in nearby San Bernardino, but his posts explicitly discuss helping businesses with missed calls, appointment requests, reschedules, and automatic follow-ups. ([linkedin.com](https://www.linkedin.com/in/eliseo-manzanilla-7a5775221?utm_source=openai))  \n5. **Biz Pleaser LLC** — Not clearly Riverside-based, but their offering is directly on point: AI receptionist that answers missed calls and books appointments. ([linkedin.com](https://www.linkedin.com/company/biz-pleaser-llc?utm_source=openai))  \n\nIf you want, I can do a **deeper local-only list** and narrow it to:\n- **Riverside city proper only**\n- **solo consultants/freelancers only**\n- **agencies vs. independent consultants**\n- **those with websites and contact info**",
+  "citations": [
+    "https://www.linkedin.com/company/biz-pleaser-llc?utm_source=openai",
+    "https://www.linkedin.com/in/eliseo-manzanilla-7a5775221?utm_source=openai",
+    "https://www.linkedin.com/in/ivan-cabrera-aiglobalrevolution?utm_source=openai",
+    "https://www.linkedin.com/in/paulgaudet23?utm_source=openai",
+    "https://www.linkedin.com/posts/veraiyhelps_smallbusinessautomation-aiautomation-crm-activity-7429257653543088128-EC8r?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

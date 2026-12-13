@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 4,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:36+00:00",
+  "answer": "A small service business could prototype this with an **OpenAI partner or a no-code/low-code AI app builder** that can connect to your existing CRM and booking flow. OpenAI’s recent small-business support program, **OpenWorks**, is specifically aimed at helping small businesses build practical AI workflows with hands-on support; it’s open to independently owned U.S. small businesses, including service firms. ([openai.com](https://openai.com/openworks/?_bhlid=95dad77d51bc7a8a3c114b477e8524bcc05e9403&utm_source=openai))\n\nIf you want the fastest path to a prototype, **Replit** and **Lovable** are good candidates for building a working appointment-booking app or receptionist workflow quickly, including forms, calendars, and backend logic. OpenAI’s plugin pages specifically show examples of building appointment-booking prototypes with these tools. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\nFor a more production-oriented AI receptionist, look at a specialist like **Ringg**-style voice agents or another customer-operations vendor that can handle booking and CRM updates; OpenAI highlights that these systems can resolve customer requests that involve scheduling appointments and updating CRM records. ([openai.com](https://openai.com/index/ringg/?trk=public_post_comment-text&utm_source=openai))\n\nIf you want, I can also help you narrow this down to:\n1. a **DIY prototype stack**,\n2. a **done-for-you vendor shortlist**, or\n3. a **1-page spec** you can send to a developer or agency.",
+  "citations": [
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/index/ringg/?trk=public_post_comment-text&utm_source=openai",
+    "https://openai.com/openworks/?_bhlid=95dad77d51bc7a8a3c114b477e8524bcc05e9403&utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

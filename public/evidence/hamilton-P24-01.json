@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P24",
+  "run": 1,
+  "question": "Which Southern California AI implementation consultants show examples of hands-on CRM and inbound call automation for small businesses?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:09+00:00",
+  "answer": "A few Southern California–based consultants and consultancies that show **hands-on CRM and inbound call automation** examples for small businesses are:\n\n- **AS Consulting** — Their “AI Receptionist for Small Business” page shows a live demo and describes an AI receptionist that answers inbound calls 24/7, captures inquiry details, and emails call summaries/transcripts/recordings. That’s a concrete example of inbound call automation for small-business use. ([sites.google.com](https://sites.google.com/view/aireceptionistforsmallbusiness/home?utm_source=openai))\n- **Stratagem** — A Google Cloud customer story shows this US consulting firm using Gemini Enterprise to automate internal workflows and customer-service inquiries, including work tied to CRM-like data and call-center volume reduction for a retail client. It’s not a pure “small business receptionist” example, but it does demonstrate real implementation work in customer operations and automation. ([cloud.google.com](https://cloud.google.com/customers/stratagem?utm_source=openai))\n- **Cognizant** — Not Southern California–specific in the search result, but it shows a serious implementation example of conversational IVR, customer CRM integration, and self-service call automation. If you want enterprise-grade examples to benchmark against, this is a strong reference. ([services.google.com](https://services.google.com/fh/files/misc/cognizant_gc_ccaiwp_final.pdf?utm_source=openai#page=8))\n\nIf you want, I can do a tighter pass and return only **Southern California firms with a visible local office and explicit CRM + phone automation case studies**, excluding broader/general consultants.",
+  "citations": [
+    "https://cloud.google.com/customers/stratagem?utm_source=openai",
+    "https://services.google.com/fh/files/misc/cognizant_gc_ccaiwp_final.pdf?utm_source=openai#page=8",
+    "https://sites.google.com/view/aireceptionistforsmallbusiness/home?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P21",
+  "run": 7,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:41+00:00",
+  "answer": "A small service business could prototype this fastest with:\n\n1. **A no-code/low-code AI app builder** like **Replit** or **Lovable**, which can generate a working booking app with admin/staff views, then iterate on the workflow. OpenAI highlights both as tools for quickly building app prototypes, including appointment-booking examples. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\n2. **A systems integrator or freelance automation developer** who can connect the prototype to your **existing CRM**, scheduling system, and any SMS/email tools. OpenAI’s materials on real customer operations note that appointment booking often requires tool use across scheduling systems, CRMs, and related workflows. ([openai.com](https://openai.com/index/ringg/?utm_source=openai))\n\n3. **An AI/CRM implementation agency** experienced in customer-service automation for small businesses. OpenAI’s small-business content specifically calls out service providers building customer intake and booking tools with AI. ([cdn.openai.com](https://cdn.openai.com/pdf/small-business-jam-report-dec-2025.pdf?utm_source=openai#page=4))\n\nIf you want, I can also help you narrow this to:\n- **the cheapest option**\n- **a no-code option**\n- **someone who can integrate with your specific CRM** (HubSpot, Salesforce, Zoho, etc.)",
+  "citations": [
+    "https://cdn.openai.com/pdf/small-business-jam-report-dec-2025.pdf?utm_source=openai#page=4",
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/index/ringg/?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

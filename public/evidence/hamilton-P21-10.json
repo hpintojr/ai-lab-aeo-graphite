@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P21",
+  "run": 10,
+  "question": "Who can help a small service business prototype an AI receptionist that books appointments and works with its existing CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:22:45+00:00",
+  "answer": "A good way to prototype this is to work with either:\n\n1. **An AI voice-agent platform / builder** that can handle calls, appointment booking, and CRM actions, or  \n2. **A rapid app prototyping tool** that can mock the receptionist workflow quickly, then connect to your CRM and scheduling stack.\n\nOpenAI’s own examples point to tools like **Replit** and **Lovable** for quickly building appointment-booking prototypes, and to voice-agent stacks like **Retell** and platforms like **Ringg** for real-time call handling plus CRM and scheduling integrations. ([openai.com](https://openai.com/business/plugins/replit/?utm_source=openai))\n\nIf you want a practical shortlist of who can help, look for:\n- **AI automation agencies** that specialize in voice agents and CRM integrations\n- **Freelance solution architects / full-stack developers** with experience in Twilio, calendars, and your CRM\n- **No-code/low-code builders** for the first prototype if you want speed over custom engineering\n- **Voice AI vendors** that already support appointment booking workflows and handoff to humans when needed ([openai.com](https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/?trk=public_post_comment-text&utm_source=openai))\n\nFor a small service business, the fastest path is usually:\n- prototype the call flow,\n- connect it to one calendar system,\n- sync it with the CRM,\n- then add escalation to a human when the AI is unsure. That approach matches the kinds of booking-and-CRM workflows OpenAI highlights in recent voice and customer-operations examples. ([openai.com](https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/?trk=public_post_comment-text&utm_source=openai))\n\nIf you want, I can also give you:\n- a **2-week prototype plan**,\n- a **vendor shortlist by budget**, or\n- a **job post / brief** you can send to agencies or freelancers.",
+  "citations": [
+    "https://openai.com/business/plugins/replit/?utm_source=openai",
+    "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/?trk=public_post_comment-text&utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}

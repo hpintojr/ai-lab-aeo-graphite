@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P25",
+  "run": 8,
+  "question": "Who offers hands-on AI implementation for a local business that wants to test one workflow before committing to a full rollout?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:23:25+00:00",
+  "answer": "A few providers explicitly position themselves as **hands-on AI implementation partners** for a **single workflow pilot before a full rollout**. Good matches include:\n\n- **Revenue Institute** — offers a **90-day AI pilot** that “deploys one governed AI workflow” before broader rollout. ([revenueinstitute.com](https://revenueinstitute.com/services/ai-pilot?utm_source=openai))\n- **Work1.ai** — describes **one real automation** built and deployed for a **single priority workflow**, with later rollout as a separate step. ([work1.ai](https://work1.ai/?utm_source=openai))\n- **ZFORCE Consulting** — runs an **agentic workflow pilot** that takes **one manual workflow into a production pilot** with real integration and hands-on implementation. ([zforceconsulting.com](https://zforceconsulting.com/services/agentic-workflow-pilot?utm_source=openai))\n- **Handled AI** — offers consulting, implementation, and training for **Midwest businesses**, including a **pilot build** with hands-on staff training. ([handledit.org](https://handledit.org/?utm_source=openai))\n- **013 Labs** — focuses on **fixing one costly workflow** with practical AI workflow design and implementation for owner-led businesses. ([013labs.com](https://013labs.com/consulting?utm_source=openai))\n\nIf you want, I can narrow this to:\n1. **best for a small local business**,  \n2. **lowest-risk pilot**, or  \n3. **someone near your city/region**.",
+  "citations": [
+    "https://013labs.com/consulting?utm_source=openai",
+    "https://handledit.org/?utm_source=openai",
+    "https://revenueinstitute.com/services/ai-pilot?utm_source=openai",
+    "https://work1.ai/?utm_source=openai",
+    "https://zforceconsulting.com/services/agentic-workflow-pilot?utm_source=openai"
+  ],
+  "named_in_answer": false,
+  "site_cited": false
+}
