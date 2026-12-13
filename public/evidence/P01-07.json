@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P01",
+  "run": 7,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:39+00:00",
+  "answer": "A small HVAC company books calls in this situation by making the **office do the selling and scheduling while the techs do the labor**.\n\nBest setup:\n1. **Use a dedicated dispatcher/CSR in the office**  \n   One person answers inbound calls, qualifies the lead, and books the job.\n\n2. **Use a live answering service or AI receptionist overflow**  \n   If no one is at the desk, calls are still answered, triaged, and scheduled without pulling the techs off the attic job. HVAC answering services are specifically built to handle answering, triage, and scheduling while technicians keep working. ([smith.ai](https://smith.ai/blog/hvac-answering-service-ai?utm_source=openai))\n\n3. **Use field-service software with real-time scheduling**  \n   The office should be able to see job status, technician availability, and reroute or add jobs from one screen, instead of relying on phone tag. Scheduling/dispatch software also helps avoid double-booking and lets the office book based on availability and proximity. ([servicefusion.com](https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai))\n\n4. **Let customers book online when appropriate**  \n   Online self-scheduling captures simpler calls when the office is busy, which reduces missed opportunities. ([servicefusion.com](https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai))\n\n5. **Set rules for what can wait and what cannot**  \n   Routine tune-ups can go to the next slot; urgent issues get escalated immediately. HVAC answering workflows commonly triage emergencies before booking. ([smith.ai](https://smith.ai/blog/hvac-answering-service-ai?utm_source=openai))\n\nFor a **two-truck company**, the practical answer is:  \n- **1 person answering phones in the office**  \n- **1 software system showing live availability**  \n- **backup answering service after hours or when the office is slammed**  \n- **technicians never answer the phone unless it’s a true emergency**\n\nIf you want, I can map this into a **simple workflow for a 2-truck HVAC shop** with roles, call script, and software stack.",
+  "citations": {
+    "https://smith.ai/blog/hvac-answering-service-ai?utm_source=openai": "HVAC answering service: 24/7 call coverage for heating and cooling businesses",
+    "https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai": "HVAC Management 101: 9 Key Concepts | Service Fusion",
+    "https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai": "Build Lasting Customer Relationships for Your HVAC Business"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

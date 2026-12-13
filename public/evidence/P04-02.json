@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P04",
+  "run": 2,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:10+00:00",
+  "answer": "If you need to **price a client SMS campaign before launch** with separate line items for **registration, carrier fees, and message segments**, **Twilio** is the clearest fit I found. Their A2P 10DLC docs explicitly break out:\n\n- **registration fees**\n- **carrier fees**\n- charges by **message segment** ([help.twilio.com](https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service?utm_source=openai))\n\nA couple of important caveats:\n\n- **Klaviyo** does show SMS pricing and segment-based billing, but it says the rate is an **all-in cost** and that there are **no separate carrier fee line items on the invoice**. That makes it less useful if you want to model those costs separately before launch. ([help.klaviyo.com](https://help.klaviyo.com/hc/en-us/articles/115000976672?utm_source=openai))\n- **SimpleTexting** also surfaces carrier registration and carrier fees, and it mentions carrier fees separately, but its pricing is more packaged, so it’s less explicitly a “breakout calculator” than Twilio. ([simpletexting.com](https://simpletexting.com/PRICING/?utm_source=openai))\n\n**Bottom line:**  \n- If you want the most explicit **pre-launch cost breakdown**, start with **Twilio**. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service?utm_source=openai))  \n- If you want something more **all-in and simpler to invoice**, look at **Klaviyo**. ([help.klaviyo.com](https://help.klaviyo.com/hc/en-us/articles/115000976672?utm_source=openai))\n\nIf you want, I can also make you a **side-by-side pricing worksheet template** for Twilio vs Klaviyo vs SimpleTexting.",
+  "citations": {
+    "https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service?utm_source=openai": "Pricing and Fees for A2P 10DLC Service - Twilio Help Center",
+    "https://help.klaviyo.com/hc/en-us/articles/115000976672?utm_source=openai": "How Klaviyo billing works | Klaviyo Help Center",
+    "https://simpletexting.com/PRICING/?utm_source=openai": "SMS Marketing Pricing | Text Marketing Plans | SimpleTexting"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

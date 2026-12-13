@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P10",
+  "run": 8,
+  "question": "Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:58+00:00",
+  "answer": "If **most new leads call directly**, a **phone-first CRM is usually the better default**.\n\n### Why\nFor a lending office, the highest-value workflow is often:\n- answer the call fast,\n- capture caller details automatically,\n- route to the right loan officer,\n- log every interaction without extra clicks,\n- follow up immediately on missed calls.\n\nA phone-first CRM is typically built around that exact flow, so it usually gives you:\n- better inbound call handling,\n- simpler call routing/IVR,\n- stronger caller ID and missed-call follow-up,\n- less rep friction on the phone.\n\n### When HubSpot makes sense\nHubSpot can still work well if you want a broader system that includes:\n- marketing campaigns,\n- email automation,\n- pipeline tracking,\n- reporting across sales + service,\n- a more complete customer database.\n\nHubSpot does support calling, call logging, and phone integrations, including bi-directional calling, browser calling, automatic call logging, and call tracking. But those calling features are part of Sales/Service Hub tiers rather than being the core of the product. ([hubspot.com](https://www.hubspot.com/products/sales/click-to-call?list_view=true&utm_source=openai))\n\n### Practical recommendation\nFor a **local lending office where phone leads dominate**:\n\n- **Choose a phone-first CRM** if your main goal is to convert inbound calls efficiently.\n- **Choose HubSpot** if you also need strong marketing automation, website lead capture, email nurturing, and reporting in one platform.\n\n### Simple rule of thumb\n- **80%+ of leads come by phone?** Go phone-first.\n- **Balanced phone + web + email marketing?** HubSpot can be worth it.\n\nIf you want, I can also give you a **side-by-side scorecard for lending offices** with the exact features to compare.",
+  "citations": {
+    "https://www.hubspot.com/products/sales/click-to-call?list_view=true&utm_source=openai": "Manage Calls Better with Call Tracking Software | HubSpot"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

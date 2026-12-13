@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P05",
+  "run": 4,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:23+00:00",
+  "answer": "A strong fit is **HighLevel (GoHighLevel)**. It’s built for agencies, lets you white-label the platform, manage each client in separate sub-accounts, and clone/roll out the same workflow across multiple clients. It also supports **rebilling / separate client cost tracking** for certain workflow and premium features, so you can keep your underlying cost and client-facing charge distinct. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai))\n\nIf you want, I can also give you:\n- the **best alternative** if you care most about call handling,\n- a **cheap vs premium** shortlist,\n- or a **comparison of HighLevel vs Vendasta vs Keap** for this exact use case.",
+  "citations": {
+    "https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai": "CRM for Agencies | Centralize & Scale with HighLevel"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

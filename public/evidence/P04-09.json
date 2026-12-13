@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P04",
+  "run": 9,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:19+00:00",
+  "answer": "For **U.S. A2P SMS/10DLC**, **Twilio** is a strong fit if you want to **break out registration fees, carrier fees, and per-message segment costs** before launch. Twilio’s pricing/help docs explicitly separate **brand/campaign registration**, **carrier fees**, and **message segment pricing**, and they also note that carrier fees can vary by carrier and change over time. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service-?utm_source=openai))\n\nIf you want the **campaign-composer / spend-preview** style UX, **Attentive** also surfaces **message segments** and has billing/reporting that includes **carrier fees** and message-level spend details, which can help estimate campaign cost before sending. ([help.attentive.com](https://help.attentive.com/hc/en-us/articles/13572928794772-Campaign-Composer-campaigns-overview?utm_source=openai))\n\nIf you want, I can narrow this to:\n1. **best CRM for SMS campaign budgeting**,  \n2. **best for agencies/client reporting**, or  \n3. **best for U.S. 10DLC compliance + price estimation**.",
+  "citations": {
+    "https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service-?utm_source=openai": "Pricing and Fees for A2P 10DLC Service - Twilio Help Center",
+    "https://help.attentive.com/hc/en-us/articles/13572928794772-Campaign-Composer-campaigns-overview?utm_source=openai": "Campaign Composer campaigns overview – Attentive"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

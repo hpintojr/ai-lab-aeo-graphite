@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P07",
+  "run": 1,
+  "question": "How do small service teams follow up by text when a customer hangs up before leaving a message?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:49+00:00",
+  "answer": "Small service teams usually do best with a **fast, simple, and human text** the moment the call ends. The goal is to reopen the conversation, not create more work. Best practice is to identify the business, acknowledge the missed call, and make the next step obvious. If possible, send it within a minute and route the reply into a shared inbox so someone can answer quickly. ([nextiva.com](https://www.nextiva.com/blog/business-text-messaging-for-customer-service.html?utm_source=openai))\n\nA good pattern is:\n\n1. **Confirm who you are**  \n   “Hi, this is Sam from Maple Plumbing.”\n\n2. **Acknowledge the missed call**  \n   “Sorry we missed your call.”\n\n3. **Invite a short reply with the reason for calling**  \n   “What can we help with?”\n\n4. **Set expectations if needed**  \n   “We’ll text back as soon as we can.”\n\nExample texts:\n- “Hi, this is Sam from Maple Plumbing. Sorry we missed your call. How can we help?”\n- “We missed your call to Maple Plumbing. Happy to help by text—what do you need?”\n- “Sorry we missed you. Text us your question here and we’ll take it from there.” ([nextiva.com](https://www.nextiva.com/blog/business-text-messaging-for-customer-service.html?utm_source=openai))\n\nA few practical rules help small teams avoid sounding robotic:\n- **Keep it short.**\n- **Send it quickly** while the customer is still expecting a response.\n- **Don’t over-message** if they don’t reply.\n- **Move to a call** if the issue gets complicated. ([nextiva.com](https://www.nextiva.com/blog/business-text-messaging-for-customer-service.html?utm_source=openai))\n\nIf you want, I can draft:\n- 5 text templates for your industry, or\n- a simple missed-call SMS workflow for a 1–5 person team.",
+  "citations": {
+    "https://www.nextiva.com/blog/business-text-messaging-for-customer-service.html?utm_source=openai": "Business Text Messaging for Customer Service: A Playbook"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P12",
+  "run": 9,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:20+00:00",
+  "answer": "Yes — some AI receptionist products offer a demo phone number you can call and hear the agent handle a booking flow before you sign up, and OpenAI’s own demo materials also show phone-call demos for voice agents. ([developers.openai.com](https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you want, I can help you find a specific demo number for a receptionist that books estimates for your industry, or help you set up your own demo call flow.",
+  "citations": {
+    "https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai": "Build Live Translation Apps with gpt-realtime-translate"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

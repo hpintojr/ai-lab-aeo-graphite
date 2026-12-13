@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P08",
+  "run": 1,
+  "question": "How can a small roofing team start using a CRM without building every follow-up workflow from scratch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:09+00:00",
+  "answer": "Yes—start with a **template-based CRM rollout**, not a custom build.\n\nFor a small roofing team, the fastest path is:\n\n1. **Pick one CRM with ready-made automation/templates** so you can reuse prebuilt follow-up sequences instead of designing everything yourself. HubSpot’s guidance specifically recommends starting from templates when you’re new to CRM automation. ([blog.hubspot.com](https://blog.hubspot.com/sales/crm-drip-campaign?_sm_nck=1&utm_source=openai))\n\n2. **Map only your core roofing stages first**:\n   - new lead\n   - estimate scheduled\n   - estimate sent\n   - won/lost\n   - job in progress\n   - job complete  \n   This keeps setup simple and avoids over-engineering. HubSpot’s small-business workflow guidance uses a basic lead-capture → follow-up → deal progression model, and roofing-specific advice emphasizes starting with the main processes you already run. ([blog.hubspot.com](https://blog.hubspot.com/sales/sales-workflow-automation-small-business?utm_source=openai))\n\n3. **Use one or two default workflows before adding more**:\n   - new lead follow-up\n   - estimate reminder\n   - post-job review/referral request  \n   The goal is to automate the repetitive touches first, not every edge case. HubSpot’s drip-campaign guidance shows how template workflows can include triggers, timing, and exit rules right away. ([blog.hubspot.com](https://blog.hubspot.com/sales/crm-drip-campaign?_sm_nck=1&utm_source=openai))\n\n4. **Keep the first version lightweight**:\n   - one pipeline\n   - a few required fields\n   - simple task reminders\n   - basic email/text templates  \n   A lighter setup is easier for a small team to actually use consistently. ([blog.hubspot.com](https://blog.hubspot.com/sales/crm-google-sheets?utm_source=openai))\n\n5. **Only customize after you’ve used it for a few weeks**. Start with the built-in structure, then refine timing, message copy, and stage rules based on what the team actually does. HubSpot’s template advice explicitly says to use templates as blueprints and then refine them. ([blog.hubspot.com](https://blog.hubspot.com/sales/crm-drip-campaign?_sm_nck=1&utm_source=openai))\n\nIf you want, I can also sketch a **simple roofing CRM setup** with:\n- the exact pipeline stages,\n- 3 starter automations,\n- and a “do this in week 1” checklist.",
+  "citations": {
+    "https://blog.hubspot.com/sales/crm-drip-campaign?_sm_nck=1&utm_source=openai": "Drip campaigns in CRM: Setup and best practices",
+    "https://blog.hubspot.com/sales/sales-workflow-automation-small-business?utm_source=openai": "Sales automation for small business: How to get started in 2026",
+    "https://blog.hubspot.com/sales/crm-google-sheets?utm_source=openai": "How to build a CRM in Google Sheets [free template]"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

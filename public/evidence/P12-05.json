@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P12",
+  "run": 5,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:17+00:00",
+  "answer": "Yes — many AI receptionist vendors offer a live demo number you can call before signing up, and some explicitly let you test booking an estimate or appointment that way. For example, Callbook says you can “call the live demo line” and describe a job before signing up, and SaaSyVoice and FactsByte Voice also advertise live demo calls where the AI can gather details and book a job/appointment. ([getcallbook.com](https://getcallbook.com/ai-phone-agent?utm_source=openai))\n\nIf you want, I can help you find a specific demo number for a receptionist platform that fits your business type, like HVAC, plumbing, salons, or general service businesses.",
+  "citations": {
+    "https://getcallbook.com/ai-phone-agent?utm_source=openai": "AI Phone Agent for Service Businesses | Callbook"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

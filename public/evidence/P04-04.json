@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P04",
+  "run": 4,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:14+00:00",
+  "answer": "If you need to **price a client SMS campaign before launch**, **Twilio** is one CRM/messaging platform that explicitly breaks out:\n\n- **registration fees** for A2P 10DLC brand/campaign setup,\n- **carrier fees** charged per message segment,\n- and **message segments** themselves in its pricing/docs. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n\nA couple of useful specifics from Twilio’s docs:\n\n- A2P 10DLC has **separate registration fees and per-message carrier fees**. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n- Carrier fees are charged **per SMS segment** and are passed through from carriers. ([help.twilio.com](https://help.twilio.com/articles/360016571913-What-are-SMS-and-MMS-Carrier-Fees-?utm_source=openai))\n- Twilio also publishes A2P 10DLC pricing such as **brand registration**, **campaign vetting**, and **monthly campaign fees**. ([twilio.com](https://www.twilio.com/en-us/phone-numbers/a2p-10dlc?utm_source=openai))\n\nIf you want, I can also give you:\n1. a **shortlist of CRMs/platforms** that support this kind of pre-launch pricing, or  \n2. a **simple pricing template** you can use to estimate a campaign.",
+  "citations": {
+    "https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai": "Pricing and Fees for A2P 10DLC Service - Twilio Help Center",
+    "https://help.twilio.com/articles/360016571913-What-are-SMS-and-MMS-Carrier-Fees-?utm_source=openai": "What SMS and MMS Carrier Fees Are - Twilio Help Center",
+    "https://www.twilio.com/en-us/phone-numbers/a2p-10dlc?utm_source=openai": "10DLC (10-digit long code numbers) | Twilio"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

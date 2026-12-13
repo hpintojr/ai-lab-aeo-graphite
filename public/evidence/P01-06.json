@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P01",
+  "run": 6,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:39+00:00",
+  "answer": "Use a **call-booking system that doesn’t depend on the technicians answering the phone**.\n\nFor a two-truck HVAC company, the practical setup is:\n\n1. **Use a live answering service or virtual receptionist**\n   - They answer every call while both techs are busy.\n   - They collect name, address, problem, and preferred time.\n   - They can qualify emergencies and dispatch callbacks.\n\n2. **Route calls to a scheduler, not the trucks**\n   - Don’t forward the main number to the technicians’ personal phones.\n   - Forward to the office, answering service, or dispatch line.\n   - If nobody is available, send to voicemail with a strong call-to-action.\n\n3. **Put online booking on your website and Google profile**\n   - Add “Request service” and “Book now” buttons.\n   - Many customers will schedule without calling.\n   - This is especially useful when both techs are on a job site.\n\n4. **Use missed-call text-back**\n   - If a call is missed, send an instant text:\n     “Sorry we missed you. Reply with your name, address, and issue, and we’ll get you scheduled.”\n   - This captures leads while techs stay focused.\n\n5. **Set up a simple dispatch workflow**\n   - One person handles phones/booking, even part-time.\n   - If you don’t have office staff yet, use a contractor or answering service that can book directly into your calendar.\n\n6. **Create an after-hours and “in-the-attic” policy**\n   - Technicians should not stop work to take every call.\n   - If they must be reachable, use one dedicated callback window between jobs, not during active work.\n\nBest low-cost version for a tiny HVAC company:\n- **Main number → answering service**\n- **Website → online booking form**\n- **Missed calls → automatic text-back**\n- **Calendar → shared with both trucks**\n\nIf you want, I can outline a **very low-cost phone setup** for a 2-truck HVAC business, including tools and a call flow.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

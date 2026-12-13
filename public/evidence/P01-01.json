@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P01",
+  "run": 1,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:06:34+00:00",
+  "answer": "A two-truck HVAC company usually solves this by **outsourcing the phones so the techs can stay on the job**. The cleanest setup is:\n\n1. **Use a live answering service or virtual receptionist**  \n   They answer incoming calls, qualify the lead, and book jobs into your calendar/software while both techs are busy. HVAC answering services commonly offer appointment scheduling, dispatch, and call routing. ([answernet.com](https://answernet.com/hvac-answering-service-llp201/?utm_source=openai))\n\n2. **Forward calls when your office line isn’t answered fast enough**  \n   You can set up call forwarding so calls go to the answering service whenever the line is busy or goes unanswered after a few rings. ([answernet.com](https://answernet.com/how-answering-service-for-small-business-is-impacted-by-your-preferred-method-of-call-forwarding/?utm_source=openai))\n\n3. **Use a simple intake script**  \n   The answering service should collect: customer name, address, problem, urgency, equipment type, and preferred callback window, then either book the call directly or mark it urgent for dispatch. That’s the same kind of workflow these services use for scheduling and dispatch. ([answernet.com](https://answernet.com/hvac-answering-service-llp201/?utm_source=openai))\n\n4. **Tie it into your field software or calendar**  \n   If you use something like ServiceTitan, FieldEdge, Housecall Pro, or another scheduling tool, the answering service can book directly into it or into a shared calendar so nothing gets double-booked. HVAC answering services commonly support integration with industry software and appointment scheduling workflows. ([answernet.com](https://answernet.com/hvac-answering-service-llp201/?utm_source=openai))\n\n5. **Add text-based backup**  \n   If a caller won’t stay on the line, enable text follow-up so the service can capture the lead by SMS and convert it later. ([answernet.com](https://answernet.com/wp-content/uploads/2023/02/Press-Release_AnswerMyTexts_AnswerNet_01.25.23.pdf?utm_source=openai#page=1))\n\nIf you want, I can also give you:\n- a **low-cost DIY setup** for a 2-truck shop, or\n- a **recommended call flow/script** you can hand to an answering service.",
+  "citations": {
+    "https://answernet.com/hvac-answering-service-llp201/?utm_source=openai": "HVAC Answering Service LLP201 | AnswerNet",
+    "https://answernet.com/how-answering-service-for-small-business-is-impacted-by-your-preferred-method-of-call-forwarding/?utm_source=openai": "How Answering Service for Small Business Is Impacted by Your Preferred Method of Call Forwarding | AnswerNet",
+    "https://answernet.com/wp-content/uploads/2023/02/Press-Release_AnswerMyTexts_AnswerNet_01.25.23.pdf?utm_source=openai#page=1": "Press Release_AnswerMyTexts"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

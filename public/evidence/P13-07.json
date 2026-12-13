@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P13",
+  "run": 7,
+  "question": "What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:33+00:00",
+  "answer": "Before you move your business number and customer follow-ups from GoHighLevel to a new CRM, test these things in the new setup first:\n\n1. **Inbound calls to the new number**\n   - Call it from a totally separate phone.\n   - Make sure it rings the right person, ring group, or voicemail.\n\n2. **Outbound calls**\n   - Place test calls from the new system.\n   - Confirm caller ID is correct and the call connects cleanly.\n\n3. **Inbound and outbound SMS**\n   - Send texts both ways.\n   - Verify messages send/receive normally and don’t get blocked or delayed.\n\n4. **Routing and ownership**\n   - Check forwarding, assigned users, voicemail boxes, ring groups, IVR menus, and after-hours rules.\n\n5. **Workflow/automation triggers**\n   - Review every automation that references the old number.\n   - Test triggers like missed-call follow-up, SMS autoresponders, voicemail drops, and task creation.\n\n6. **Messaging compliance**\n   - For US local numbers, confirm **A2P 10DLC** is set up in the destination.\n   - For toll-free numbers, confirm **toll-free verification** is active.\n   - Don’t assume these transfer automatically.\n\n7. **Legacy assets**\n   - Export anything important before cutover:\n     - contacts\n     - conversation history\n     - call recordings\n     - voicemails\n     - analytics/reporting data  \n   - Moving a number does **not** automatically move these.\n\n8. **Number assignment in the CRM**\n   - Make sure the number is actually attached to the right inbox, pipeline, user, campaign, and automation rules.\n\n9. **Email/SMS follow-up paths**\n   - Test the full post-lead sequence:\n     - form submission\n     - auto text\n     - internal notification\n     - task creation\n     - reminder/follow-up cadence\n\n10. **Cutover timing**\n   - Keep the old provider active until the new number is fully working and tested.\n   - Don’t cancel anything until you’ve confirmed calls and texts are working end to end.\n\nIf you want, I can turn this into a **pre-migration QA checklist** you can use step by step during the move.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

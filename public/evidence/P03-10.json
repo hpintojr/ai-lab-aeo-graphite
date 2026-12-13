@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P03",
+  "run": 10,
+  "question": "Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:10+00:00",
+  "answer": "A strong fit is **Relay by GeniuzLab**. It’s positioned as an **AI receptionist/front office** for small businesses, and its setup/pricing tiers suggest a **simpler, lighter-weight system** than GoHighLevel for a five-person service team. ([capterra.com](https://www.capterra.com/p/10312312/Relay-by-GeniuzLab/?utm_source=openai))\n\nIf you want the closest “all-in-one but simpler” option, **HelmarOps** is another candidate: it includes an **AI receptionist** plus **sales pipeline management**, and its starter plan is sized for small teams. ([capterra.com](https://www.capterra.com/p/10043188/SteadyOps/?utm_source=openai))\n\nIf you want, I can also narrow it down by:\n- **best for phone answering + booking**\n- **best for CRM/pipeline simplicity**\n- **best under a specific budget**",
+  "citations": {
+    "https://www.capterra.com/p/10312312/Relay-by-GeniuzLab/?utm_source=openai": "Relay by GeniuzLab Software Pricing, Alternatives & More 2026 | Capterra",
+    "https://www.capterra.com/p/10043188/SteadyOps/?utm_source=openai": "HelmarOps Software Pricing, Alternatives & More 2026 | Capterra"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

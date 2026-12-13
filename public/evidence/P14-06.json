@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P14",
+  "run": 6,
+  "question": "How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:45+00:00",
+  "answer": "To estimate the monthly bill, use this simple formula:\n\n**Total monthly bill =**\n1. **Voice cost** = total voice minutes across all 5 accounts × rate per minute  \n2. **Two-way text cost** = total text messages across all 5 accounts × rate per text  \n3. **Add any fixed fees** = per-account fees, platform fees, numbers, taxes, or overage charges\n\n### Step-by-step\nFor each client account, estimate:\n- **Monthly voice minutes**\n- **Monthly two-way text conversations/messages**\n- **Your carrier/provider rate** for each\n\nThen sum across all five accounts:\n\n```text\nTotal voice minutes = account1 + account2 + account3 + account4 + account5\nTotal texts         = account1 + account2 + account3 + account4 + account5\n\nVoice subtotal = Total voice minutes × voice rate\nText subtotal  = Total texts × text rate\n\nEstimated bill = Voice subtotal + Text subtotal + fixed monthly fees + taxes\n```\n\n### Example\nIf across 5 accounts you expect:\n- **3,000 voice minutes total**\n- **8,000 two-way texts total**\n- **$0.02/minute**\n- **$0.01/text**\n- **$25 fixed fees**\n\nThen:\n\n```text\nVoice: 3,000 × $0.02 = $60\nTexts: 8,000 × $0.01 = $80\nFixed fees = $25\n\nEstimated monthly bill = $165\n```\n\n### If you want a more accurate estimate\nInclude:\n- Separate inbound vs outbound pricing, if applicable\n- Long-code / toll-free number monthly fees\n- Carrier surcharges\n- MMS pricing, if you use images\n- A buffer for spikes, such as **10–20%**\n\nIf you want, I can help you build a **spreadsheet template** or a **calculator formula** for all five accounts.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

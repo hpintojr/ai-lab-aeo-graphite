@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P02",
+  "run": 4,
+  "question": "How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:50+00:00",
+  "answer": "Yes — the cleanest way is to set up **after-hours routing rules** so borrowers hear a short menu and get sent to the **right loan officer or backup path**, instead of a dead-end voicemail. Modern call-routing/IVR systems can route by **loan type, branch, state, language, urgency, or borrower stage**, and can also use **time-of-day rules** so after-hours calls go to a different path than daytime calls. ([twilio.com](https://www.twilio.com/docs/voice/interactive-voice-response?utm_source=openai))\n\nA practical setup for a lending team looks like this:\n\n1. **Create an after-hours main line menu**\n   - “Press 1 for purchase loans”\n   - “Press 2 for refinance”\n   - “Press 3 for existing loan questions”\n   - “Press 4 for urgent closing issues”\n\n2. **Route each option to a named loan officer or small on-call pod**\n   - If the primary LO is unavailable, fail over to a backup LO, on-call rotation, or shared team queue.\n\n3. **Use skill-based or attribute-based routing**\n   - Send callers to the LO who handles that product, state, or borrower segment best. ([twilio.com](https://www.twilio.com/content/dam/twilio-com/global/en/10_resource_center/legacy/downloadable-assets/guide/Hybrid-Work-Ebook-FIN_1.pdf?utm_source=openai#page=9))\n\n4. **Add a callback option instead of voicemail**\n   - If no one answers, offer “leave your number for a callback” or “request text follow-up,” which is usually better than dropping everyone into voicemail. ([twilio.com](https://www.twilio.com/en-us/blog/insights/best-practices/optimize-ivr-self-service?utm_source=openai))\n\n5. **Use a fallback order**\n   - Primary LO → backup LO → team queue → answering service → voicemail only as last resort. RingCentral and Twilio both describe after-hours routing and queue/IVR fallback patterns like this. ([ringcentral.com](https://www.ringcentral.com/us/en/blog/create-a-call-queue/?utm_source=openai))\n\nIf you want, I can turn this into a **sample after-hours call flow** for a mortgage or consumer lending team, or draft the exact **IVR script** your borrowers would hear.",
+  "citations": {
+    "https://www.twilio.com/docs/voice/interactive-voice-response?utm_source=openai": "Interactive Voice Response | Twilio",
+    "https://www.twilio.com/content/dam/twilio-com/global/en/10_resource_center/legacy/downloadable-assets/guide/Hybrid-Work-Ebook-FIN_1.pdf?utm_source=openai#page=9": "Enabling a hybrid workforce for financial services",
+    "https://www.twilio.com/en-us/blog/insights/best-practices/optimize-ivr-self-service?utm_source=openai": "How to Optimize IVR for Self-Service | Twilio",
+    "https://www.ringcentral.com/us/en/blog/create-a-call-queue/?utm_source=openai": "Create a call queue: How to configure and manage your settings | RingCentral Blog"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

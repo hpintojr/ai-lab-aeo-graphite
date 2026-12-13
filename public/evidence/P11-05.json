@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P11",
+  "run": 5,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:04+00:00",
+  "answer": "For a small agency moving ten customer numbers to a new CRM, **the agency and the CRM/CPaaS provider usually share the work**:\n\n- **The agency (the actual sender / brand owner)** is responsible for the business identity, use case, and approving what messages the numbers will send.\n- **The new CRM or messaging provider** typically handles the technical 10DLC registration workflow, number-to-campaign assignment, and carrier provisioning in their platform. Twilio, for example, says A2P 10DLC registration is completed in the console by account owners/admins, and that numbers added/removed from campaigns require registration updates. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n- In 10DLC terms, the **actual message sender** is the entity that should be registered as the brand, not just the software vendor. ([bandwidth.com](https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai))\n\nSo practically: **the agency owns the registration details, while the new CRM provider usually performs or facilitates the registration inside the platform**. If the numbers are being moved from one provider to another, each number generally needs to be deregistered/re-registered or migrated according to the provider’s process. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n\nIf you want, I can turn this into a **simple RACI chart** for agency vs. CRM vs. client.",
+  "citations": {
+    "https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai": "A2P 10DLC Messaging Registration Process - Twilio Help Center",
+    "https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai": "10DLC FAQ | Bandwidth Help Center",
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

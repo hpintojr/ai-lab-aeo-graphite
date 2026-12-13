@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P11",
+  "run": 10,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:13+00:00",
+  "answer": "For a small agency moving ten customer numbers to a new CRM, the **new CRM/provider usually handles the mechanics of the registration transfer**, but **the customer/business owner is still the legal entity that owns the brand and campaign details**. In practice, the CRM or messaging provider files or migrates the A2P/10DLC brand and campaign setup, while you provide the business info, opt-in details, and authorization. ([docs.textgrid.com](https://docs.textgrid.com/docs/a2p-agencies-and-sub-accounts?utm_source=openai))\n\nA key gotcha: **porting the numbers does not automatically port the texting registration**. Several providers note that when numbers move to a new platform, the 10DLC registration/campaign setup must be re-filed or migrated separately. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n\nSo the short answer is:\n\n- **Provider/CRM team:** handles the technical registration/migration process.\n- **Agency/customer:** supplies the legal business identity, use case, consent language, and approves the move.\n- **Old provider:** may need to remove the old campaigns/registrations during the transfer. ([support.telnyx.com](https://support.telnyx.com/en/articles/3679260-frequently-asked-questions-about-10dlc?utm_source=openai))\n\nIf you want, I can turn this into a **step-by-step checklist for migrating 10 numbers without breaking texting deliverability**.",
+  "citations": {
+    "https://docs.textgrid.com/docs/a2p-agencies-and-sub-accounts?utm_source=openai": "A2P for Agencies and Subaccounts",
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center",
+    "https://support.telnyx.com/en/articles/3679260-frequently-asked-questions-about-10dlc?utm_source=openai": "Frequently asked questions about 10DLC | Telnyx Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

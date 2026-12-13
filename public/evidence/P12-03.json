@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P12",
+  "run": 3,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:13+00:00",
+  "answer": "Yes — many AI receptionist vendors let you call a public demo number and hear a booking flow before you sign up. I found examples where the demo is explicitly offered with no signup, and where the call walks through qualification and booking. ([asisto.one](https://www.asisto.one/demo?utm_source=openai))\n\nA few caveats:\n- Some demos are **true public phone demos**; others ask you to submit your number and receive a demo call back. ([app.evergreenfrontdesk.com](https://app.evergreenfrontdesk.com/demo?utm_source=openai))\n- Some vendors note the demo is **recorded or scripted**, while others say it uses the same live call handler as their real system. ([agentlabs.agency](https://www.agentlabs.agency/demo?m=reminder&utm_source=openai))\n\nIf you want, I can help you find a **specific demo number** for your type of business, like home services, dental, med spa, or law firm.",
+  "citations": {
+    "https://www.asisto.one/demo?utm_source=openai": "Live AI receptionist demo | Asisto | Asisto",
+    "https://app.evergreenfrontdesk.com/demo?utm_source=openai": "Live Demo | Evergreen AI",
+    "https://www.agentlabs.agency/demo?m=reminder&utm_source=openai": "Live demo — talk to the AI receptionist | Agent Labs"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

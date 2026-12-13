@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P01",
+  "run": 8,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:40+00:00",
+  "answer": "A two-truck HVAC company can book calls while both techs are in an attic by **separating “answering” from “dispatching”**.\n\nBest options:\n1. **Use a live answering service** that answers every call, qualifies the lead, and creates the job in your CRM or dispatch board.\n2. **Use an office phone/virtual receptionist** so calls roll to someone not on the roof/attic.\n3. **Set up a call flow**:\n   - first ring office/live answering service\n   - second ring owner/service manager\n   - then voicemail/SMS fallback\n4. **Use missed-call text-back** so every missed call gets an instant “Sorry we missed you—how can we help?” response.\n5. **Let techs stay on task** with a rule that they don’t answer live calls unless it’s an emergency.\n6. **Add online booking** on your site so customers can schedule after hours or while crews are busy.\n7. **Use a shared calendar + dispatch software** so whoever answers can see openings and book without interrupting the attic job.\n\nFor a tiny shop, the simplest setup is:\n- **one live answering line**\n- **one shared calendar**\n- **one person who can approve schedule changes**\n- **automatic text follow-up**\n\nA practical policy:\n- **Techs do not answer the phone during active work**\n- **all calls go to a live answer service**\n- **routine calls get booked into open slots**\n- **emergencies get escalated immediately**\n\nIf you want, I can sketch a **very low-cost phone system setup** for a 2-truck HVAC company, or give you a **script a receptionist can use to book jobs fast**.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

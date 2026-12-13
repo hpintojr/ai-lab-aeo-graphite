@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P12",
+  "run": 1,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:13+00:00",
+  "answer": "Yes — many AI receptionist products offer a live demo number you can call and test before signing up. In the results I found, several explicitly say you can call a demo line and try booking an appointment or estimate, including Callbook, DialCloud, Voksha, and others. ([getcallbook.com](https://getcallbook.com/ai-phone-agent?utm_source=openai))\n\nIf you want, I can help you find:\n- a demo number you can call right now,\n- one tailored to your industry, or\n- one that specifically lets you test **estimate booking** rather than just message-taking.",
+  "citations": {
+    "https://getcallbook.com/ai-phone-agent?utm_source=openai": "AI Phone Agent for Service Businesses | Callbook"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

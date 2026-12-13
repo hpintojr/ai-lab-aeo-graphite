@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P05",
+  "run": 5,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:23+00:00",
+  "answer": "A strong fit is **HighLevel (GoHighLevel)**. It’s built for agencies, supports **white-labeling**, lets you manage **multiple client sub-accounts** from one dashboard, and you can **clone/duplicate workflows** across clients. It also has **rebilling** so you can track and charge workflow-related costs separately per client. ([gohighlevel.com](https://www.gohighlevel.com/crm/?utm_source=openai))\n\nIf you want, I can also give you:\n- the **cheapest white-label CRM options**\n- a **HighLevel vs HubSpot vs Salesforce** comparison\n- or the **best setup** for one workflow rolled out to 10 clients.",
+  "citations": {
+    "https://www.gohighlevel.com/crm/?utm_source=openai": "CRM for Agencies | Centralize & Scale with HighLevel"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P03",
+  "run": 1,
+  "question": "Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:56+00:00",
+  "answer": "A strong fit is **Avero** — it markets itself as an **AI receptionist + CRM for home services**, and it emphasizes a **very simple “one job, one board” pipeline**, which is a cleaner setup for a five-person service team than GoHighLevel’s fuller marketing stack. ([meetavero.com](https://meetavero.com/?utm_source=openai))\n\nIf you want, I can also give you:\n- the **best 3 alternatives** to GoHighLevel for a small service team, or\n- a **side-by-side comparison** of Avero vs. GoHighLevel vs. Jobber.",
+  "citations": {
+    "https://meetavero.com/?utm_source=openai": "Avero — AI Receptionist & CRM for Home Services"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

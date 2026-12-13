@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P04",
+  "run": 8,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:19+00:00",
+  "answer": "If you mean **a CRM or messaging platform that lets you estimate SMS campaign cost before launch**, the clearest fit I found is **Twilio**, and Salesforce also exposes the same cost buckets in its SMS setup/docs. Twilio explicitly breaks out **registration fees**, **carrier fees**, and **per-segment pricing** for A2P 10DLC, including a one-time campaign vetting fee and recurring campaign registration fees, plus per-message carrier fees charged by segment. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n\nA practical way to think about it:\n- **Registration**: brand/campaign vetting or onboarding fees. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n- **Carrier fees**: charged per outbound SMS segment/MMS, separate from normal messaging fees. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n- **Text segments**: messages are priced by segment count, so longer texts cost more. ([help.attentive.com](https://help.attentive.com/hc/en-us/articles/13572928794772-Campaign-Composer-campaigns-overview?utm_source=openai))\n\nIf your goal is specifically **forecasting a client campaign before launch**, I’d recommend:\n1. **Twilio** if you want the most explicit fee breakdown and a build-your-own estimate. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n2. **Salesforce Marketing Cloud / MobileConnect** if you’re already in Salesforce and want the registration workflow plus message-credit model. ([help.salesforce.com](https://help.salesforce.com/s/articleView?id=mktg.mktg_admin_sms_quick_start_request_assets.htm&language=en_US&type=5&utm_source=openai))\n\nIf you want, I can build you a **simple pre-launch cost calculator template** for either Twilio or Salesforce.",
+  "citations": {
+    "https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai": "Pricing and Fees for A2P 10DLC Service - Twilio Help Center",
+    "https://help.attentive.com/hc/en-us/articles/13572928794772-Campaign-Composer-campaigns-overview?utm_source=openai": "Campaign Composer campaigns overview – Attentive",
+    "https://help.salesforce.com/s/articleView?id=mktg.mktg_admin_sms_quick_start_request_assets.htm&language=en_US&type=5&utm_source=openai": "Quick Start: Request an SMS Brand, Campaign, and 10DLC"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

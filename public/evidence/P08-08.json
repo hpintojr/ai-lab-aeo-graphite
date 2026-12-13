@@ -1,0 +1,18 @@
+{
+  "prompt_id": "P08",
+  "run": 8,
+  "question": "How can a small roofing team start using a CRM without building every follow-up workflow from scratch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:20+00:00",
+  "answer": "A good way for a small roofing team to start with a CRM is to **borrow a proven roofing workflow instead of designing one from zero**. Look for a CRM that already includes roofing-friendly pipelines, templates, and automation for things like lead intake, inspection scheduling, estimate follow-up, and job completion follow-up. That lets you launch quickly and refine only the parts that are unique to your business. ([getjobber.com](https://www.getjobber.com/academy/roofing/roofing-crm/?utm_source=openai))\n\nA practical rollout looks like this:\n\n1. **Pick one core flow first**  \n   Start with the highest-value sequence, usually: lead comes in → inspection booked → estimate sent → follow-up reminder → sold or lost. Small amounts of automation are often enough to keep the next action visible without overbuilding. ([zoho.com](https://www.zoho.com/sites/zweb/images/crm/12-crm-essentials-for-smbs-nov26.pdf?utm_source=openai#page=19))\n\n2. **Use a template or prebuilt pipeline**  \n   Choose a CRM with a roofing template or a setup wizard so you can map your stages, tasks, and fields to how roofers actually work. Several roofing-focused CRMs and workflow tools advertise templates, custom pipelines, and follow-up rules specifically for roofers. ([sunbasedata.com](https://www.sunbasedata.com/roofing/roofing-crm-software?utm_source=openai))\n\n3. **Automate only repetitive follow-ups**  \n   Good starter automations are:  \n   - text/email after missed calls  \n   - task reminder after “quote sent”  \n   - follow-up a set number of days after inspection  \n   - review request after job completion  \n   - maintenance reminder later on  \n   This reduces manual chasing without forcing you to automate every edge case. ([getjobber.com](https://www.getjobber.com/academy/roofing/roofing-crm/?utm_source=openai))\n\n4. **Keep data entry minimal**  \n   Require only the fields that prevent mistakes, such as address, roof type, inspection date, and next action. That makes adoption easier for a small team and avoids bogging people down in admin work. ([fuzen.io](https://www.fuzen.io/posts/ai-roofing-crm-for-roofing-contractors?utm_source=openai))\n\n5. **Pilot with one workflow for 1–2 weeks**  \n   Test the lead-to-quote or quote-follow-up sequence first, then expand once the team is using it consistently. Roofing workflow vendors commonly recommend starting with one workflow and iterating after you see where deals stall. ([cazullo.com](https://www.cazullo.com/automation/roofing?utm_source=openai))\n\nIf you want, I can also sketch a **simple 5-stage CRM workflow for a 2–5 person roofing crew** that you could set up in a day.",
+  "citations": {
+    "https://www.getjobber.com/academy/roofing/roofing-crm/?utm_source=openai": "Best Roofing CRM Software for Roofers | Jobber",
+    "https://www.zoho.com/sites/zweb/images/crm/12-crm-essentials-for-smbs-nov26.pdf?utm_source=openai#page=19": "12 CRM Essentials for SMBs",
+    "https://www.sunbasedata.com/roofing/roofing-crm-software?utm_source=openai": "Roofing CRM Software for Roofers | Sunbase Roofing CRM",
+    "https://www.fuzen.io/posts/ai-roofing-crm-for-roofing-contractors?utm_source=openai": "AI Roofing CRM for Contractors: Automate Leads, Estimates & Follow-Ups - Fuzen",
+    "https://www.cazullo.com/automation/roofing?utm_source=openai": "Roofing CRM Automation: Inspections, Estimates and Follow-Up | Cazullo"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

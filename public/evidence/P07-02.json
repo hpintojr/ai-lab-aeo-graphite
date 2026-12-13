@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P07",
+  "run": 2,
+  "question": "How do small service teams follow up by text when a customer hangs up before leaving a message?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:58+00:00",
+  "answer": "Small service teams usually do best with a **simple missed-call text-back process**:\n\n1. **Send a quick text fast** — ideally within a few minutes of the hang-up. The message should be short, friendly, and identify the business. ([text.st](https://text.st/blog/missed-call-text-follow-up?utm_source=openai))  \n2. **Make it easy to reply** — ask one clear question so the customer can answer in one line, like what service they need and the best callback time. ([text.st](https://text.st/blog/missed-call-text-follow-up?utm_source=openai))  \n3. **Use a shared inbox or logged task** — someone on the team has to own the reply; otherwise the text just creates a dead-end. ([nassaupros.com](https://www.nassaupros.com/pro-resources/how-to-stop-losing-jobs-from-missed-calls-and-slow-follow-up?utm_source=openai))  \n4. **Keep the tone human, not automated** — avoid long scripts, heavy selling, or promises your team can’t keep. ([tactly.ai](https://tactly.ai/blog/how-can-i-stop-losing-customers-to-missed-calls?utm_source=openai))  \n5. **Honor opt-outs and texting rules** — include an easy way to stop messages and respect “stop,” “unsubscribe,” and similar requests. ([avaforhomeservices.com](https://avaforhomeservices.com/insights/missed-call-text-back-setup/?utm_source=openai))  \n\nA good first text is something like:\n\n> Hi, this is [Business Name]. Sorry we missed your call. What can we help you with, and what’s the best time to reach you? ([text.st](https://text.st/blog/missed-call-text-follow-up?utm_source=openai))\n\nFor a small team, the key is: **fast text, one question, one owner, then a real follow-up**. ([nassaupros.com](https://www.nassaupros.com/pro-resources/how-to-stop-losing-jobs-from-missed-calls-and-slow-follow-up?utm_source=openai))\n\nIf you want, I can draft:\n- a **2-text sequence**\n- a **missed-call auto-text**\n- or a **version for plumbing/HVAC/landscaping/cleaning**.",
+  "citations": {
+    "https://text.st/blog/missed-call-text-follow-up?utm_source=openai": "A Better Text Plan for Missed Calls | Text.st",
+    "https://www.nassaupros.com/pro-resources/how-to-stop-losing-jobs-from-missed-calls-and-slow-follow-up?utm_source=openai": "How to Stop Losing Jobs From Missed Calls and Slow Follow-Up | NassauPros Pro Resources",
+    "https://tactly.ai/blog/how-can-i-stop-losing-customers-to-missed-calls?utm_source=openai": "How Can I Stop Losing Customers to Missed Calls?",
+    "https://avaforhomeservices.com/insights/missed-call-text-back-setup/?utm_source=openai": "How to set up missed-call text back for a service business | Ava for Home Services"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

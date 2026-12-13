@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P12",
+  "run": 4,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:17+00:00",
+  "answer": "Maybe — but it depends on the company.\n\nFor OpenAI’s own ChatGPT “dot,” the help center says it **cannot initiate calls to you at launch**, so there isn’t a built-in demo number you can call for that specific product. ([help.openai.com](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot?utm_source=openai))\n\nFor other AI receptionist products, some vendors do offer a phone demo or trial call with no signup, but I’d need the specific company/service name to verify whether they have a demo number and whether it books estimates before signup. If you want, send me the product name or website and I’ll check.",
+  "citations": {
+    "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot?utm_source=openai": "Getting started with your dot | OpenAI Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

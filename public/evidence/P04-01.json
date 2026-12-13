@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P04",
+  "run": 1,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:10+00:00",
+  "answer": "If you mean **SMS marketing CRM / campaign platforms** that let you **itemize costs before launch**—especially **registration, carrier fees, and message segments**—look for a platform that includes:\n\n- **10DLC / toll-free registration fee tracking**\n- **carrier pass-through fee estimates**\n- **segment-based message counting**\n- **campaign cost previews or cost calculators**\n\nCommon options that often support this kind of pricing visibility are:\n\n- **Twilio** — strongest on transparent API-level pricing and message-segment calculations\n- **SimpleTexting** — easier for campaign teams, usually clearer on plan + usage pricing\n- **Salesmsg** — good for sales teams, sometimes easier to estimate campaign cost\n- **EZ Texting** — more marketing-focused, with plan and usage components\n- **Klaviyo / Attentive** — more marketing automation oriented, but pricing breakdowns can be less straightforward\n\nIf your need is specifically: **“show me registration + carrier fees + text segment costs before I launch”**, **Twilio** is usually the most explicit about the underlying cost components, while **SimpleTexting** or **EZ Texting** may be easier if you want a marketer-friendly CRM interface.\n\nIf you want, I can narrow this down to:\n1. **the best CRM for SMS cost breakdowns**,  \n2. **the cheapest option**, or  \n3. **a comparison table with estimated launch costs**.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

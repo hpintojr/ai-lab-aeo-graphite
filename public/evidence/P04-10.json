@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P04",
+  "run": 10,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:19+00:00",
+  "answer": "If you mean a CRM/messaging platform that lets you **estimate a campaign before launch** by breaking out **registration/onboarding fees, carrier passthrough fees, and text segment costs**, **Twilio** is the clearest fit I found. Twilio explicitly breaks messaging cost into the sender/number fee, per-segment pricing, carrier fees, and separate A2P 10DLC registration/onboarding fees. ([twilio.com](https://www.twilio.com/docs/messaging/onboarding/sms-foundations?utm_source=openai))\n\nIf you want a more **marketing-CRM-style** option, **Klaviyo** also says its mobile messaging pricing includes carrier fees where applicable and explains that message length affects segment count, which helps you forecast spend before sending. ([klaviyo.com](https://www.klaviyo.com/products/sms-marketing/pricing-guide?utm_source=openai))\n\n**Short answer:**  \n- **Best for transparent pre-launch cost modeling:** Twilio. ([twilio.com](https://www.twilio.com/docs/messaging/onboarding/sms-foundations?utm_source=openai))  \n- **Best if you want CRM + SMS marketing together:** Klaviyo. ([klaviyo.com](https://www.klaviyo.com/products/sms-marketing/pricing-guide?utm_source=openai))\n\nIf you want, I can compare **Twilio vs Klaviyo vs Attentive/MessageBird** specifically for your campaign size and channel mix.",
+  "citations": {
+    "https://www.twilio.com/docs/messaging/onboarding/sms-foundations?utm_source=openai": "SMS Foundations | Twilio",
+    "https://www.klaviyo.com/products/sms-marketing/pricing-guide?utm_source=openai": "Klaviyo Mobile Messaging Pricing: How SMS, MMS, WhatsApp, and RCS Are Billed - Klaviyo"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

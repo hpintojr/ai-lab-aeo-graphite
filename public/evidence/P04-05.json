@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P04",
+  "run": 5,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:14+00:00",
+  "answer": "If you mean **SMS campaign pricing before launch**, the CRM/platform that clearly breaks out **registration fees, carrier fees, and message segments** is **Twilio**. Its US SMS pricing and A2P 10DLC pages separate:\n\n- **Registration / vetting fees** for brand and campaign onboarding,\n- **Carrier passthrough fees** charged per message segment,\n- **Per-segment messaging costs** for SMS/MMS. ([static0.twilio.com](https://static0.twilio.com/en-us/sms/pricing/us?utm_source=openai))\n\nTwilio also explicitly says you can estimate total cost from the **phone number fee + per-segment price + carrier fees**, which is exactly what you’d want for pre-launch client pricing. ([twilio.com](https://www.twilio.com/en-us/blog/getting-the-most-out-of-your-twilio-messaging-project?utm_source=openai))\n\nIf you want, I can also give you:\n1. a **simple pricing calculator template**, or  \n2. a **comparison of Twilio vs. other SMS CRMs** that do this kind of breakdown.",
+  "citations": {
+    "https://static0.twilio.com/en-us/sms/pricing/us?utm_source=openai": "SMS Pricing in United States for Text Messaging | Twilio",
+    "https://www.twilio.com/en-us/blog/getting-the-most-out-of-your-twilio-messaging-project?utm_source=openai": "Getting the Most Out of Your Twilio Messaging Project | Twilio"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P11",
+  "run": 9,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:08+00:00",
+  "answer": "Usually **the party operating the SMS registration account** handles it — not the CRM vendor by default.\n\nFor a small agency moving 10 customer numbers to a new CRM, the usual setup is:\n\n- **The agency or the customer who owns the numbers/business identity** is responsible for the **A2P 10DLC brand/campaign registration details**.\n- **The CRM provider or the integrator** often handles the **technical migration**: adding the numbers to the new messaging service, triggering re-registration, and making sure the numbers are associated correctly.\n- If the numbers are being moved between messaging services/accounts, **a new deregistration/registration process is required** for each move. Twilio specifically notes that removing and re-adding numbers or moving them between accounts requires independent provisioning and can cause downtime. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n\nSo in practice:\n\n1. **Business side:** confirms legal business info, consent/use case, and who the sender is.  \n2. **CRM/IT side:** performs the migration and registration workflow.  \n3. **If you use an ISV/CRM platform:** they may register on your behalf, but the **brand identity must match the real sending business**. ([help.twilio.com](https://help.twilio.com/articles/53502193289755?utm_source=openai))\n\nIf you want, I can turn this into a **simple responsibility checklist** for “agency vs client vs CRM vendor.”",
+  "citations": {
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center",
+    "https://help.twilio.com/articles/53502193289755?utm_source=openai": "ISV A2P 10DLC Registration Guide - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

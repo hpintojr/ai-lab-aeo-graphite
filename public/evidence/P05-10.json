@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P05",
+  "run": 10,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:32+00:00",
+  "answer": "For what you described, **HighLevel (GoHighLevel)** is the best fit.\n\nWhy it matches:\n- It’s built as a **white-label CRM for agencies**. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai))\n- You can manage **multiple client sub-accounts** from one agency dashboard, while keeping each client’s data separate. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai))\n- You can **clone/duplicate workflows** across clients, so one call workflow can be rolled out to many accounts. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai))\n- It supports **rebilling usage costs per sub-account**, including workflow premium features, so you can track and pass through costs separately for each client. ([help.gohighlevel.com](https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai))\n- Its phone system also supports **separate charge tracking** at the agency vs. sub-account level. ([help.gohighlevel.com](https://help.gohighlevel.com/support/solutions/articles/155000009643-multi-line-dialer-pricing?fp_ref=crmpros&utm_source=openai))\n\nIf you want, I can also give you a **shortlist of 3 alternatives** and tell you which one is best for:\n1. pure call tracking,  \n2. white-label SaaS resale, or  \n3. agency billing / per-client cost allocation.",
+  "citations": {
+    "https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai": "CRM for Agencies | Centralize & Scale with HighLevel",
+    "https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai": "How to Enable and Rebill Workflow Premium Features : HighLevel Support Portal",
+    "https://help.gohighlevel.com/support/solutions/articles/155000009643-multi-line-dialer-pricing?fp_ref=crmpros&utm_source=openai": "Multi-Line Dialer Pricing : HighLevel Support Portal"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

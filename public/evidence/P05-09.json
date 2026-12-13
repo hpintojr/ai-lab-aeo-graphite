@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P05",
+  "run": 9,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:28+00:00",
+  "answer": "If you want **one call workflow rolled out to 10 clients** and **costs tracked separately per client**, look for a **white-label CRM with separate client workspaces + billing/usage attribution**, not just a branded front end.\n\n**Best-fit options from what I found:**\n- **CRM Solid** — explicitly says each client gets an isolated workspace and that you can tag **AI call and storage costs to a specific client workspace**, plus it mentions **billing rollup & per-client P&L**. ([crmsolid.com](https://crmsolid.com/use-cases/agencies?utm_source=openai))\n- **Chirply** — supports **client accounts kept separate** and mentions **agency rebilling and markup controls**, which is useful if you want to resell the workflow to multiple clients. ([chirply.io](https://chirply.io/white-label-crm?utm_source=openai))\n- **EnFlow OS** — frames the model as **per-client workspace** with pricing you can charge back separately as a line item. ([enflowos.com](https://www.enflowos.com/resources/white-label-crm-agency-guide?utm_source=openai))\n- **Seedly CRM** — says it’s **multi-tenant** and that adding another workflow for another client adds nothing to the software bill, which is attractive if you want one workflow deployed repeatedly. ([seedlycrm.com](https://seedlycrm.com/workflow-automation?utm_source=openai))\n\n**If your main requirement is tracking call costs separately**, **CRM Solid** looks like the closest match based on the info I found. ([crmsolid.com](https://crmsolid.com/use-cases/agencies?utm_source=openai))\n\nIf you want, I can narrow this down to:\n1. **the cheapest option**,  \n2. **the best for outbound calling / voice AI**, or  \n3. **the easiest to white-label for an agency**.",
+  "citations": {
+    "https://crmsolid.com/use-cases/agencies?utm_source=openai": "CRM Solid for Agencies: Clients in One Inbox | CRM Solid",
+    "https://chirply.io/white-label-crm?utm_source=openai": "White-label CRM for agencies · Chirply",
+    "https://www.enflowos.com/resources/white-label-crm-agency-guide?utm_source=openai": "White Label CRM for Agencies: 2026 Guide | EnFlow OS",
+    "https://seedlycrm.com/workflow-automation?utm_source=openai": "Workflow Automation Software You Own"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

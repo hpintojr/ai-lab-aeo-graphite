@@ -1,151 +1,383 @@
-"Prompt ID","Buyer prompt","Run slot","Captured date","Engine / model","Evidence link","Mercury mentioned (1/0)","Named position","Cited URLs","Page types","Accurate positioning?","Notes"
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","1","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","2","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","3","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","4","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","5","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","6","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","7","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","8","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","9","","","","","","","","",""
-"P01","How can a two-truck HVAC company book calls while both technicians are working in an attic?","10","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","1","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","2","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","3","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","4","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","5","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","6","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","7","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","8","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","9","","","","","","","","",""
-"P02","How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?","10","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","1","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","2","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","3","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","4","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","5","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","6","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","7","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","8","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","9","","","","","","","","",""
-"P03","Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?","10","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","1","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","2","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","3","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","4","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","5","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","6","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","7","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","8","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","9","","","","","","","","",""
-"P04","Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?","10","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","1","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","2","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","3","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","4","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","5","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","6","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","7","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","8","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","9","","","","","","","","",""
-"P05","Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?","10","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","1","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","2","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","3","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","4","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","5","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","6","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","7","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","8","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","9","","","","","","","","",""
-"P06","What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?","10","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","1","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","2","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","3","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","4","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","5","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","6","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","7","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","8","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","9","","","","","","","","",""
-"P07","How do small service teams follow up by text when a customer hangs up before leaving a message?","10","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","1","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","2","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","3","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","4","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","5","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","6","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","7","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","8","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","9","","","","","","","","",""
-"P08","How can a small roofing team start using a CRM without building every follow-up workflow from scratch?","10","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","1","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","2","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","3","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","4","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","5","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","6","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","7","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","8","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","9","","","","","","","","",""
-"P09","How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?","10","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","1","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","2","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","3","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","4","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","5","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","6","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","7","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","8","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","9","","","","","","","","",""
-"P10","Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?","10","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","1","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","2","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","3","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","4","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","5","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","6","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","7","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","8","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","9","","","","","","","","",""
-"P11","Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?","10","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","1","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","2","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","3","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","4","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","5","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","6","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","7","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","8","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","9","","","","","","","","",""
-"P12","Can I call a demo number and hear how an AI receptionist books an estimate before signing up?","10","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","1","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","2","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","3","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","4","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","5","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","6","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","7","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","8","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","9","","","","","","","","",""
-"P13","What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?","10","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","1","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","2","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","3","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","4","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","5","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","6","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","7","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","8","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","9","","","","","","","","",""
-"P14","How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?","10","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","1","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","2","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","3","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","4","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","5","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","6","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","7","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","8","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","9","","","","","","","","",""
-"P15","What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?","10","","","","","","","","",""
+Prompt ID,Buyer prompt,Run slot,Captured date,Engine / model,Evidence link,Mercury mentioned (1/0),Named position,Cited URLs,Page types,Accurate positioning?,Notes
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,1,2026-12-13T00:06:34+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-01.json,0,,"https://answernet.com/hvac-answering-service-llp201/?utm_source=openai
+https://answernet.com/how-answering-service-for-small-business-is-impacted-by-your-preferred-method-of-call-forwarding/?utm_source=openai
+https://answernet.com/wp-content/uploads/2023/02/Press-Release_AnswerMyTexts_AnswerNet_01.25.23.pdf?utm_source=openai#page=1",Other / unclassified,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,2,2026-12-13T00:07:34+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-02.json,0,,,,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,3,2026-12-13T00:07:34+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-03.json,0,,"https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai
+https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai
+https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,4,2026-12-13T00:07:34+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-04.json,0,,,,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,5,2026-12-13T00:07:34+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-05.json,0,,"https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai
+https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai
+https://www.servicefusion.com/blog/manage-your-service-technicians-and-keep-your-cool-with-hvac-software?utm_source=openai
+https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai
+https://www.servicefusion.com/blog/what-a-good-booking-rate-in-the-contractor-service-industry?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,6,2026-12-13T00:07:39+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-06.json,0,,,,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,7,2026-12-13T00:07:39+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-07.json,0,,"https://smith.ai/blog/hvac-answering-service-ai?utm_source=openai
+https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai
+https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,8,2026-12-13T00:07:40+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-08.json,0,,,,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,9,2026-12-13T00:07:39+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-09.json,0,,,,N/A,US · OpenAI Responses API web search
+P01,How can a two-truck HVAC company book calls while both technicians are working in an attic?,10,2026-12-13T00:07:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P01-10.json,0,,"https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai
+https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai
+https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai
+https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,1,2026-12-13T00:07:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-01.json,0,,"https://www.consumerfinance.gov/documents/6394/cfpb_mortgage_servicing_small-entity-compliance-guide.pdf?utm_source=openai#page=146
+https://www.consumerfinance.gov/ask-cfpb/when-and-how-often-can-a-debt-collector-call-me-on-the-phone-en-2110/?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,2,2026-12-13T00:07:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-02.json,0,,"https://www.twilio.com/en-us/blog/developers/tutorials/integrations/build-a-serverless-call-routing-application-with-time-zone-management-in-javascript?utm_source=openai
+https://pages.twilio.com/rs/294-TKB-300/images/Twilio%20eBook%20Strategies%20for%20building%20customer%20engagement%20during%20COVID-19.pdf?utm_source=openai#page=14
+https://www.callrail.com/blog/what-is-call-management/?utm_source=openai
+https://help.twilio.com/articles/1260803371030-Recommendations-and-Best-Practices-for-Maintaining-a-Positive-Caller-Reputation?utm_source=openai
+https://www.callrail.com/blog/how-missed-calls-cost-law-firm?utm_source=openai","Article / guide, Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,3,2026-12-13T00:07:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-03.json,0,,"https://ciandt.com/us/en-us/article/how-make-sure-every-loan-officer-gets-right-leads?utm_source=openai
+https://setshape.com/support-guides/inbound-call-routing?utm_source=openai
+https://damianmartinez.com/ai/mortgage-brokerages/after-hours-call-answering/?utm_source=openai
+https://servicing-guide.fanniemae.com/svc/a4-1-01/staffing-training-procedures-and-quality-control-requirements?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,4,2026-12-13T00:07:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-04.json,0,,"https://www.twilio.com/docs/voice/interactive-voice-response?utm_source=openai
+https://www.twilio.com/content/dam/twilio-com/global/en/10_resource_center/legacy/downloadable-assets/guide/Hybrid-Work-Ebook-FIN_1.pdf?utm_source=openai#page=9
+https://www.twilio.com/en-us/blog/insights/best-practices/optimize-ivr-self-service?utm_source=openai
+https://www.ringcentral.com/us/en/blog/create-a-call-queue/?utm_source=openai","Article / guide, Help / docs",N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,5,2026-12-13T00:07:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-05.json,0,,"https://www.twilio.com/docs/glossary/what-is-call-routing?utm_source=openai
+https://www.twilio.com/en-us/resource-center/complete-guide-to-interactive-voice-response?utm_source=openai
+https://static1.twilio.com/docs/voice/interactive-voice-response?utm_source=openai
+https://www.twilio.com/docs/voice/tutorials/build-interactive-voice-response-ivr-phone-tree?utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,6,2026-12-13T00:07:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-06.json,0,,,,N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,7,2026-12-13T00:07:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-07.json,0,,"https://learn.microsoft.com/microsoftteams/plan-your-call-routing-flow?utm_source=openai
+https://learn.microsoft.com/en-us/microsoftteams/plan-your-call-routing-flow?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,8,2026-12-13T00:07:56+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-08.json,0,,"https://support.zendesk.com/hc/en-us/articles/4408834266778-Best-practices-for-rolling-out-voice-support?utm_source=openai
+https://setshape.com/support-guides/inbound-call-routing?utm_source=openai
+https://loanofficer.ai/blog/call-transfer-workflows?utm_source=openai
+https://singlefamily.fanniemae.com/media/39896/display?utm_source=openai#page=139","Article / guide, Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,9,2026-12-13T00:07:56+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-09.json,0,,"https://developers.ringcentral.com/guide/voice/call-routing/manual/callqueue-answering-rules?utm_source=openai
+https://www.nextiva.com/blog/virtual-phone-system-setup.html?utm_source=openai","Article / guide, Help / docs",N/A,US · OpenAI Responses API web search
+P02,How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?,10,2026-12-13T00:07:56+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P02-10.json,0,,"https://developers.ringcentral.com/guide/voice/call-routing/manual/callqueue-answering-rules?utm_source=openai
+https://support.ringcentral.com/content/dam/support/us/en/pdf/resource-center/get-started/att-office%40hand-what%27s-new/att-office%40hand-whats-in-25.2.pdf?utm_source=openai#page=43
+https://www.ringcentral.com/us/en/blog/phone-trees-automate-inbound-call-direction/?utm_source=openai
+https://www.ringcentral.com/us/en/blog/increase-speed-to-lead-with-the-right-communications-solution/?utm_source=openai","Article / guide, Help / docs",N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,1,2026-12-13T00:07:56+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-01.json,0,,https://meetavero.com/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,2,2026-12-13T00:08:02+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-02.json,0,,"https://michaelreimer.ai/ai-receptionist/goodcall-alternatives/?utm_source=openai
+https://tovezo.in/?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,3,2026-12-13T00:08:02+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-03.json,0,,https://tovezo.in/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,4,2026-12-13T00:08:02+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-04.json,0,,"https://tovezo.in/?utm_source=openai
+https://getcounter.app/integrations/highlevel?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,5,2026-12-13T00:08:02+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-05.json,0,,https://tovezo.in/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,6,2026-12-13T00:08:06+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-06.json,0,,https://tovezo.in/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,7,2026-12-13T00:08:06+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-07.json,0,,https://tovezo.in/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,8,2026-12-13T00:08:06+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-08.json,0,,"https://meetavero.com/?utm_source=openai
+https://gatekeeperai.org/?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,9,2026-12-13T00:08:06+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-09.json,0,,https://tovezo.in/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P03,Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?,10,2026-12-13T00:08:10+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P03-10.json,0,,"https://www.capterra.com/p/10312312/Relay-by-GeniuzLab/?utm_source=openai
+https://www.capterra.com/p/10043188/SteadyOps/?utm_source=openai",Editorial / review,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",1,2026-12-13T00:08:10+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-01.json,0,,,,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",2,2026-12-13T00:08:10+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-02.json,0,,"https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service?utm_source=openai
+https://help.klaviyo.com/hc/en-us/articles/115000976672?utm_source=openai
+https://simpletexting.com/PRICING/?utm_source=openai","Help / docs, Pricing",N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",3,2026-12-13T00:08:10+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-03.json,0,,"https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai
+https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_setup_usa.htm&language=en_US&type=5&utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",4,2026-12-13T00:08:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-04.json,0,,"https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai
+https://help.twilio.com/articles/360016571913-What-are-SMS-and-MMS-Carrier-Fees-?utm_source=openai
+https://www.twilio.com/en-us/phone-numbers/a2p-10dlc?utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",5,2026-12-13T00:08:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-05.json,0,,"https://static0.twilio.com/en-us/sms/pricing/us?utm_source=openai
+https://www.twilio.com/en-us/blog/getting-the-most-out-of-your-twilio-messaging-project?utm_source=openai","Article / guide, Pricing",N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",6,2026-12-13T00:08:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-06.json,0,,,,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",7,2026-12-13T00:08:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-07.json,0,,"https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai
+https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_request.htm&language=en_US&type=5&utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",8,2026-12-13T00:08:19+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-08.json,0,,"https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai
+https://help.attentive.com/hc/en-us/articles/13572928794772-Campaign-Composer-campaigns-overview?utm_source=openai
+https://help.salesforce.com/s/articleView?id=mktg.mktg_admin_sms_quick_start_request_assets.htm&language=en_US&type=5&utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",9,2026-12-13T00:08:19+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-09.json,0,,"https://help.twilio.com/articles/1260803965530-What-pricing-and-fees-are-associated-with-the-A2P-10DLC-service-?utm_source=openai
+https://help.attentive.com/hc/en-us/articles/13572928794772-Campaign-Composer-campaigns-overview?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P04,"Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",10,2026-12-13T00:08:19+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P04-10.json,0,,"https://www.twilio.com/docs/messaging/onboarding/sms-foundations?utm_source=openai
+https://www.klaviyo.com/products/sms-marketing/pricing-guide?utm_source=openai","Help / docs, Pricing",N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,1,2026-12-13T00:08:19+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-01.json,0,,"https://www.gohighlevel.com/crm?msockid=1465c40138d66b8f384bd24639e06aba&utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,2,2026-12-13T00:08:23+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-02.json,0,,"https://www.g2.com/products/highlevel/pricing?utm_source=openai
+https://www.softwareadvice.com/product/692454-RevRing/?utm_source=openai
+https://www.softwareadvice.com/product/794466-WhatsCRM-Hub/?utm_source=openai",Editorial / review,N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,3,2026-12-13T00:08:23+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-03.json,0,,"https://crmsolid.com/use-cases/agencies?utm_source=openai
+https://invoicestudio.cc/white-label-crm?utm_source=openai","Other / unclassified, Pricing",N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,4,2026-12-13T00:08:23+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-04.json,0,,https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,5,2026-12-13T00:08:23+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-05.json,0,,https://www.gohighlevel.com/crm/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,6,2026-12-13T00:08:28+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-06.json,0,,"https://www.gohighlevel.com/crm?msockid=127e62d627d3609b016b743026256142&utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000009643-multi-line-dialer-pricing?fp_ref=crmpros&utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,7,2026-12-13T00:08:28+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-07.json,0,,https://www.gohighlevel.com/crm/?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,8,2026-12-13T00:08:28+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-08.json,0,,https://www.gohighlevel.com/crm/?fp_ref=mediamast&utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,9,2026-12-13T00:08:28+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-09.json,0,,"https://crmsolid.com/use-cases/agencies?utm_source=openai
+https://chirply.io/white-label-crm?utm_source=openai
+https://www.enflowos.com/resources/white-label-crm-agency-guide?utm_source=openai
+https://seedlycrm.com/workflow-automation?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P05,Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?,10,2026-12-13T00:08:32+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P05-10.json,0,,"https://www.gohighlevel.com/crm?msockid=369213dbc4a86a011a4e0501c5296b09&utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000009643-multi-line-dialer-pricing?fp_ref=crmpros&utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,1,2026-12-13T00:08:32+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-01.json,0,,"https://answeringservicecare.com/blog/how-we-handle-your-emergency-calls/?utm_source=openai
+https://smith.ai/blog/how-an-after-hours-answering-service-creates-more-sales-opportunities?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/illinois/?utm_source=openai
+https://smith.ai/blog/the-best-ai-answering-service-for-business?utm_source=openai
+https://answeringservicecare.com/wp-content/uploads/2024/03/ASC_impact-and-value-of-answering-services-in-modern-business-2024.pdf?utm_source=openai#page=14
+https://answeringservicecare.com/wp-content/uploads/2023/10/How-to-test-your-answering-service.pdf?utm_source=openai#page=1","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,2,2026-12-13T00:08:32+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-02.json,0,,,,N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,3,2026-12-13T00:08:32+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-03.json,0,,"https://answeringservicecare.com/blog/how-we-handle-your-emergency-calls/?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/texas/fort-worth/?utm_source=openai
+https://answeringservicecare.com/wp-content/uploads/2024/03/ASC_impact-and-value-of-answering-services-in-modern-business-2024.pdf?utm_source=openai#page=14
+https://answeringservicecare.com/areas-we-serve/illinois/?utm_source=openai
+https://answeringservicecare.com/wp-content/uploads/2023/10/How-to-test-your-answering-service.pdf?utm_source=openai#page=1","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,4,2026-12-13T00:08:41+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-04.json,0,,"https://www.answerconnect.com/blog/answerconnect-services/choose-answering-service-business-success/?utm_source=openai
+https://www.answerconnect.com/blog/business-tips/call-types-best-for-business/?utm_source=openai
+https://www.answerconnect.com/help-center/getting-started/receptionist-availability/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,5,2026-12-13T00:08:41+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-05.json,0,,,,N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,6,2026-12-13T00:08:41+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-06.json,0,,,,N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,7,2026-12-13T00:08:41+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-07.json,0,,"https://answeringservicecare.com/blog/how-we-handle-your-emergency-calls/?utm_source=openai
+https://answeringservicecare.com/wp-content/uploads/2023/10/How-to-test-your-answering-service.pdf?utm_source=openai#page=1
+https://answeringservicecare.com/areas-we-serve/texas/dallas/?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/illinois/chicago/?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/illinois/naperville/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,8,2026-12-13T00:08:49+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-08.json,0,,"https://answeringservicecare.com/blog/how-we-handle-your-emergency-calls/?utm_source=openai
+https://answeringservicecare.com/wp-content/uploads/2023/10/How-to-test-your-answering-service.pdf?utm_source=openai#page=1
+https://answeringservicecare.com/areas-we-serve/texas/fort-worth/?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/texas/dallas/?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/california/los-angeles/?utm_source=openai
+https://answeringservicecare.com/blog/professional-voicemail-greetings/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,9,2026-12-13T00:08:49+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-09.json,0,,"https://www.ansaline.com/blog/how-plumbing-companies-handle-after-hours-calls?utm_source=openai
+https://www.nextiva.com/blog/answering-service-for-plumbers.html?utm_source=openai
+https://theleadventure.com/blog/answering-service-for-plumbers-hvac?utm_source=openai
+https://avaforplumber.com/insights/plumbing-answering-service-checklist/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P06,What should a plumbing business ask an answering service before trusting it to handle urgent weekend calls?,10,2026-12-13T00:08:49+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P06-10.json,0,,"https://www.plumbermag.com/editorial/2023/05/answering-the-call?utm_source=openai
+https://www.plumbermag.com/online_exclusives/2026/09/is-your-approach-to-after-hours-calls-hurting-business?utm_source=openai
+https://answeringservicecare.com/areas-we-serve/texas/fort-worth/?utm_source=openai
+https://answeringservicecare.com/wp-content/uploads/2023/10/How-to-test-your-answering-service.pdf?utm_source=openai#page=1","Editorial / review, Other / unclassified",N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,1,2026-12-13T00:08:49+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-01.json,0,,https://www.nextiva.com/blog/business-text-messaging-for-customer-service.html?utm_source=openai,Article / guide,N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,2,2026-12-13T00:08:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-02.json,0,,"https://text.st/blog/missed-call-text-follow-up?utm_source=openai
+https://www.nassaupros.com/pro-resources/how-to-stop-losing-jobs-from-missed-calls-and-slow-follow-up?utm_source=openai
+https://tactly.ai/blog/how-can-i-stop-losing-customers-to-missed-calls?utm_source=openai
+https://avaforhomeservices.com/insights/missed-call-text-back-setup/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,3,2026-12-13T00:08:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-03.json,0,,"https://www.callrail.com/blog/home-services-industry-trends?utm_source=openai
+https://www.callrail.com/blog/home-services-marketing-trends-outlook?utm_source=openai
+https://www.ringcentral.com/us/en/blog/?p=62594&utm_source=openai
+https://assets.ringcentral.com/us/guide/registering-10DLC-sms.pdf?utm_source=openai#page=22
+https://help.twilio.com/articles/1260803371030-Recommendations-and-Best-Practices-for-Maintaining-a-Positive-Caller-Reputation?utm_source=openai","Article / guide, Help / docs",N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,4,2026-12-13T00:08:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-04.json,0,,"https://guides.callatta.com/playbooks/missed-call-text-back?utm_source=openai
+https://app.captivite.com/blog/what-to-do-after-a-missed-business-call?utm_source=openai
+https://www.servicegrower.com/blog/missed-call-text?utm_source=openai
+https://www.infrastructures.ai/blog/what-to-text-after-missed-call?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,5,2026-12-13T00:08:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-05.json,0,,"https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai
+https://blog.hubspot.com/sales/how-to-send-a-follow-up-email-after-no-response?autm_content=blog_emails&utm_source=openai
+https://blog.hubspot.com/service/business-texting?wvideo=akzb57a5z3&utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,6,2026-12-13T00:09:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-06.json,0,,"https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai
+https://blog.hubspot.com/sales/how-to-send-a-follow-up-email-after-no-response?autm_content=blog_emails&utm_source=openai
+https://blog.hubspot.com/service/business-texting?wvideo=akzb57a5z3&utm_source=openai
+https://www.twilio.com/en-us/blog/how-to-schedule-a-text-message?utm_source=openai
+https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messages?utm_source=openai
+https://www.hubspot.com/hubfs/assets/flywheel%20campaigns/HubSpot%20Annual%20State%20of%20Service%20Report%20-%202022.pdf?hubs_offer=offers.hubspot.com%2Fstate-of-customer-service&hubs_signup-cta=Submit&hubs_signup-url=offers.hubspot.com%2Fstate-of-customer-service&utm_source=openai#page=19","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,7,2026-12-13T00:09:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-07.json,0,,"https://www.nextiva.com/blog/small-business-lead-follow-up-system.html?utm_source=openai
+https://www.nextiva.com/blog/business-text-messaging-for-customer-service.html?utm_source=openai
+https://www.ringcentral.com/us/en/blog/?p=62594&utm_source=openai
+https://www.nextiva.com/blog/local-advertising-for-small-business.html?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,8,2026-12-13T00:09:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-08.json,0,,"https://pages.twilio.com/rs/294-TKB-300/images/twilio-blueprint-mobile-notifications.pdf?utm_source=openai#page=18
+https://help.twilio.com/articles/46570424984987?utm_source=openai
+https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=17
+https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=11","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,9,2026-12-13T00:09:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-09.json,0,,,,N/A,US · OpenAI Responses API web search
+P07,How do small service teams follow up by text when a customer hangs up before leaving a message?,10,2026-12-13T00:09:09+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P07-10.json,0,,"https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=10
+https://help.klaviyo.com/hc/en-us/articles/13288640663579?version=published&utm_source=openai
+https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=11
+https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging?utm_source=openai
+https://help.klaviyo.com/hc/en-us/articles/1260804180889?utm_source=openai","Article / guide, Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,1,2026-12-13T00:09:09+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-01.json,0,,"https://blog.hubspot.com/sales/crm-drip-campaign?_sm_nck=1&utm_source=openai
+https://blog.hubspot.com/sales/sales-workflow-automation-small-business?utm_source=openai
+https://blog.hubspot.com/sales/crm-google-sheets?utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,2,2026-12-13T00:09:09+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-02.json,0,,"https://blog.hubspot.com/marketing/best-crm-for-roofing-companies?utm_source=openai
+https://blog.hubspot.com/marketing/best-crm-for-construction?utm_source=openai
+https://blog.hubspot.com/sales/crm-drip-campaign?isVariant=b&utm_source=openai
+https://community.hubspot.com/t/what-can-hubspot-really-do-for-a-small-construction-roofing-company-like-ours-in-stafford-va/137825?utm_source=openai
+https://blog.hubspot.com/sales/crm-google-sheets?utm_source=openai","Article / guide, Community / forum",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,3,2026-12-13T00:09:09+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-03.json,0,,"https://blog.hubspot.com/marketing/best-crm-for-roofing-companies?utm_source=openai
+https://blog.hubspot.com/sales/crm-drip-campaign?isVariant=b&utm_source=openai
+https://community.hubspot.com/t/simple-crm-and-email-follow-up-setup-for-a-small-home-services-business/160674?utm_source=openai
+https://blog.hubspot.com/sales/sales-workflow-automation-small-business?utm_source=openai","Article / guide, Community / forum",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,4,2026-12-13T00:09:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-04.json,0,,"https://blog.hubspot.com/marketing/best-crm-for-roofing-companies?kbid=111697&utm_source=openai
+https://www.hubspot.com/sales-hub-for-construction?product=crm&utm_source=openai
+https://community.hubspot.com/t/what-can-hubspot-really-do-for-a-small-construction-company-like-mine/135193/6?utm_source=openai
+https://community.hubspot.com/t/what-can-hubspot-really-do-for-a-small-construction-company-like-mine/135193/3?utm_source=openai","Article / guide, Community / forum, Other / unclassified",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,5,2026-12-13T00:09:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-05.json,0,,"https://www.pipedrive.com/en/products/sales/automations?gad=1&utm_source=openai
+https://blog.hubspot.com/marketing/best-crm-for-roofing-companies?kbid=111697&utm_source=openai
+https://www.pipedrive.com/en/crm/features/workflow-automation?utm_source=openai
+https://community.hubspot.com/t/simple-crm-and-email-follow-up-setup-for-a-small-home-services-business/160674?utm_source=openai
+https://www.pipedrive.com/en/blog/pipedrive-vs-pipeline?utm_source=openai","Article / guide, Community / forum, Product / service",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,6,2026-12-13T00:09:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-06.json,0,,"https://www.sunbasedata.com/blog/best-practices-for-implementing-a-roofing-crm-what-every-contractor-should-know?utm_source=openai
+https://www.getjobber.com/academy/roofing/roofing-crm/?utm_source=openai
+https://redseals.ca/insights/crm-setup-for-roofers/?utm_source=openai
+https://pointwake.com/blog/roofing-crm-pipeline-guide?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,7,2026-12-13T00:09:14+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-07.json,0,,"https://www.salesforce.com/ca/crm/crm-template/?bc=OTH&utm_source=openai
+https://community.hubspot.com/t/what-can-hubspot-really-do-for-a-small-construction-company-like-mine/135193/3?utm_source=openai
+https://www.zoho.com/sites/zweb/images/crm/12-crm-essentials-for-smbs-nov26.pdf?utm_source=openai#page=20
+https://blog.hubspot.com/sales/crm-drip-campaign?department=sales&utm_source=openai
+https://www.salesforce.com/crm/crm-for-contractors/?utm_source=openai","Article / guide, Community / forum, Other / unclassified",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,8,2026-12-13T00:09:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-08.json,0,,"https://www.getjobber.com/academy/roofing/roofing-crm/?utm_source=openai
+https://www.zoho.com/sites/zweb/images/crm/12-crm-essentials-for-smbs-nov26.pdf?utm_source=openai#page=19
+https://www.sunbasedata.com/roofing/roofing-crm-software?utm_source=openai
+https://www.fuzen.io/posts/ai-roofing-crm-for-roofing-contractors?utm_source=openai
+https://www.cazullo.com/automation/roofing?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,9,2026-12-13T00:09:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-09.json,0,,"https://www.salesforce.com/small-business/automation-tools/?bc=OTH&utm_source=openai
+https://blog.hubspot.com/marketing/best-crm-for-roofing-companies?utm_source=openai
+https://www.salesforce.com/ca/crm/crm-template/?bc=OTH&utm_source=openai
+https://blog.hubspot.com/sales/crm-drip-campaign?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P08,How can a small roofing team start using a CRM without building every follow-up workflow from scratch?,10,2026-12-13T00:09:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P08-10.json,0,,"https://blog.hubspot.com/sales/crm-automation?LanguageId=1&utm_source=openai
+https://blog.hubspot.com/service/crm-onboarding?utm_source=openai
+https://blog.hubspot.com/marketing/best-crm-for-roofing-companies?kbid=111697&utm_source=openai
+https://blog.hubspot.com/marketing/crm-administration?toc-variant-a=undefined&utm_source=openai",Article / guide,N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,1,2026-12-13T00:09:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-01.json,0,,https://www.g2.com/products/smith-ai-virtual-receptionists/reviews?utm_source=openai,Editorial / review,N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,2,2026-12-13T00:09:27+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-02.json,0,,,,N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,3,2026-12-13T00:09:27+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-03.json,0,,,,N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,4,2026-12-13T00:12:33+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-04.json,0,,"https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/?utm_source=openai
+https://model-spec.openai.com/2025-10-27?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,5,2026-12-13T00:09:26+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-05.json,0,,"https://www.ruby.com/blog/how-to-choose-a-virtual-receptionist-service-with-reliable-bilingual-coverage/?utm_source=openai
+https://www.ruby.com/plans-and-pricing/?utm_source=openai
+https://smith.ai/blog/complete-guide-ai-receptionists-part-1?utm_source=openai
+https://www.ruby.com/answering-service/?utm_source=openai
+https://smith.ai/features/bilingual-answering-service?utm_source=openai","Article / guide, Other / unclassified, Pricing, Product / service",N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,6,2026-12-13T00:09:36+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-06.json,0,,"https://www.ringcentral.com/us/en/blog/spectrum-business-ringcentral-ai-receptionist/?utm_source=openai
+https://support-bt.ringcentral.com/whyringcentral/company/pressreleases/ringcentral-announces-general-availability-of-ai-receptionist-air.html?utm_source=openai
+https://www.ringcentral.com/us/en/blog/ringcentral-ai-receptionist-now-generally-available/?utm_source=openai
+https://www.ringcentral.com/us/en/blog/ai-receptionist-texts-call-queues-integrations/?utm_source=openai
+https://www.ringcentral.com/ca/en/ai-receptionist.html?utm_source=openai
+https://assets.ringcentral.com/us/datasheet/ai-receptionist-datasheet-8703321369.pdf?utm_source=openai#page=3
+https://www.ringcentral.com/us/en/blog/property-management-answering-service/?utm_source=openai
+https://www.ringcentral.com/us/en/blog/contractor-answering-service/?utm_source=openai
+https://assets.ringcentral.com/us/report/us-dmg-2024.pdf?utm_source=openai#page=135","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,7,2026-12-13T00:09:36+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-07.json,0,,,,N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,8,2026-12-13T00:09:36+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-08.json,0,,"https://smith.ai/features/bilingual-answering-service?utm_source=openai
+https://www.ruby.com/?trk=test&utm_source=openai
+https://smith.ai/features/live-virtual-receptionists?utm_source=openai
+https://www.ruby.com/wp-content/uploads/2025/12/The-ultimate-guide-to-virtual-receptionists_Ruby.pdf?utm_source=openai#page=9
+https://assets.ruby.com/hubfs/Downloadable%20Assets/Briefs%20and%20Datasheets/Virtual%20receptionist%20pricing%20101.pdf?utm_source=openai#page=2
+https://smith.ai/blog/new-spanish-language-support-for-ai-receptionist?utm_source=openai","Article / guide, Other / unclassified, Pricing, Product / service",N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,9,2026-12-13T00:09:36+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-09.json,0,,"https://developers.openai.com/blog/prompting-multilingual-voice-agents?site_locale=en&utm_source=openai
+https://developers.openai.com/api/docs/guides/voice-agents?site_locale=en&utm_source=openai
+https://developers.openai.com/api/docs/guides/voice-prompting?voice-api=realtime&utm_source=openai
+https://developers.openai.com/api/docs/guides/live-migration?utm_source=openai
+https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding?utm_source=openai
+https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf?utm_source=openai#page=17","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P09,How should I compare an AI voice receptionist with a live answering service for bilingual home service callers?,10,2026-12-13T00:09:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P09-10.json,0,,"https://developers.openai.com/api/docs/guides/live-prompting?utm_source=openai
+https://developers.openai.com/cookbook/examples/audio/audio_understanding_voice_tuning?translationFallback=zh-Hans&utm_source=openai
+https://openai.com/index/introducing-gpt-live-1-in-the-api/?lid=rSOxEtPKuPKrqA1W&utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,1,2026-12-13T00:09:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-01.json,0,,"https://knowledge.hubspot.com/calling/manage-phone-numbers-registered-for-calling?tab=tab-crm&utm_source=openai
+https://www.hubspot.com/products/crm/finance?orderBy=name00&utm_source=openai","Help / docs, Product / service",N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,2,2026-12-13T00:09:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-02.json,0,,https://www.hubspot.com/PRODUCTS?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,3,2026-12-13T00:09:44+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-03.json,0,,"https://knowledge.hubspot.com/calling/manage-phone-numbers-registered-for-calling?tab=tab-crm&utm_source=openai
+https://www.hubspot.com/products/sales/click-to-call?list_view=true&utm_source=openai
+https://www.hubspot.com/PRODUCTS/CRM?utm_source=openai
+https://knowledge.hubspot.com/get-started/generate-sales?utm_source=openai","Help / docs, Product / service",N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,4,2026-12-13T00:09:52+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-04.json,0,,https://knowledge.hubspot.com/get-started/generate-sales?r44b=no&utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,5,2026-12-13T00:09:52+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-05.json,0,,https://www.hubspot.com/Products/crm?utm_source=openai,Product / service,N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,6,2026-12-13T00:09:52+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-06.json,0,,https://legal.hubspot.com/hubspot-product-and-services-catalog/products?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,7,2026-12-13T00:09:52+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-07.json,0,,"https://legal.hubspot.com/hubspot-product-and-services-catalog/products?utm_source=openai
+https://ir.hubspot.com/static-files/95630f8c-87dd-4926-b761-9fda9efd0afa?utm_source=openai#page=9",Other / unclassified,N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,8,2026-12-13T00:09:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-08.json,0,,https://www.hubspot.com/products/sales/click-to-call?list_view=true&utm_source=openai,Product / service,N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,9,2026-12-13T00:09:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-09.json,0,,"https://legal.hubspot.com/hubspot-product-and-services-catalog/products?utm_source=openai
+https://www.hubspot.com/products/sales?q=CRM&utm_source=openai
+https://ir.hubspot.com/static-files/95630f8c-87dd-4926-b761-9fda9efd0afa?utm_source=openai#page=9","Other / unclassified, Product / service",N/A,US · OpenAI Responses API web search
+P10,Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?,10,2026-12-13T00:09:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P10-10.json,0,,"https://knowledge.hubspot.com/calling/manage-phone-numbers-registered-for-calling?%2525252525252524=000&utm_source=openai
+https://www.hubspot.com/products/sales/click-to-call?list_view=true&utm_source=openai","Help / docs, Product / service",N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,1,2026-12-13T00:09:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-01.json,0,,"https://www.twilio.com/docs/trust-hub/registrations/a2p-10dlc-campaign?utm_source=openai
+https://wwwcontent.inteliquent.com/wp-content/uploads/2023/04/07121053/A2P_10DLC_WhatYouNeedToKnow-2023-0407.pdf?utm_source=openai#page=28
+https://help.close.com/getting-started/step-2-set-the-foundation/register-for-us-texting?utm_source=openai","Help / docs, Other / unclassified",N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,2,2026-12-13T00:10:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-02.json,0,,"https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai
+https://www.twilio.com/docs/api/errors/30035?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,3,2026-12-13T00:10:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-03.json,0,,"https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,4,2026-12-13T00:10:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-04.json,0,,"https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai
+https://help.twilio.com/articles/53502193289755?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,5,2026-12-13T00:10:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-05.json,0,,"https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai
+https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,6,2026-12-13T00:10:08+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-06.json,0,,"https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai
+https://www.twilio.com/docs/numbers-and-senders/port-host?utm_source=openai
+https://help.twilio.com/articles/1260800720410-What-is-A2P-10DLC?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,7,2026-12-13T00:10:08+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-07.json,0,,"https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai
+https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,8,2026-12-13T00:10:08+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-08.json,0,,"https://help.twilio.com/hc/en-us/articles/1260801864489-How-do-I-register-to-use-A2P-10DLC-messaging?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,9,2026-12-13T00:10:08+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-09.json,0,,"https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai
+https://help.twilio.com/articles/53502193289755?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P11,Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?,10,2026-12-13T00:10:13+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P11-10.json,0,,"https://docs.textgrid.com/docs/a2p-agencies-and-sub-accounts?utm_source=openai
+https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai
+https://support.telnyx.com/en/articles/3679260-frequently-asked-questions-about-10dlc?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,1,2026-12-13T00:10:13+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-01.json,0,,https://getcallbook.com/ai-phone-agent?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,2,2026-12-13T00:10:13+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-02.json,0,,https://developers.openai.com/blog/pushing-voice-agents-further?utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,3,2026-12-13T00:10:13+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-03.json,0,,"https://www.asisto.one/demo?utm_source=openai
+https://app.evergreenfrontdesk.com/demo?utm_source=openai
+https://www.agentlabs.agency/demo?m=reminder&utm_source=openai",Demo,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,4,2026-12-13T00:10:17+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-04.json,0,,https://help.openai.com/en/articles/20001530-getting-started-with-your-dot?utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,5,2026-12-13T00:10:17+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-05.json,0,,https://getcallbook.com/ai-phone-agent?utm_source=openai,Other / unclassified,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,6,2026-12-13T00:10:17+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-06.json,0,,https://www.asisto.one/demo?utm_source=openai,Demo,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,7,2026-12-13T00:10:17+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-07.json,0,,"https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt?utm_source=openai
+https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,8,2026-12-13T00:10:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-08.json,0,,https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,9,2026-12-13T00:10:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-09.json,0,,https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P12,Can I call a demo number and hear how an AI receptionist books an estimate before signing up?,10,2026-12-13T00:10:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P12-10.json,0,,"https://www.asisto.one/demo?utm_source=openai
+https://answerai.ca/demo?utm_source=openai
+https://app.evergreenfrontdesk.com/demo?utm_source=openai",Demo,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,1,2026-12-13T00:10:20+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-01.json,0,,"https://help.gohighlevel.com/support/solutions/articles/155000006369-moving-phone-numbers-migration-guide?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000006369-moving-phone-numbers-migration-guide?fp_ref=crmpros&utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,2,2026-12-13T00:10:26+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-02.json,0,,"https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000008620-moving-numbers-between-sub-accounts-same-parent-account-?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/155000009235-test-workflow?fp_ref=crmpros&utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,3,2026-12-13T00:10:26+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-03.json,0,,https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,4,2026-12-13T00:10:26+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-04.json,0,,https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,5,2026-12-13T00:10:26+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-05.json,0,,"https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/48001240107?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,6,2026-12-13T00:10:33+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-06.json,0,,"https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai
+https://help.gohighlevel.com/support/solutions/articles/48001204027?utm_source=openai",Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,7,2026-12-13T00:10:33+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-07.json,0,,,,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,8,2026-12-13T00:10:33+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-08.json,0,,https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,9,2026-12-13T00:10:33+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-09.json,0,,,,N/A,US · OpenAI Responses API web search
+P13,What should I test before moving my business number and customer follow-ups from GoHighLevel to a new CRM?,10,2026-12-13T00:10:38+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P13-10.json,0,,https://help.gohighlevel.com/support/solutions/articles/155000006369?utm_source=openai,Help / docs,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,1,2026-12-13T00:10:38+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-01.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,2,2026-12-13T00:10:38+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-02.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,3,2026-12-13T00:10:38+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-03.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,4,2026-12-13T00:10:45+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-04.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,5,2026-12-13T00:10:45+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-05.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,6,2026-12-13T00:10:45+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-06.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,7,2026-12-13T00:10:45+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-07.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,8,2026-12-13T00:10:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-08.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,9,2026-12-13T00:10:49+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-09.json,0,,,,N/A,US · OpenAI Responses API web search
+P14,How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?,10,2026-12-13T00:10:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P14-10.json,0,,,,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,1,2026-12-13T00:10:50+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-01.json,0,,"https://www.consumerfinance.gov/rules-policy/regulations/1008/a/?utm_source=openai
+https://files.consumerfinance.gov/f/2012/01/Mortgage-Origination-Examination-Procedures.pdf?utm_source=openai#page=14
+https://files.consumerfinance.gov/f/documents/cfpb_supervision-and-examination-manual_2025-11.pdf?utm_source=openai#page=470
+https://www.federalreserve.gov/frrs/regulations/frequently-asked-questions-about-regulation-p.htm?utm_source=openai
+https://www.consumerfinance.gov/rules-policy/regulations/1024/2020-07-01/39/?utm_source=openai
+https://www.federalreserve.gov/frrs/guidance/credit-risk-management-guidance-for-home-equity-lending.htm?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,2,2026-12-13T00:10:57+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-02.json,0,,,,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,3,2026-12-13T00:10:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-03.json,0,,"https://www.consumerfinance.gov/rules-policy/regulations/1024/2023-04-19/40/?utm_source=openai
+https://www.consumerfinance.gov/rules-policy/regulations/1024/38/?utm_source=openai
+https://www.consumerfinance.gov/rules-policy/regulations/1024/2023-04-19/interp-41/?utm_source=openai
+https://www.consumerfinance.gov/rules-policy/regulations/1024/2020-07-01/39/?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,4,2026-12-13T00:10:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-04.json,0,,,,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,5,2026-12-13T00:10:58+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-05.json,0,,"https://www.consumerfinance.gov/rules-policy/regulations/1024/40/?utm_source=openai
+https://files.consumerfinance.gov/f/2012/01/Mortgage-Origination-Examination-Procedures.pdf?utm_source=openai#page=14
+https://files.consumerfinance.gov/f/documents/cfpb_supervision-and-examination-manual_2023-06.pdf?utm_source=openai#page=398",Other / unclassified,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,6,2026-12-13T00:11:05+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-06.json,0,,"https://thoughtly.com/blog/mortgage-lead-management?utm_source=openai
+https://stafka.com/hire/virtual-receptionist-for-mortgage-brokers/?utm_source=openai
+https://www.talkluna.ca/blog/ai-receptionist-for-mortgage-brokers?utm_source=openai
+https://singlefamily.fanniemae.com/media/document/pdf/servicing-guide-december-20-2023?utm_source=openai#page=163
+https://nhschicago.org/wp-content/uploads/InvestorRelations/RoundPoint-Mortgage-SOC1-Type-II-Report-for-FY23.pdf?utm_source=openai#page=18
+https://refiready.ai/blog/mortgage-lead-provider-checklist?utm_source=openai
+https://www.actioneer.com/resources/inbound-loan-lead-qualification-routing/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,7,2026-12-13T00:11:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-07.json,0,,"https://files.consumerfinance.gov/f/documents/cfpb_supervision-and-examination-manual_2023-06.pdf?utm_source=openai#page=398
+https://www.consumerfinance.gov/rules-policy/regulations/1024/2017-10-19/36/?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,8,2026-12-13T00:11:04+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-08.json,0,,"https://files.consumerfinance.gov/f/documents/cfpb_supervision-and-examination-manual_2025-11.pdf?utm_source=openai#page=399
+https://www.consumerfinance.gov/rules-policy/regulations/1024/2023-04-19/39/?utm_source=openai
+https://files.consumerfinance.gov/f/documents/cfpb_supervision-and-examination-manual_2025-11.pdf?utm_source=openai#page=477
+https://www.consumerfinance.gov/rules-policy/regulations/1024/38/?utm_source=openai",Other / unclassified,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,9,2026-12-13T00:11:05+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-09.json,0,,,,N/A,US · OpenAI Responses API web search
+P15,What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?,10,2026-12-13T00:11:12+00:00,gpt-5.4-mini-2026-03-17,https://ai-lab-aeo-graphite.vercel.app/evidence/P15-10.json,0,,"https://files.consumerfinance.gov/f/2012/01/Mortgage-Origination-Examination-Procedures.pdf?utm_source=openai#page=14
+https://www.consumerfinance.gov/rules-policy/regulations/1024/38/?utm_source=openai
+https://www.consumerfinance.gov/rules-policy/regulations/1024/40/?utm_source=openai
+https://files.consumerfinance.gov/f/documents/cfpb_supervision-and-examination-manual_2023-06.pdf?utm_source=openai#page=398
+https://www.consumerfinance.gov/archive/blog/consumer-fraud-alert-tips-avoiding-va-home-loan-scams/?utm_source=openai","Article / guide, Other / unclassified",N/A,US · OpenAI Responses API web search

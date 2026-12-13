@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P03",
+  "run": 7,
+  "question": "Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:06+00:00",
+  "answer": "For a five-person service team, **Tovezo** looks like a strong fit: it positions itself as a **simpler, lower-cost GoHighLevel alternative** with an **AI receptionist/voice agent** plus a **ready-made pipeline** that’s meant to be easier to use than a heavier workflow builder. It also explicitly mentions a **5-person team plan**. ([tovezo.in](https://tovezo.in/?utm_source=openai))\n\nIf you want, I can also compare **Tovezo vs. HighLevel Voice AI vs. RingCentral AI Receptionist** for your exact use case.",
+  "citations": {
+    "https://tovezo.in/?utm_source=openai": "Tovezo: AI Voice Agent & CRM for US Startups, Small Businesses and Agencies"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

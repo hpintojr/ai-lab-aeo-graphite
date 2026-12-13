@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P05",
+  "run": 3,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:23+00:00",
+  "answer": "A strong fit is **CRM Solid** if you want **one standardized call workflow** that you can deploy across many client workspaces **and** keep **costs separated by client**. It explicitly offers:\n\n- **fully isolated client workspaces**\n- **separate pipelines, contacts, templates, AI bots, and reports**\n- **billing rollup and per-client P&L**\n- the ability to **tag every message, AI call, and storage cost to a specific client workspace** ([crmsolid.com](https://crmsolid.com/use-cases/agencies?utm_source=openai))\n\nIf your priority is simply **white-label + many client sub-accounts + flat pricing**, **Invoice Studio** is another option; it says you get **one separate workspace per client** and up to **50 client workspaces** on a flat agency plan. It’s more about workspace separation than explicit per-call cost tagging. ([invoicestudio.cc](https://invoicestudio.cc/white-label-crm?utm_source=openai))\n\nIf you want, I can narrow this down to the best choice based on whether your “call workflow” means:\n1. **phone calling / dialer**,  \n2. **AI voice calls**, or  \n3. **call booking + follow-up automation**.",
+  "citations": {
+    "https://crmsolid.com/use-cases/agencies?utm_source=openai": "CRM Solid for Agencies: Clients in One Inbox | CRM Solid",
+    "https://invoicestudio.cc/white-label-crm?utm_source=openai": "White Label CRM Software & Pricing | Invoice Studio"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

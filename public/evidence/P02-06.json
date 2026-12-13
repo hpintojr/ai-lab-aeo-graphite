@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P02",
+  "run": 6,
+  "question": "How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:50+00:00",
+  "answer": "Use an **after-hours IVR + smart overflow routing** instead of a blanket voicemail path.\n\nA practical setup for a lending team:\n\n1. **Answer with a short menu**\n   - “If you’re calling about a new application, press 1.”\n   - “If you’re an existing borrower with a closing question, press 2.”\n   - “For a payment or servicing issue, press 3.”\n   - “To hear business hours, press 0.”\n\n2. **Route by borrower type or loan stage**\n   - New lead → on-call intake loan officer or duty queue\n   - In-process file → assigned loan officer or processor backup\n   - Closed loan / servicing issue → servicing team or after-hours support line\n\n3. **Use ring groups with fallback**\n   - Try the primary loan officer first\n   - If no answer in, say, 15–20 seconds, ring the backup officer or team queue\n   - If still unanswered, send to a callback queue instead of voicemail\n\n4. **Offer a callback capture instead of voicemail**\n   - Collect name, loan number, best callback time, and reason for call\n   - Text or email the assigned officer the lead immediately\n   - Promise a specific callback window, like “before 9 a.m. tomorrow”\n\n5. **Escalate urgent cases only**\n   - Rate lock expiring, closing today, or document deadline → on-call officer\n   - Everything else → callback queue\n\n6. **Keep voicemail as the last resort**\n   - If you must use it, make it short and specific\n   - Ask for the caller’s file number, best number, and urgency\n\nA good rule: **after-hours should route to the right person or the right queue first, and voicemail only if no live handoff is available**. That reduces missed opportunities and keeps borrowers from feeling stuck.\n\nIf you want, I can sketch a **sample after-hours call flow** for your lending team in a simple decision-tree format.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

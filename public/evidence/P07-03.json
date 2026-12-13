@@ -1,0 +1,18 @@
+{
+  "prompt_id": "P07",
+  "run": 3,
+  "question": "How do small service teams follow up by text when a customer hangs up before leaving a message?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:58+00:00",
+  "answer": "Small service teams usually do best with a **fast, simple, human text** right after the missed call, especially if the caller hung up before leaving a voicemail. The goal is to acknowledge the call, make it easy to reply, and move the conversation to text instead of forcing another voicemail. Industry guidance for small businesses commonly recommends an automated missed-call text, quick callback routing, and a single inbox or task queue so nothing slips through. ([callrail.com](https://www.callrail.com/blog/home-services-industry-trends?utm_source=openai))\n\nA practical workflow looks like this:  \n1. **Trigger the text automatically** when a call ends with no voicemail.  \n2. **Keep it short and personal**: identify the business, acknowledge the missed call, and invite a reply.  \n3. **Ask one clear question** so the customer can reply quickly.  \n4. **Assign a human to respond fast** during business hours.  \n5. **Log the lead** so the team can see whether it was booked, waiting, or lost. ([callrail.com](https://www.callrail.com/blog/home-services-marketing-trends-outlook?utm_source=openai))\n\nExample text messages:\n- “Hi, this is [Business]. Sorry we missed your call. How can we help?”\n- “Sorry we missed you—text us back here and we’ll take care of it.”\n- “Thanks for calling [Business]. We’re available by text if that’s easier—what do you need help with?” ([ringcentral.com](https://www.ringcentral.com/us/en/blog/?p=62594&utm_source=openai))\n\nA few guardrails matter:\n- **Only text if you have consent or an appropriate existing relationship/opt-in basis** for texting in your jurisdiction and messaging setup. Some carrier/program rules prohibit follow-up texts without express consent or user-initiated re-engagement. ([assets.ringcentral.com](https://assets.ringcentral.com/us/guide/registering-10DLC-sms.pdf?utm_source=openai#page=22))\n- **Don’t make it promotional**; keep it service-oriented. ([assets.ringcentral.com](https://assets.ringcentral.com/us/guide/registering-10DLC-sms.pdf?utm_source=openai#page=22))\n- **If they opt out or say they don’t want texts, stop.** ([help.twilio.com](https://help.twilio.com/articles/1260803371030-Recommendations-and-Best-Practices-for-Maintaining-a-Positive-Caller-Reputation?utm_source=openai))\n\nIf you want, I can also give you:\n- a **2-message missed-call SMS template set**\n- a **simple workflow for a 1–5 person team**\n- or a **recommended setup using a shared business number**",
+  "citations": {
+    "https://www.callrail.com/blog/home-services-industry-trends?utm_source=openai": "6 home services marketing trends for 2027 and how to win more jobs",
+    "https://www.callrail.com/blog/home-services-marketing-trends-outlook?utm_source=openai": "6 home services marketing trends for 2027 and how to win more jobs",
+    "https://www.ringcentral.com/us/en/blog/?p=62594&utm_source=openai": "Business Texting Software: Features and How to Choose",
+    "https://assets.ringcentral.com/us/guide/registering-10DLC-sms.pdf?utm_source=openai#page=22": "RingCentral | Registering longcode numbers for SMS/MMS messaging",
+    "https://help.twilio.com/articles/1260803371030-Recommendations-and-Best-Practices-for-Maintaining-a-Positive-Caller-Reputation?utm_source=openai": "Recommendations and Best Practices for Maintaining a Positive Caller Reputation - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

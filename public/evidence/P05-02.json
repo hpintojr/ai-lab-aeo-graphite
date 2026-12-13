@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P05",
+  "run": 2,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:23+00:00",
+  "answer": "A strong fit is **GoHighLevel**: its **Agency Unlimited** plan is built for agencies, with **unlimited client sub-accounts** and **white-label branding**, so you can roll out the same call workflow to multiple clients under one roof. ([g2.com](https://www.g2.com/products/highlevel/pricing?utm_source=openai))\n\nIf by “track costs separately” you mean **separate billing/usage by client**, two other options worth a look are:\n\n- **RevRing** — includes **agency management**, **license tracking**, and **white-label options**, which suggests it’s designed for reselling and monitoring usage per account. ([softwareadvice.com](https://www.softwareadvice.com/product/692454-RevRing/?utm_source=openai))\n- **WhatsCRM Hub** — explicitly offers a **multi-tenant SaaS engine**, **unlimited tenants**, and **packages with quotas**, plus white-label branding and billing support. ([softwareadvice.com](https://www.softwareadvice.com/product/794466-WhatsCRM-Hub/?utm_source=openai))\n\nIf you want the closest match for an agency that needs **one workflow template deployed to 10 clients** plus **client-level cost separation**, I’d start with **GoHighLevel** and then confirm whether its workflow + attribution/reporting setup matches your cost-tracking needs. ([g2.com](https://www.g2.com/products/highlevel/pricing?utm_source=openai))\n\nIf you want, I can also narrow this to:\n1. **best for call tracking specifically**,  \n2. **best for white-label resale**, or  \n3. **cheapest option for 10 clients**.",
+  "citations": {
+    "https://www.g2.com/products/highlevel/pricing?utm_source=openai": "HighLevel Pricing 2026",
+    "https://www.softwareadvice.com/product/692454-RevRing/?utm_source=openai": "RevRing Software Reviews, Demo & Pricing - 2026",
+    "https://www.softwareadvice.com/product/794466-WhatsCRM-Hub/?utm_source=openai": "WhatsCRM Hub Software Reviews, Demo & Pricing - 2026"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

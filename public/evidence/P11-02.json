@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P11",
+  "run": 2,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:04+00:00",
+  "answer": "Usually **the business that is sending the texts** is responsible for the A2P 10DLC registration, not the CRM vendor. If a small agency is moving ten customer numbers to a new CRM, the agency should confirm that the **legal sender/brand** is registered correctly and that the numbers are attached to the right campaign/messaging service. Twilio’s guidance says brand/campaign registration is tied to the business entity, and only account owners/admins can submit registrations. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n\nIn practical terms, if the agency is just changing CRMs:\n- **The agency or its platform admin** typically handles the registration work.\n- The **CRM provider** may help with setup or API steps, but it usually is not the legal registrant unless it is acting as an ISV on behalf of clients. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n- Moving numbers can trigger registration or de-registration workflows, so it’s best to do the move carefully and verify sender status after the transfer. ([twilio.com](https://www.twilio.com/docs/api/errors/30035?utm_source=openai))\n\nIf you want, I can turn this into a simple **“who does what” checklist** for the agency, CRM vendor, and client.",
+  "citations": {
+    "https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai": "A2P 10DLC Messaging Registration Process - Twilio Help Center",
+    "https://www.twilio.com/docs/api/errors/30035?utm_source=openai": "30035: US A2P 10DLC - Message from a number still being configured | Twilio"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

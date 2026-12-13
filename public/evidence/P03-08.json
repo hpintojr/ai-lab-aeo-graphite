@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P03",
+  "run": 8,
+  "question": "Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:06+00:00",
+  "answer": "For a five-person service team, **Avero** looks like the closest fit if you want **an AI receptionist plus a simpler pipeline**. Its positioning is explicitly for home services, with “**one AI brain**” across phone, SMS, web chat, and social channels, and it highlights a very simple “**Pipeline**” board for jobs. ([meetavero.com](https://meetavero.com/?utm_source=openai))\n\nIf you want a more general, less field-service-specific option, **GateKeeperAI** is another strong GoHighLevel alternative because it combines an **AI receptionist with CRM/pipeline** in a small-business package. ([gatekeeperai.org](https://gatekeeperai.org/?utm_source=openai))\n\nIf you want, I can narrow this down to the best pick based on your team’s exact workflow, like calls vs. texts, booking needs, and whether you do estimates or recurring jobs.",
+  "citations": {
+    "https://meetavero.com/?utm_source=openai": "Avero — AI Receptionist & CRM for Home Services",
+    "https://gatekeeperai.org/?utm_source=openai": "AI Receptionist and CRM for Small Business | GateKeeperAI"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

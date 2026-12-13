@@ -1,0 +1,18 @@
+{
+  "prompt_id": "P07",
+  "run": 10,
+  "question": "How do small service teams follow up by text when a customer hangs up before leaving a message?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:09+00:00",
+  "answer": "For a small service team, the safest and most effective pattern is:\n\n1. **Only text if you have consent/permission to text that number.** If the customer hasn’t opted in, use another channel or ask them to text you first. ([pages.twilio.com](https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=10))\n2. **Keep the first text short, helpful, and clearly branded.** Include your business name and the reason for the follow-up. ([help.klaviyo.com](https://help.klaviyo.com/hc/en-us/articles/13288640663579?version=published&utm_source=openai))\n3. **Send it quickly, but during normal hours.** Business messaging best practice is to avoid late-night or overly frequent outreach; quiet hours and local time matter. ([pages.twilio.com](https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=11))\n4. **Make it easy to continue the conversation.** Offer a simple next step like “Reply here,” “Text us your question,” or “Send a photo of the issue.” ([twilio.com](https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging?utm_source=openai))\n5. **If they still don’t respond, stop after 1–2 attempts.** Small teams usually do best with one immediate follow-up and one gentle reminder later, rather than repeated nudges. ([help.klaviyo.com](https://help.klaviyo.com/hc/en-us/articles/1260804180889?utm_source=openai))\n\nA good template:\n\n> Hi, this is [Business Name]. Sorry we missed your call. What can we help with? Reply here and we’ll take care of it. ([twilio.com](https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging?utm_source=openai))\n\nIf you want, I can also give you:\n- **3 text templates** for missed calls,\n- a **mini workflow** for a 2-person team,\n- or a **more formal vs. friendlier version**.",
+  "citations": {
+    "https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=10": "BEST PRACTICE 1",
+    "https://help.klaviyo.com/hc/en-us/articles/13288640663579?version=published&utm_source=openai": "Basics: SMS best practices | Klaviyo Help Center",
+    "https://pages.twilio.com/rs/294-TKB-300/images/GuideForCustomerMessagingEbook_2020.pdf?utm_source=openai#page=11": "BEST PRACTICE 2",
+    "https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging?utm_source=openai": "Business messaging: Definition, benefits, and examples | Twilio",
+    "https://help.klaviyo.com/hc/en-us/articles/1260804180889?utm_source=openai": "How to provide mobile support with Klaviyo SMS | Klaviyo Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

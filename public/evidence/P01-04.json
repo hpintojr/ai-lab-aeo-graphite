@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P01",
+  "run": 4,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:34+00:00",
+  "answer": "A two-truck HVAC company can still book calls while both techs are in an attic by using a **layered call-handling system**:\n\n1. **Use a live answering service or virtual receptionist**\n   - Someone answers every call when the office is empty or both techs are busy.\n   - They can qualify the lead, collect customer details, and book the job or warm-transfer urgent calls.\n\n2. **Set up call routing**\n   - Main line rings tech phones in sequence.\n   - If no one answers in a few seconds, it rolls to the answering service.\n   - After hours or during peak periods, route directly to the service.\n\n3. **Use online booking**\n   - Add a “Book Now” button on the website and Google profile.\n   - Let customers request service windows without speaking to anyone.\n\n4. **Use text-back and missed-call automation**\n   - If a call is missed, send an instant SMS: “Sorry we missed you — tap here to book.”\n   - This captures people who hang up instead of leaving voicemail.\n\n5. **Give the techs a simple stop-gap**\n   - One tech can check a dispatch app during breaks or between tasks.\n   - But don’t rely on techs to answer while actively working in tight spaces.\n\n6. **Have a dispatcher script**\n   - Name, address, issue, equipment type, urgency, preferred time, and callback number.\n   - This allows the receptionist to pre-quote or at least slot the job correctly.\n\nBest practical setup for a two-truck shop:\n- **Live answering service during business hours**\n- **After-hours answering service**\n- **Online booking**\n- **Missed-call text back**\n- **Shared dispatch calendar**\n\nIf you want, I can also sketch a **low-cost setup** for a two-truck HVAC company, or give you a **call flow script** you can use tomorrow.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

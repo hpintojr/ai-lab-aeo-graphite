@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P11",
+  "run": 7,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:08+00:00",
+  "answer": "Usually **the business that owns the 10 numbers** is the one that must be registered for A2P 10DLC, even if a small agency is helping manage the move to a new CRM. In practice:\n\n- **The client/business should be the registered brand** if those numbers are being used to text on behalf of that business. The brand registration is meant to identify the actual message sender, not the agency or reseller. ([bandwidth.com](https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai))\n- **The CRM/agency can handle the paperwork and submission** if they have the right access or are set up as an ISV/partner, but they should register the client’s business identity and use case, not their own, unless the agency is truly the sender. Twilio notes that account owners/admins can submit registrations, and ISV-type customers can register themselves and their clients via API. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n- If the 10 numbers are being **moved between services/accounts**, expect a separate registration/deregistration process for each move; best practice is to avoid frequent removals/re-additions because that can trigger downtime or delays. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n\n**Rule of thumb:**  \n- **Client owns the numbers and sends the texts** → client is the registrant.  \n- **Agency only administers the CRM** → agency usually files, but on behalf of the client.  \n- **Agency is the actual sender/reseller using its own messaging identity** → agency may be the registrant. ([bandwidth.com](https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai))\n\nIf you want, I can also give you a **simple responsibility checklist** for “client vs agency vs CRM vendor” for the 10-number migration.",
+  "citations": {
+    "https://www.bandwidth.com/support/en/articles/12823085-10dlc-faq?utm_source=openai": "10DLC FAQ | Bandwidth Help Center",
+    "https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai": "A2P 10DLC Messaging Registration Process - Twilio Help Center",
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P05",
+  "run": 1,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:19+00:00",
+  "answer": "If you want to **roll out the same call workflow across 10 clients** while keeping **each client’s data and costs separated**, **HighLevel (GoHighLevel)** is the clearest fit I found. It’s built for agencies, supports **white-labeling** on the Agency Pro plan, and says each **sub-account keeps data separate and secure**. It also lets you **clone/duplicate workflows** across client accounts. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=1465c40138d66b8f384bd24639e06aba&utm_source=openai))\n\nFor **tracking costs separately**, HighLevel also has **workflow premium feature rebilling** so you can enable the feature for sub-accounts and **bill clients at cost or add markup**. That makes it a strong match if you want one standardized call workflow but separate client-level cost accounting. ([help.gohighlevel.com](https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai))\n\nIf you want, I can also give you:\n1. a **Top 3 shortlist** of white-label CRMs for this use case, or  \n2. a **setup blueprint** for how to structure the workflow and rebilling across 10 clients.",
+  "citations": {
+    "https://www.gohighlevel.com/crm?msockid=1465c40138d66b8f384bd24639e06aba&utm_source=openai": "CRM for Agencies | Centralize & Scale with HighLevel",
+    "https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai": "How to Enable and Rebill Workflow Premium Features : HighLevel Support Portal"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

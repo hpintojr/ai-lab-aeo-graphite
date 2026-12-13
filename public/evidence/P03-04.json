@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P03",
+  "run": 4,
+  "question": "Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:02+00:00",
+  "answer": "For a five-person service team, the best fit is usually **Tovezo** if you want an **AI receptionist plus a simpler, ready-made pipeline**. It explicitly markets itself as a “simpler, lower-cost GoHighLevel alternative,” includes a **pipeline, lead forms, automations, and booking page**, and says a **5-person team** starts at **$69/month**. ([tovezo.in](https://tovezo.in/?utm_source=openai))\n\nIf you want a more direct **AI receptionist-first** option with pipeline support but less emphasis on being an all-in-one marketing suite, **Counter** is another strong contender. It’s aimed at businesses “from one person to a team of six” and says it can trigger **pipeline steps** in HighLevel-style workflows. ([getcounter.app](https://getcounter.app/integrations/highlevel?utm_source=openai))\n\nIf you want, I can narrow this down to the **best choice for your exact service business**—for example, cleaning, HVAC, plumbing, med spa, or home care.",
+  "citations": {
+    "https://tovezo.in/?utm_source=openai": "Tovezo: AI Voice Agent & CRM for US Startups, Small Businesses and Agencies",
+    "https://getcounter.app/integrations/highlevel?utm_source=openai": "HighLevel AI Receptionist for Agencies | Counter"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

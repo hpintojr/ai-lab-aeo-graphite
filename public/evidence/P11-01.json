@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P11",
+  "run": 1,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:58+00:00",
+  "answer": "Usually, the **new CRM or messaging provider** handles the **A2P 10DLC / business texting registration workflow**, but the **small agency is responsible for supplying the legal business details and getting approval** from the actual brand owner. In practice, if you’re moving ten customer numbers to a new CRM, the provider should handle the technical registration steps; the agency should not blindly reuse its own info for every client if those numbers belong to different businesses. Twilio and Salesforce both describe the process as registering a brand/campaign and assigning the numbers to that campaign, and Twilio notes that moving numbers between accounts/campaigns can cause delays or errors. ([twilio.com](https://www.twilio.com/docs/trust-hub/registrations/a2p-10dlc-campaign?utm_source=openai))\n\nSo the short answer is:\n\n- **If all 10 numbers are for one agency brand:** the **agency** or its **CRM provider** can complete registration, depending on who controls the messaging account. ([twilio.com](https://www.twilio.com/docs/trust-hub/registrations/a2p-10dlc-campaign?utm_source=openai))\n- **If the 10 numbers belong to different clients:** each **client/business** typically needs its **own registration/brand/campaign details**, and the agency or provider helps submit them. ([wwwcontent.inteliquent.com](https://wwwcontent.inteliquent.com/wp-content/uploads/2023/04/07121053/A2P_10DLC_WhatYouNeedToKnow-2023-0407.pdf?utm_source=openai#page=28))\n- **If you’re migrating numbers to a new CRM:** the **new CRM provider** should usually guide the registration and number assignment process; the agency should confirm ownership, opt-in, and business identity details. ([help.close.com](https://help.close.com/getting-started/step-2-set-the-foundation/register-for-us-texting?utm_source=openai))\n\nIf you want, I can turn this into a **who-does-what checklist** for the agency, client, and CRM vendor.",
+  "citations": {
+    "https://www.twilio.com/docs/trust-hub/registrations/a2p-10dlc-campaign?utm_source=openai": "A2P 10DLC Campaign Registration | Twilio",
+    "https://wwwcontent.inteliquent.com/wp-content/uploads/2023/04/07121053/A2P_10DLC_WhatYouNeedToKnow-2023-0407.pdf?utm_source=openai#page=28": "Understanding A2P Brand/Campaign Registration with TCR",
+    "https://help.close.com/getting-started/step-2-set-the-foundation/register-for-us-texting?utm_source=openai": "Register for US texting with Trusted SMS registration (A2P 10DLC) | Close Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P07",
+  "run": 5,
+  "question": "How do small service teams follow up by text when a customer hangs up before leaving a message?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:58+00:00",
+  "answer": "Small service teams usually handle this with a **short, helpful text that acknowledges the missed call, identifies the company/person, and makes the next step easy**. Best practice is to keep it brief, personal, and action-oriented; texting works best for quick updates and support follow-up, not long problem-solving. ([blog.hubspot.com](https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai))\n\nA good structure is:\n\n1. **Identify yourself**\n2. **Acknowledge the missed call**\n3. **Offer help / next step**\n4. **Give a simple reply option or callback option** ([blog.hubspot.com](https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai))\n\nExample texts:\n\n- **“Hi [Name], this is [Agent] from [Company]. Sorry we missed you earlier. I’m happy to help with [issue]. Reply here or let me know a good time to call back.”** ([blog.hubspot.com](https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai))\n- **“Hi [Name] — we saw your call come through, but we missed you before we could leave a voicemail. If you’d like, reply with a quick summary and we’ll take it from there.”** ([blog.hubspot.com](https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai))\n- **“Hi [Name], [Company] here. Sorry we missed your call. If it’s easier, text us back with the issue and we’ll help right away.”** ([blog.hubspot.com](https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai))\n\nA few practical tips for small teams:\n- **Send it soon after the call** so the context is fresh. ([blog.hubspot.com](https://blog.hubspot.com/sales/how-to-send-a-follow-up-email-after-no-response?autm_content=blog_emails&utm_source=openai))\n- **Don’t over-text**; if the issue gets complex, move to a call or email. ([blog.hubspot.com](https://blog.hubspot.com/service/business-texting?wvideo=akzb57a5z3&utm_source=openai))\n- **Make sure the customer has consented to text contact** and include opt-out language when required in your SMS process. ([blog.hubspot.com](https://blog.hubspot.com/service/business-texting?wvideo=akzb57a5z3&utm_source=openai))\n\nIf you want, I can draft:\n- a **1-line version**\n- a **more friendly version**\n- or a **formal template** for your business.",
+  "citations": {
+    "https://blog.hubspot.com/service/customer-service-texting-software?utm_source=openai": "10 best customer service texting software",
+    "https://blog.hubspot.com/sales/how-to-send-a-follow-up-email-after-no-response?autm_content=blog_emails&utm_source=openai": "Ghosted? How (and when) to send a follow-up email after no response [+ 18 examples]",
+    "https://blog.hubspot.com/service/business-texting?wvideo=akzb57a5z3&utm_source=openai": "10 business texting do’s and don’ts for mastering mobile customer service"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

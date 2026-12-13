@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P12",
+  "run": 6,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:17+00:00",
+  "answer": "Yes — many AI receptionist vendors let you call a demo number and hear it book an estimate or appointment before you sign up. For example, some pages explicitly say you can call the demo line with no account/sign-up, and others describe live demo calls where the AI books the job during the conversation. ([asisto.one](https://www.asisto.one/demo?utm_source=openai))\n\nIf you want, I can help you find a specific demo number for your industry — for example plumbing, HVAC, dental, or home services.",
+  "citations": {
+    "https://www.asisto.one/demo?utm_source=openai": "Live AI receptionist demo | Asisto | Asisto"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

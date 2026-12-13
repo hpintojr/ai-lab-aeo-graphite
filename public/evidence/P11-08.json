@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P11",
+  "run": 8,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:08+00:00",
+  "answer": "Usually, **the business sending the texts** is the party that needs to own the A2P 10DLC/brand-and-campaign registration, not the CRM vendor itself. In practice, for a small agency moving ten customer numbers into a new CRM, the **agency’s account owner/admin or the person handling compliance/telecom setup** should coordinate the registration, while the CRM or messaging provider may only supply the workflow or API. Twilio notes that only account Owners and Admins can submit A2P 10DLC registrations, and that the business profile/brand registration identifies the legal entity sending the messages. ([help.twilio.com](https://help.twilio.com/hc/en-us/articles/1260801864489-How-do-I-register-to-use-A2P-10DLC-messaging?utm_source=openai))\n\nA key wrinkle: if those ten numbers are being **moved between services/accounts or re-associated with a new messaging service**, that can trigger **number registration** work and downtime. Twilio specifically warns against removing/re-adding numbers or moving numbers between accounts because each registration/deregistration change can require an independent provisioning process. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n\nSo the short answer is:\n\n- **The agency/business owner** should be responsible for the registration decision and legal info.\n- **The CRM/admin or telecom ops person** usually executes the setup in the new system.\n- **The carrier/CPaaS provider** may handle backend provisioning, but not the business identity registration itself. ([help.twilio.com](https://help.twilio.com/hc/en-us/articles/1260801864489-How-do-I-register-to-use-A2P-10DLC-messaging?utm_source=openai))\n\nIf you want, I can also give you a **“who does what” checklist** for migrating those 10 numbers to a new CRM.",
+  "citations": {
+    "https://help.twilio.com/hc/en-us/articles/1260801864489-How-do-I-register-to-use-A2P-10DLC-messaging?utm_source=openai": "A2P 10DLC Messaging Registration Process - Twilio Help Center",
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

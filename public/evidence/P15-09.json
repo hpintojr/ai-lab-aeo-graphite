@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P15",
+  "run": 9,
+  "question": "What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:11:05+00:00",
+  "answer": "Before routing live borrower calls through a one-week receptionist pilot, a lender should verify:\n\n- **Call answering accuracy**: does the receptionist identify the lender correctly and greet callers professionally?\n- **Routing logic**: are calls sent to the right team or person for sales, servicing, escrow, loss mitigation, payoff requests, complaints, and emergencies?\n- **Identity and authorization checks**: does the receptionist follow the right script before disclosing borrower information?\n- **Compliance handling**: are disclosures, consent prompts, and fair-lending/complaint escalation rules followed consistently?\n- **Message capture quality**: are borrower name, loan number, urgency, callback number, and issue type recorded accurately?\n- **Escalation triggers**: are hardship, foreclosure, error disputes, fraud, attorney, and deceased-borrower calls escalated immediately?\n- **Hours and fallback behavior**: what happens after-hours, during hold times, transfer failures, or if the line is busy?\n- **Tone and borrower experience**: is the interaction calm, clear, and confidence-building?\n- **Security and privacy**: are call notes, recordings, and screen access handled securely?\n- **Operational reliability**: does it work across real call volume, voicemail, transfers, and repeat callers?\n- **Reporting and audit trail**: can the lender review call logs, missed calls, transfers, and exceptions?\n- **Failure rate and correction loop**: how often were calls mishandled, and were those mistakes corrected before go-live?\n\nA practical pilot exit test is: **no critical compliance errors, no missed urgent escalations, and acceptable accuracy on routing and note capture** across the full week.\n\nIf you want, I can turn this into a **one-page lender pilot checklist** or a **scorecard with pass/fail criteria**.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

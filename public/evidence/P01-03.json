@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P01",
+  "run": 3,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:34+00:00",
+  "answer": "A two-truck HVAC company can still book calls while both techs are in an attic by setting up a **front-office fallback system** so the phones never depend on the people in the field. The simplest version is:\n\n1. **Have one dedicated call-taker**  \n   Even if it’s the owner, spouse, office admin, or part-time CSR, someone needs to own the phone, schedule, and customer updates while techs are working.\n\n2. **Use field service scheduling software**  \n   Put the schedule, job status, customer history, and dispatch in one system so the person answering can see who is free, what skills they need, and when each truck opens up. Field-service software is specifically built for answering calls, scheduling, dispatching, and keeping everyone on the same calendar. ([servicefusion.com](https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai))\n\n3. **Offer a structured booking script**\n   The person answering should collect:\n   - name\n   - address\n   - problem description\n   - urgency\n   - preferred time window\n   - equipment type\n   - whether it’s a maintenance, repair, or install\n\n4. **Use “book now, confirm later” when both trucks are tied up**\n   If an urgent call comes in, take the info, give a realistic window, and confirm once one truck finishes or the office checks the live schedule.\n\n5. **Add an answering service or after-hours backup**\n   If you don’t have a true office person yet, a professional answering service can capture leads and keep you from missing calls while both techs are on jobs. Service-fusion-style guidance also recommends partnering with an answering service or using field management software to help with phone calls. ([servicefusion.com](https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai))\n\n6. **Let customers self-book for routine jobs**\n   For non-emergency maintenance, online booking can catch calls when everyone is busy and reduce missed opportunities. ([servicefusion.com](https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai))\n\nIf you want, I can also give you a **simple two-truck HVAC call-flow** you can use today, including who answers, what to say, and how to decide whether to book, defer, or refer.",
+  "citations": {
+    "https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai": "Office Manager Job Description | Service Fusion",
+    "https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai": "How to Grow an HVAC Business",
+    "https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai": "Build Lasting Customer Relationships for Your HVAC Business"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

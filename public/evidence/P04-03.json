@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P04",
+  "run": 3,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:10+00:00",
+  "answer": "If you mean **which CRM/messaging platform gives you a cost breakdown before launch**, the clearest fit I found is **Twilio**, because it explicitly breaks pricing into:\n\n- **registration fees**,\n- **per-message carrier fees**, and\n- **message segment pricing** (with SMS counted by segment). ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n\nIn practice, Twilio’s docs say A2P 10DLC pricing has **registration fees** plus **carrier fees**, and carrier fees are applied per outbound SMS segment or MMS message. Their help articles also show the registration/campaign fee structure and note that message cost depends on segments plus carrier fees. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n\nIf you want a **traditional CRM** rather than a messaging provider, **Salesforce** also exposes SMS setup/pricing concepts and segment splitting, but the pricing model is less cleanly framed as a single pre-launch campaign estimator than Twilio’s messaging docs. ([help.salesforce.com](https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_setup_usa.htm&language=en_US&type=5&utm_source=openai))\n\nSo the short answer is: **Twilio is the best match for pricing a client campaign before launch with registration + carrier fees + text segments.** ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n\nIf you want, I can also give you:\n1. a **2–3 vendor comparison** for this use case, or  \n2. a **simple pricing worksheet** you can use to estimate campaign cost before launch.",
+  "citations": {
+    "https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai": "Pricing and Fees for A2P 10DLC Service - Twilio Help Center",
+    "https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_setup_usa.htm&language=en_US&type=5&utm_source=openai": "Set Up SMS for the United States"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

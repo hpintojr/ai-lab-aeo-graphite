@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P14",
+  "run": 10,
+  "question": "How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:50+00:00",
+  "answer": "To estimate the monthly bill, add up the **voice minutes** and **two-way text messages** across all five client accounts, then apply your carrier’s per-unit rates and any fixed fees.\n\n### 1) Gather the usage\nFor each client account, get:\n- **Outgoing + incoming voice minutes** billed\n- **Two-way text count** billed\n- Any **included allowances** or **overage tiers**\n- Any **monthly base fee** or platform fee\n\n### 2) Sum across the five accounts\nIf the accounts are billed together, total usage is:\n\n- **Total voice minutes** = account 1 + account 2 + account 3 + account 4 + account 5\n- **Total two-way texts** = account 1 + account 2 + account 3 + account 4 + account 5\n\n### 3) Apply the pricing\nUse this formula:\n\n**Estimated monthly bill**\n= **base monthly fees**\n+ (**total voice minutes × voice rate per minute**)\n+ (**total two-way texts × text rate per message**)\n+ **taxes/surcharges**\n+ **any overage charges**\n\n### 4) Example\nIf across all five accounts you have:\n- 12,000 voice minutes\n- 8,500 two-way texts\n\nAnd your rates are:\n- $0.02 per voice minute\n- $0.01 per text\n- $25 monthly base fee\n\nThen:\n\n- Voice: 12,000 × 0.02 = **$240**\n- Texts: 8,500 × 0.01 = **$85**\n- Base fee: **$25**\n\n**Estimated total = $350 before taxes/surcharges**\n\n### 5) Best practice\nIf rates vary by client account, calculate each account separately and then sum the totals. That avoids underestimating if some accounts are on different plans.\n\nIf you want, I can help you build a simple spreadsheet formula or calculator template for this.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

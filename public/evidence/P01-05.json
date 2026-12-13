@@ -1,0 +1,18 @@
+{
+  "prompt_id": "P01",
+  "run": 5,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:34+00:00",
+  "answer": "A two-truck HVAC company can keep booking calls while both technicians are in an attic by **separating “selling/bookings” from “doing the work.”** In practice, that means one person or system handles inbound calls while the techs stay focused in the field. Small HVAC shops commonly use an office manager/dispatcher, an answering service, or field-service software to answer calls, schedule jobs, and dispatch technicians without needing the owners/techs to stop working. ([servicefusion.com](https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai))\n\nHere are the most effective setups for a 2-truck operation:\n\n1. **Use a dedicated call handler**\n   - Hire a part-time CSR/dispatcher, even if it’s only peak hours.\n   - If that’s not realistic, use a live answering service to capture every call and book appointments. ([servicefusion.com](https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai))\n\n2. **Use HVAC scheduling software with mobile dispatch**\n   - The office can see both trucks’ availability, assign jobs, avoid double-booking, and message techs in real time. ([servicefusion.com](https://www.servicefusion.com/blog/manage-your-service-technicians-and-keep-your-cool-with-hvac-software?utm_source=openai))\n\n3. **Add online booking**\n   - Put a “Book Service” button on your website and Google Business Profile so customers can request appointments when the trucks are busy or after hours. Some HVAC software also supports online booking directly. ([servicefusion.com](https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai))\n\n4. **Set a callback/text-back workflow**\n   - If no one can answer immediately, a missed-call text-back or quick callback queue prevents lost leads. Answering consistently is one of the simplest ways to improve booking rates. ([servicefusion.com](https://www.servicefusion.com/blog/what-a-good-booking-rate-in-the-contractor-service-industry?utm_source=openai))\n\n5. **Keep the office role separate from the field role**\n   - The most efficient small-shop setup is: techs do the attic work; one person in the office handles intake, pricing, scheduling, and follow-up. ([servicefusion.com](https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai))\n\nIf you want, I can sketch a **simple 2-truck “no missed calls” workflow** you could implement this week, including who answers, what the script says, and how to route jobs.",
+  "citations": {
+    "https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai": "Office Manager Job Description | Service Fusion",
+    "https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai": "How to Grow an HVAC Business",
+    "https://www.servicefusion.com/blog/manage-your-service-technicians-and-keep-your-cool-with-hvac-software?utm_source=openai": "Manage Your Service Technicians and Keep Your Cool with HVAC Software",
+    "https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai": "HVAC Management 101: 9 Key Concepts | Service Fusion",
+    "https://www.servicefusion.com/blog/what-a-good-booking-rate-in-the-contractor-service-industry?utm_source=openai": "What is a Good Booking Rate in the Contractor Service Industry?"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

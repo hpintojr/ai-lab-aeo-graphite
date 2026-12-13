@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P14",
+  "run": 5,
+  "question": "How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:45+00:00",
+  "answer": "To estimate the monthly bill for **voice minutes** and **two-way texts** across **five client accounts**, use this structure:\n\n### 1) Get your pricing inputs\nFor each account, note:\n- **Voice rate** = cost per minute\n- **Text rate** = cost per SMS/MMS or per conversation, depending on your provider\n- Any **monthly base fee**\n- Any **minimums, overage tiers, or included usage**\n\n### 2) Estimate usage per account\nFor each of the 5 client accounts, estimate:\n- `voice_minutes_i`\n- `two_way_texts_i`\n\nThen total them:\n- `total_voice_minutes = sum of all 5 accounts`\n- `total_texts = sum of all 5 accounts`\n\n### 3) Calculate cost\nIf pricing is simple usage-based:\n\n```text\nMonthly cost =\n(base fee × 5)\n+ (total_voice_minutes × voice_rate)\n+ (total_texts × text_rate)\n```\n\nIf each account has different rates, calculate per account:\n\n```text\nAccount cost_i = base_fee_i + (voice_minutes_i × voice_rate_i) + (texts_i × text_rate_i)\nTotal monthly bill = sum of Account cost_i for i=1..5\n```\n\n### 4) Add a buffer\nBecause usage varies, add:\n- **10–20% buffer** for unexpected spikes\n- Or use the **highest 3-month average** if you want a conservative estimate\n\n### Example\nSuppose each account averages:\n- 300 voice minutes\n- 800 texts\n- Voice rate: $0.02/min\n- Text rate: $0.01/text\n- Base fee: $5/account\n\nPer account:\n- Voice: `300 × 0.02 = $6`\n- Texts: `800 × 0.01 = $8`\n- Base: `$5`\n- **Total per account = $19**\n\nAcross 5 accounts:\n- **$19 × 5 = $95/month**\n\n### Easy spreadsheet formula\nIf row 2 has:\n- `B2 = voice minutes`\n- `C2 = texts`\n- `D2 = voice rate`\n- `E2 = text rate`\n- `F2 = base fee`\n\nThen:\n```excel\n=F2 + (B2*D2) + (C2*E2)\n```\n\nAnd total across five rows:\n```excel\n=SUM(G2:G6)\n```\n\nIf you want, I can build you a simple **5-account billing calculator template** in Excel or Google Sheets format.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

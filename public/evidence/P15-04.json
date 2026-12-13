@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P15",
+  "run": 4,
+  "question": "What should a lender verify in a one-week receptionist pilot before routing live borrower calls through it?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:58+00:00",
+  "answer": "Before routing live borrower calls through a one-week receptionist pilot, a lender should verify these basics:\n\n- **Call handling accuracy:** Does the receptionist identify the caller’s intent correctly, route the call to the right team, and avoid dead ends?\n- **Compliance and disclosure behavior:** Does it avoid making promises, giving legal/credit advice, or saying anything that could be treated as a lending decision?  \n- **Data capture quality:** Are names, loan numbers, contact info, callback requests, and issue summaries captured accurately and consistently?\n- **Security and privacy controls:** Does it protect borrower PII, authenticate sensitive requests appropriately, and avoid exposing account or application details to the wrong person?\n- **Escalation rules:** Can it recognize urgent situations—complaints, fraud, payoff requests, hardship, foreclosure, servicing errors—and escalate to a human immediately?\n- **Failure modes:** What happens when it’s confused, disconnected, or uncertain? It should fail closed and transfer to a person rather than guess.\n- **Tone and borrower experience:** Is it professional, polite, understandable, and consistent with your brand?\n- **Auditability:** Are transcripts, timestamps, routing decisions, and handoff reasons logged for review?\n- **Coverage across scenarios:** Test the pilot against the most common and the most sensitive call types, not just easy ones.\n- **Human fallback performance:** How quickly and reliably can staff take over when needed?\n- **Operational impact:** Does it reduce hold time or missed calls without increasing misroutes, complaints, or rework?\n- **Compliance review sign-off:** Have compliance, legal, servicing, and operations all reviewed the pilot results before go-live?\n\nA practical rule: do **not** go live until the pilot shows it can handle the high-risk call types safely, and any uncertain or sensitive call is consistently handed off to a human.  \n\nIf you want, I can turn this into a **1-week pilot scorecard** with pass/fail criteria and sample test calls.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

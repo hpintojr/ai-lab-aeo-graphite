@@ -1,0 +1,16 @@
+{
+  "prompt_id": "P05",
+  "run": 6,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:28+00:00",
+  "answer": "A strong fit is **HighLevel (GoHighLevel)**.\n\nWhy it matches your use case:\n- It’s built for agencies and lets you **white-label** the platform under your own brand. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=127e62d627d3609b016b743026256142&utm_source=openai))\n- It supports **one dashboard with separate sub-accounts** for each client, so you can roll out the same workflow to multiple clients while keeping data isolated. ([gohighlevel.com](https://www.gohighlevel.com/crm?msockid=127e62d627d3609b016b743026256142&utm_source=openai))\n- It has **rebilling / cost pass-through** features so you can track platform or workflow-related costs separately and either bill clients at cost or add markup. ([help.gohighlevel.com](https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai))\n- It includes **call/voice-related pricing and wallet tracking**, which is useful if your workflow includes calling. ([help.gohighlevel.com](https://help.gohighlevel.com/support/solutions/articles/155000009643-multi-line-dialer-pricing?fp_ref=crmpros&utm_source=openai))\n\nIf you want, I can also give you:\n1. a **top 3 shortlist** of white-label CRMs, or  \n2. a **decision matrix** comparing HighLevel vs HubSpot partner tools vs other agency CRMs for call workflows and cost tracking.",
+  "citations": {
+    "https://www.gohighlevel.com/crm?msockid=127e62d627d3609b016b743026256142&utm_source=openai": "CRM for Agencies | Centralize & Scale with HighLevel",
+    "https://help.gohighlevel.com/support/solutions/articles/155000005678-how-to-enable-and-rebill-workflow-premium-features?utm_source=openai": "How to Enable and Rebill Workflow Premium Features : HighLevel Support Portal",
+    "https://help.gohighlevel.com/support/solutions/articles/155000009643-multi-line-dialer-pricing?fp_ref=crmpros&utm_source=openai": "Multi-Line Dialer Pricing : HighLevel Support Portal"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

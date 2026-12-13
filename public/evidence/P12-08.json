@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P12",
+  "run": 8,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:20+00:00",
+  "answer": "Possibly — but I can’t confirm a public demo phone number from the info I found. I did find OpenAI docs showing that some voice/phone demos exist in product and developer materials, but not a clearly advertised “call this number to hear an AI receptionist book an estimate” line. ([developers.openai.com](https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you mean a specific vendor, send me the company name or website and I can check whether they offer a no-signup demo call number.",
+  "citations": {
+    "https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai": "Build Live Translation Apps with gpt-realtime-translate"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

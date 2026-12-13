@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P11",
+  "run": 6,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:08+00:00",
+  "answer": "Usually **the new CRM or messaging platform owner handles the registration**, not each end customer individually. In practice, for a small agency moving ten customer numbers, the **agency admin/owner** or the **person managing the CRM account** submits the A2P 10DLC/business texting registration, because only account Owners/Admins can complete it in Twilio-style systems. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n\nA few important details:\n- If the numbers are being **moved between providers/accounts**, each registration or re-registration step can require its own provisioning process and some downtime. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n- If those numbers are **ported**, the porting/provider side manages the number transfer, while the business texting registration still has to be completed for the new sending setup. ([twilio.com](https://www.twilio.com/docs/numbers-and-senders/port-host?utm_source=openai))\n- For A2P 10DLC, the business profile, brand, and campaign registration are part of the compliance process for U.S. long-code texting. ([help.twilio.com](https://help.twilio.com/articles/1260800720410-What-is-A2P-10DLC?utm_source=openai))\n\nSo the short answer is: **the agency’s CRM/admin team or messaging provider admin handles it, with the business owner providing the legal/business info needed for registration.** If you want, I can also lay out who does what in a **“customer vs agency vs CRM vendor”** checklist.",
+  "citations": {
+    "https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai": "A2P 10DLC Messaging Registration Process - Twilio Help Center",
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center",
+    "https://www.twilio.com/docs/numbers-and-senders/port-host?utm_source=openai": "Porting and Hosting Numbers | Twilio",
+    "https://help.twilio.com/articles/1260800720410-What-is-A2P-10DLC?utm_source=openai": "Overview of US A2P 10DLC Messaging System and Carrier Benefits - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P12",
+  "run": 7,
+  "question": "Can I call a demo number and hear how an AI receptionist books an estimate before signing up?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:17+00:00",
+  "answer": "Yes — OpenAI’s business setup flow includes a demo and notes that you can see the full demo for details. The help center also says business verification can use an automated call, depending on region. ([help.openai.com](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt?utm_source=openai))\n\nIf you mean a live phone demo of an AI receptionist handling an estimate booking, OpenAI has public voice-agent demo material showing phone-call demos and agent workflows, but I didn’t find a publicly listed demo phone number in the sources I checked. ([developers.openai.com](https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you want, I can help you find:\n1. a public demo number,\n2. a sandbox/demo you can try in the browser, or\n3. the fastest way to test this before signing up.",
+  "citations": {
+    "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt?utm_source=openai": "Setting up your business on ChatGPT | OpenAI Help Center",
+    "https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai": "Build Live Translation Apps with gpt-realtime-translate"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P03",
+  "run": 2,
+  "question": "Which GoHighLevel alternative combines an AI receptionist with a simpler pipeline for a five-person service team?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:02+00:00",
+  "answer": "For a **five-person service team**, the best fit is usually a **standalone AI receptionist with a simpler pipeline** rather than a full GoHighLevel-style all-in-one CRM.\n\nA strong match is **Goodcall** or **Dialzara** if you want the receptionist first and the workflow to stay simple. If you specifically want something that still feels like a lighter GoHighLevel alternative with a ready-made pipeline, **Tovezo** is positioned that way and explicitly mentions a **simple pipeline** plus AI receptionist features for small teams. ([michaelreimer.ai](https://michaelreimer.ai/ai-receptionist/goodcall-alternatives/?utm_source=openai))\n\nIf you want the shortest answer: **Tovezo** is the closest “AI receptionist + simpler pipeline” option for a five-person service team. ([tovezo.in](https://tovezo.in/?utm_source=openai))\n\nIf you want, I can also narrow this to:\n- **cheapest**\n- **best for home services**\n- **best GoHighLevel replacement**\n- **best if you already use Jobber**",
+  "citations": {
+    "https://michaelreimer.ai/ai-receptionist/goodcall-alternatives/?utm_source=openai": "Goodcall Alternatives: 4 Options Including GoHighLevel",
+    "https://tovezo.in/?utm_source=openai": "Tovezo: AI Voice Agent & CRM for US Startups, Small Businesses and Agencies"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

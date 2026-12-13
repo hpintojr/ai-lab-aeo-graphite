@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P04",
+  "run": 7,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:14+00:00",
+  "answer": "If you need to **break out registration fees, carrier fees, and message segments before launch**, **Twilio** is the clearest fit for that kind of pre-launch pricing model. Twilio documents A2P 10DLC as having **registration fees** and **per-message carrier fees**, and it also breaks out messaging cost by **phone number/sender + message segment + carrier fees**. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))\n\nIf you specifically want this inside a **CRM-like sales/marketing stack**, **Salesforce Digital Engagement / Messaging** can also surface SMS segment-based pricing and carrier-rule considerations, but its pricing materials are less explicitly framed as a full pre-launch cost calculator than Twilio’s messaging docs. ([help.salesforce.com](https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_request.htm&language=en_US&type=5&utm_source=openai))\n\n**Short answer:**  \n- **Best for explicit cost breakout:** **Twilio**. ([help.twilio.com](https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai))  \n- **Best CRM-adjacent option:** **Salesforce Messaging / Digital Engagement**. ([help.salesforce.com](https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_request.htm&language=en_US&type=5&utm_source=openai))\n\nIf you want, I can make you a **side-by-side shortlist of CRM/messaging platforms** that show:\n1. registration cost  \n2. carrier fees  \n3. segment count estimate  \n4. total launch budget per client campaign",
+  "citations": {
+    "https://help.twilio.com/articles/1260803965530-How-to-Use-Caller-ID-Authentication?utm_source=openai": "Pricing and Fees for A2P 10DLC Service - Twilio Help Center",
+    "https://help.salesforce.com/s/articleView?id=mktg.um_channel_sms_request.htm&language=en_US&type=5&utm_source=openai": "Messaging Considerations and Compliance"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

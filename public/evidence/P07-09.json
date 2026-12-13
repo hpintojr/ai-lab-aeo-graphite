@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P07",
+  "run": 9,
+  "question": "How do small service teams follow up by text when a customer hangs up before leaving a message?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:04+00:00",
+  "answer": "Small service teams usually do it with a simple, fast workflow:\n\n1. **Call comes in, customer hangs up**\n2. **Team member sends a short text right away**\n3. **Text says you noticed the missed call and invites them to reply**\n4. **If needed, log it in your CRM or inbox so someone follows up again later**\n\nA good text is:\n> “Hi [Name], this is [Business]. Sorry we missed your call. How can we help?”\n\nIf you want it a little warmer:\n> “Hi [Name], sorry we missed you just now. If you’d like, text us here with what you need and we’ll help right away.”\n\nA few practical tips for small teams:\n- **Keep it under 1–2 sentences**\n- **Use the same template every time**\n- **Reply from a real person, not a generic bot**\n- **Include your business name immediately**\n- **Don’t over-explain why you missed the call**\n- **If it’s urgent, ask one clear question** like “What can we help with today?”\n\nIf you want, I can give you:\n- 5 text templates by industry\n- a canned-response SOP for your team\n- an even more casual version for small local businesses",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

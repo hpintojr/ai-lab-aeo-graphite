@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P05",
+  "run": 8,
+  "question": "Which white-label CRM lets my agency roll out one call workflow to ten clients and track costs separately?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:28+00:00",
+  "answer": "A strong fit is **HighLevel (GoHighLevel)**. It’s built for agencies, supports **white-labeling**, lets you manage **separate sub-accounts per client**, and has **rebilling** so you can pass workflow/call-related usage costs to each client separately. HighLevel also documents workflow premium feature rebilling and multi-line dialer usage billed through the agency wallet with client-specific rebilling settings. ([gohighlevel.com](https://www.gohighlevel.com/crm/?fp_ref=mediamast&utm_source=openai))\n\nIf you want, I can also give you:\n- the **best alternative to HighLevel**\n- a **feature-by-feature comparison**\n- or a **shortlist of 3 white-label CRMs** for agencies that need call workflows and per-client cost tracking.",
+  "citations": {
+    "https://www.gohighlevel.com/crm/?fp_ref=mediamast&utm_source=openai": "CRM for Agencies | Centralize & Scale with HighLevel"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

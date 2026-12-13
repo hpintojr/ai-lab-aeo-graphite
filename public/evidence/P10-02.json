@@ -1,0 +1,14 @@
+{
+  "prompt_id": "P10",
+  "run": 2,
+  "question": "Should a local lending office choose HubSpot or a phone-first CRM when most new leads call directly?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:09:44+00:00",
+  "answer": "If **most new leads call in directly**, a **phone-first CRM** is usually the better default.\n\nWhy:\n- Your bottleneck is **speed to answer, log, route, and follow up on calls**, not broad marketing automation.\n- A phone-first CRM is typically optimized for **call queues, missed-call text backs, call recording, call dispositions, and rep routing**.\n- HubSpot can absolutely handle calling, mobile access, pipeline management, automation, and logging, but its strengths are broader CRM and marketing/sales orchestration rather than being call-center-first. HubSpot does include calling, automated call recording/logging, mobile CRM, pipelines, workflows, and mobile app access. ([hubspot.com](https://www.hubspot.com/PRODUCTS?utm_source=openai))\n\nA practical rule:\n- Choose **HubSpot** if you need **marketing + sales + service in one system**, want stronger reporting/automation, and calls are important but not the whole business. ([hubspot.com](https://www.hubspot.com/PRODUCTS?utm_source=openai))\n- Choose a **phone-first CRM** if your team lives on the phone, you care most about **instant call handling and follow-up discipline**, and you don’t need heavy marketing automation yet.\n\nFor a local lending office, I’d usually recommend:\n1. **Phone-first CRM first** if inbound calls are the main lead source and a small team works leads manually.\n2. **HubSpot** if you also run paid ads, email nurture, SMS, web forms, and want one platform for the whole funnel.\n\nIf you want, I can give you a **decision matrix for a lending office** with 5–7 criteria and a clear recommendation.",
+  "citations": {
+    "https://www.hubspot.com/PRODUCTS?utm_source=openai": "Explore HubSpot's Products, Features, and Benefits | HubSpot"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

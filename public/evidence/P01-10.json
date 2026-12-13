@@ -1,0 +1,17 @@
+{
+  "prompt_id": "P01",
+  "run": 10,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:44+00:00",
+  "answer": "A two-truck HVAC company usually solves this with **one person dedicated to the phone, or a backup system that catches calls when both techs are unavailable**. The key is to separate **field work** from **call intake** so the office doesn’t go dark while both technicians are on a job. In small HVAC shops, that role is often an office manager, CSR, or dispatcher who answers calls, books appointments, and keeps the schedule moving. ([servicefusion.com](https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai))\n\nPractical ways to do it:\n\n1. **Use a dedicated call-answering person**  \n   Even part-time, this is the cleanest fix. One person handles inbound calls, books jobs, and relays details to the techs.\n\n2. **Use an answering service after hours or during busy periods**  \n   Small HVAC businesses commonly pair field staff with an answering service so calls still get answered while the crew is tied up. ([servicefusion.com](https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai))\n\n3. **Adopt HVAC scheduling/dispatch software with online booking**  \n   Good field-service software lets customers request appointments online, while the office schedules jobs, tracks technician status, and avoids double-booking. Some platforms also support customer web booking, texts, and call handling. ([servicefusion.com](https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai))\n\n4. **Set up “book now, call you back” workflows**  \n   If both techs are in an attic, voicemail or text-to-book can capture the lead, then the office calls back with an exact time window. Text-back widgets and mobile-friendly booking forms help convert those missed calls into scheduled jobs. ([servicefusion.com](https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai))\n\n5. **Create a simple triage script**  \n   Have the answering person collect: name, address, system type, urgency, and best callback number. Then schedule based on proximity, skill, and availability. That’s the core of effective small-team dispatching. ([servicefusion.com](https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai))\n\nIf you want, I can give you a **bare-bones setup for a 2-truck HVAC shop**—including who answers phones, what software to use, and a call-handling script.",
+  "citations": {
+    "https://www.servicefusion.com/blog/field-service-office-manager-job-description?utm_source=openai": "Office Manager Job Description | Service Fusion",
+    "https://www.servicefusion.com/blog/how-to-grow-an-hvac-business?utm_source=openai": "How to Grow an HVAC Business",
+    "https://www.servicefusion.com/blog/hvac-business-management-101-9-key-concepts?utm_source=openai": "HVAC Management 101: 9 Key Concepts | Service Fusion",
+    "https://www.servicefusion.com/blog/hvac-customer-relationship-tips?utm_source=openai": "Build Lasting Customer Relationships for Your HVAC Business"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

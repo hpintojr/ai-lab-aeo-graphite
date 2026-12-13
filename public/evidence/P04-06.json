@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P04",
+  "run": 6,
+  "question": "Which CRM breaks out registration, carrier fees and text segments so I can price a client campaign before launch?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:08:14+00:00",
+  "answer": "If you need **campaign-level pricing before launch** with separate line items for **registration, carrier fees, and text segments**, the best fit is usually a **CPaaS/SMS marketing platform with transparent usage pricing**, not a traditional CRM.\n\nA few possibilities:\n- **Twilio** — lets you estimate costs for messaging, carrier fees, and A2P 10DLC registration-related costs separately.\n- **SlickText** — good for SMS marketing campaigns and usually clearer about plan vs usage costs.\n- **SimpleTexting** — often easier for campaign budgeting and message-volume estimates.\n- **Klaviyo / HubSpot** — can manage campaigns, but they usually do **not** break out telecom-style carrier and segment fees as clearly as SMS-first tools.\n\nIf you mean a CRM that specifically shows:\n1. **brand/campaign registration cost**\n2. **carrier pass-through fees**\n3. **message segment counts**\n4. **total projected cost before sending**\n\nthen **Twilio** is the most likely match.\n\nIf you want, I can give you:\n- a **side-by-side shortlist**\n- the **exact cost categories to ask vendors about**\n- or help you **build a pre-launch pricing calculator** for a client campaign.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

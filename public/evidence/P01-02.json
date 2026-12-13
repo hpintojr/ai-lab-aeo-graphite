@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P01",
+  "run": 2,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:34+00:00",
+  "answer": "A small two-truck HVAC company can absolutely book calls while both techs are in an attic — but only if **someone else is covering intake**.\n\nBest options, from simplest to strongest:\n\n1. **Use a live answering service or virtual receptionist**\n   - They answer every call.\n   - They collect name, address, problem, and urgency.\n   - They can book directly into your calendar or dispatch software if integrated.\n\n2. **Use an AI receptionist with booking**\n   - Good for a tiny shop with no office staff.\n   - It can answer common questions, qualify the lead, and schedule jobs.\n   - Best if it connects to your calendar, CRM, or dispatch board.\n\n3. **Set up overflow + missed-call text back**\n   - If the phone rings out, an automated text says: “Sorry we missed you — book here or reply with your issue.”\n   - This recovers a lot of leads fast.\n\n4. **Have one person be “phone first”**\n   - Even if both techs are in the field, one owner, spouse, or office helper can handle intake during peak hours.\n   - If not, route calls externally.\n\n5. **For emergencies only, use a clear after-hours rule**\n   - Publish what counts as emergency.\n   - Everything else gets booked for the next available slot.\n\nPractical setup for a two-truck shop:\n- **Live answer every call**\n- **Triage in under 60 seconds**\n- **Book routine calls into open slots**\n- **Text confirmation immediately**\n- **Escalate true emergencies to the on-call tech**\n\nIf you want, I can help you design a **low-cost call-handling system** for a 2-truck HVAC business, including the exact workflow and script.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

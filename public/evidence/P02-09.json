@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P02",
+  "run": 9,
+  "question": "How can our lending team route an after-hours borrower to the right loan officer without sending everyone to voicemail?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:56+00:00",
+  "answer": "Yes—set up an **after-hours call flow** that does **one of three things before voicemail**:\n\n1. **Ask the borrower to choose a reason for calling** via IVR, then route to the matching loan officer or on-call queue.\n2. **Route by borrower type or loan program** if you already know that from caller ID, CRM, or the number they dialed.\n3. **Use a backup on-call rotation** so after-hours calls ring a designated loan officer’s mobile instead of going straight to voicemail. Call-routing systems commonly support forwarding to an extension, queue, or mobile number, and after-hours rules can be configured separately from business hours. ([developers.ringcentral.com](https://developers.ringcentral.com/guide/voice/call-routing/manual/callqueue-answering-rules?utm_source=openai))\n\nA practical setup for a lending team:\n\n- **Main number after-hours**\n  - “Press 1 for purchase loans”\n  - “Press 2 for refi”\n  - “Press 3 for servicing / payoff questions”\n  - “Press 4 for urgent closing issue”\n- Each option routes to:\n  - the right **loan officer’s mobile**\n  - a **team call queue**\n  - or an **after-hours answering service**\n- If nobody answers, then **overflow to voicemail** with a text/email alert. Systems like RingCentral and Nextiva support routing to another extension, queue, or external number, plus overflow to voicemail or callback handling. ([developers.ringcentral.com](https://developers.ringcentral.com/guide/voice/call-routing/manual/callqueue-answering-rules?utm_source=openai))\n\nBest practices:\n- Keep the menu to **3–4 options max**.\n- Have a **single on-call LO per category** after hours.\n- Send **missed-call notifications** to the team inbox/Slack/text.\n- Record a greeting that says **who should call what** and sets expectations for response time.\n- Test on nights/weekends so you know the routing works end-to-end. ([nextiva.com](https://www.nextiva.com/blog/virtual-phone-system-setup.html?utm_source=openai))\n\nIf you want, I can sketch a **sample after-hours call tree** for your lending team in plain English or in a format you can hand to your phone system admin.",
+  "citations": {
+    "https://developers.ringcentral.com/guide/voice/call-routing/manual/callqueue-answering-rules?utm_source=openai": "Call Queue Call Handling",
+    "https://www.nextiva.com/blog/virtual-phone-system-setup.html?utm_source=openai": "How to Set Up a Virtual Phone System in 5 Simple Steps"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

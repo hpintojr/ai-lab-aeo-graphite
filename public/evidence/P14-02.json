@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P14",
+  "run": 2,
+  "question": "How can I estimate the monthly bill for voice minutes and two-way texts across five client accounts?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:38+00:00",
+  "answer": "You can estimate it with a simple formula:\n\n**Monthly bill =**\n1. **Voice minutes used across all 5 accounts × rate per minute**\n2. **Two-way text messages used across all 5 accounts × rate per text**\n3. **Any fixed per-account fees × 5**\n4. **Any taxes/surcharges**\n\n### Step 1: Gather usage for each client account\nFor each of the five accounts, note:\n- outbound voice minutes\n- inbound voice minutes if billable\n- two-way SMS messages sent/received\n- any extra features or line fees\n\n### Step 2: Total the usage\nAdd up all five accounts:\n\n- **Total voice minutes** = acct1 + acct2 + acct3 + acct4 + acct5\n- **Total two-way texts** = acct1 + acct2 + acct3 + acct4 + acct5\n\n### Step 3: Apply pricing\nIf your pricing is:\n\n- `voice_rate` = dollars per minute\n- `text_rate` = dollars per message\n- `monthly_fee` = fixed fee per account\n\nThen:\n\n```text\nEstimated monthly bill =\n(total_voice_minutes × voice_rate)\n+ (total_texts × text_rate)\n+ (5 × monthly_fee)\n+ taxes/surcharges\n```\n\n### Example\nIf across 5 client accounts you used:\n- 1,200 voice minutes\n- 3,500 two-way texts\n\nAnd your rates are:\n- $0.02 per voice minute\n- $0.01 per text\n- $8 monthly fee per account\n\nThen:\n\n```text\nVoice: 1,200 × 0.02 = $24.00\nTexts: 3,500 × 0.01 = $35.00\nFees: 5 × 8 = $40.00\n\nEstimated total = $99.00 + taxes/surcharges\n```\n\n### If you want a quick worksheet\nI can make you:\n- a **spreadsheet-style template**\n- a **formula you can paste into Excel/Google Sheets**\n- or calculate the estimate if you give me your actual rates and usage numbers.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

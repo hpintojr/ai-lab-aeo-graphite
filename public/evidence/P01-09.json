@@ -1,0 +1,12 @@
+{
+  "prompt_id": "P01",
+  "run": 9,
+  "question": "How can a two-truck HVAC company book calls while both technicians are working in an attic?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:07:39+00:00",
+  "answer": "A two-truck HVAC company usually solves this with **call coverage, not more trucks**:\n\n1. **Use a dedicated phone answerer**\n   - One owner, office manager, or CSR answers calls while techs work.\n   - If both techs are busy, the caller still gets booked instead of going to voicemail.\n\n2. **Use an answering service after-hours or during peak jobs**\n   - A live answering service can capture details, qualify the lead, and either book directly or send a text/email to your dispatcher.\n   - This is especially useful when both techs are on ladders, in attics, or in noisy environments where they can’t answer safely.\n\n3. **Add online booking + “call me back” forms**\n   - Let customers request service from your website or Google Business profile.\n   - This reduces missed calls and gives you a backup when no one can pick up.\n\n4. **Use a shared calendar/dispatch app**\n   - The person answering should be able to see tech availability in real time and book on the spot.\n   - Even a simple “book now, confirm later” workflow works if you’re small.\n\n5. **Set a rule: techs never stop work to answer every ring**\n   - They can call back between jobs, but you don’t want them climbing out of an attic to take a sales call.\n\n6. **Create a tight intake script**\n   - Name, address, system type, problem, urgency, and preferred time window.\n   - That way any call-answerer can book without needing technical knowledge.\n\nIf you want, I can also sketch a **simple 2-tech call-booking system** for an HVAC shop with:\n- one dedicated phone,\n- one backup phone,\n- after-hours handling,\n- and a sample script.",
+  "citations": {},
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}

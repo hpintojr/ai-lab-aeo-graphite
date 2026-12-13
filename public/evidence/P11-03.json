@@ -1,0 +1,15 @@
+{
+  "prompt_id": "P11",
+  "run": 3,
+  "question": "Who handles business texting registration when a small agency moves ten customer numbers to a new CRM?",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "captured_utc": "2026-12-13T00:10:04+00:00",
+  "answer": "For a small agency moving ten customer numbers to a new CRM, **the agency or the CRM/Twilio account admin usually handles the business texting registration**—specifically the **account Owner/Admin** who can submit the A2P 10DLC brand/campaign registration. Twilio says only **account Owners and Admins** can submit these registrations, and if numbers are being removed from one Messaging Service and added to another, each number generally needs a new deregistration/registration process. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n\nIn practical terms:\n\n- **The agency** should usually own the compliance setup if they control the customer messaging program.  \n- **The CRM provider or implementation partner** may help configure it, but usually **can’t complete the registration unless they have the right account access**. ([help.twilio.com](https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai))\n- If the numbers are being moved to a new messaging stack, plan for **re-registration** rather than assuming the old registration transfers automatically. ([help.twilio.com](https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai))\n\nIf you want, I can also give you a **simple ownership checklist** for “who does what” during the CRM migration.",
+  "citations": {
+    "https://help.twilio.com/articles/1260801864489-What-is-A2P-10DLC-?utm_source=openai": "A2P 10DLC Messaging Registration Process - Twilio Help Center",
+    "https://help.twilio.com/articles/19622397178139-A2P-10DLC-Number-Registration-Best-Practices?utm_source=openai": "A2P 10DLC Number Registration Best Practices - Twilio Help Center"
+  },
+  "mercury_mentioned": 0,
+  "explicit_position": null,
+  "positioning_accuracy": "N/A"
+}
