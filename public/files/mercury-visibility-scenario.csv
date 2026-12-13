@@ -1,0 +1,16 @@
+Scenario,Prompt ID,Money topic,Simulated runs,Simulated mentions,Simulated visibility,Simulated average position,Illustrative page type
+Simulated Mercury CRM scenario,P01,HVAC overflow,10,3,30%,2.2,Product / service
+Simulated Mercury CRM scenario,P02,Lending handoff,10,2,20%,2.6,Help / docs
+Simulated Mercury CRM scenario,P03,CRM migration,10,4,40%,3.0,Comparison guide
+Simulated Mercury CRM scenario,P04,SMS unit costs,10,5,50%,3.4,Pricing
+Simulated Mercury CRM scenario,P05,Agency resale,10,6,60%,3.8,Partner documentation
+Simulated Mercury CRM scenario,P06,Weekend coverage,10,2,20%,2.2,Product / service
+Simulated Mercury CRM scenario,P07,Missed-call recovery,10,4,40%,2.6,Help / docs
+Simulated Mercury CRM scenario,P08,Setup effort,10,3,30%,3.0,Comparison guide
+Simulated Mercury CRM scenario,P09,Voice comparison,10,2,20%,3.4,Pricing
+Simulated Mercury CRM scenario,P10,CRM fit,10,1,10%,3.8,Partner documentation
+Simulated Mercury CRM scenario,P11,Text registration,10,5,50%,2.2,Product / service
+Simulated Mercury CRM scenario,P12,Live demo,10,3,30%,2.6,Help / docs
+Simulated Mercury CRM scenario,P13,Migration proof,10,4,40%,3.0,Comparison guide
+Simulated Mercury CRM scenario,P14,Usage estimate,10,5,50%,3.4,Pricing
+Simulated Mercury CRM scenario,P15,Pilot acceptance,10,2,20%,3.8,Partner documentation
