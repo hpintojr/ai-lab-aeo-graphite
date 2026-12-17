@@ -21,7 +21,7 @@ async function activateRecording() {
     video.controls = true;
     video.playsInline = true;
     video.preload = 'metadata';
-    video.poster = '/media/presentation-poster.jpg';
+    video.poster = '/media/presentation-poster.jpg?v=61908123f0';
     video.src = '/media/presentation.mp4';
     video.setAttribute('aria-label', 'Hamilton Pinto’s Mercury CRM walkthrough');
     document.querySelector('#video-status').replaceWith(video);
